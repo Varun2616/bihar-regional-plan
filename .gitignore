@@ -1,0 +1,12 @@
+node_modules/
+.venv/
+dashboard/dist/
+dashboard/qa/screenshots/
+dashboard/qa/qa_result.json
+*.log
+.DS_Store
+# downloaded official PDFs (196 MB) — re-fetch with scripts/fetch_and_parse.py
+sources/
+dashboard/public/data/
+.claude/settings.local.json
+.vercel
