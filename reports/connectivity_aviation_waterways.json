@@ -1,0 +1,6439 @@
+{
+ "_meta": {
+  "agent": "connectivity-transit-architect",
+  "wave": 3,
+  "date": "2026-12-14",
+  "skill": "mobility-aviation-waterways",
+  "schema": "citation-gatekeeper (pointer objects copy value/unit/year/source/url/page/status from master)",
+  "master_reference": "data/verified_master_bihar.json",
+  "geometry_reference": "data/bihar_38_districts.geojson (polygon area-weighted centroids)",
+  "rules": [
+   "verified facts = pointers into master (or file+line raw evidence)",
+   "every design figure has basis=design_proposal + derivation",
+   "every recommendation tagged commission_proposal",
+   "no district value scaled from state value",
+   "unobtainable metrics logged under gaps, not guessed",
+   "PIB 84.78 Mt NW-1 2025-26 not used"
+  ],
+  "script": "scripts/wave3_connectivity.py",
+  "official_capacity_note": "Only official airport capacity obtained = Bihta designed 5.0 M pax (PIB 15.09.2025; MoCA AR 2025). Runway length, ICAO aerodrome reference code and MPPA for all other airports were NOT obtained; every such number here is a design_proposal.",
+  "master_built": "2026-12-14"
+ },
+ "waterways": {
+  "baseline_verified": {
+   "nw1_lad_bihar_stretches": {
+    "master_key": "state.geo_infra.nw1_lad_bihar_stretches",
+    "value": [
+     {
+      "stretch": "Kahalgaon to Sultanganj",
+      "lad_m": 3.0
+     },
+     {
+      "stretch": "Sultanganj to Mahendrapur",
+      "lad_m": 3.0
+     },
+     {
+      "stretch": "Mahendrapur to Barh",
+      "lad_m": 3.0
+     },
+     {
+      "stretch": "Barh to Digha",
+      "lad_m": 2.5
+     },
+     {
+      "stretch": "Digha to Majhaua",
+      "lad_m": 2.5
+     }
+    ],
+    "unit": "metres",
+    "year": "2024-25 (infrastructure as on 31.03.2025)",
+    "denominator": "channel depth in metres per NW-1 stretch in Bihar, as listed in MoPSW Table 1.2 (Bihar block, column 'Depth (Meters)'); the same document's fairway section (p.38) states the target least assured/available depth (LAD) as 3 m Haldia-Barh and 2.5 m Barh-Ghazipur. Target/maintained depth, not a surveyed depth.",
+    "source_org": "Ministry of Ports, Shipping & Waterways",
+    "document": "Statistics of Inland Water Transport 2024-25",
+    "url": "https://shipmin.gov.in/sites/default/files/Statistics%20of%20Inland%20Water%20Transport%202024-25.pdf",
+    "page": 17,
+    "status": "STATE_OR_REGION_ONLY",
+    "granularity": "state (Bihar)"
+   },
+   "nw1_terminals_bihar": {
+    "master_key": "state.geo_infra.nw1_terminals_bihar",
+    "value": [
+     {
+      "terminal": "Patna (Gaighat)",
+      "chainage_km": 955,
+      "note": "fixed RCC terminal"
+     },
+     {
+      "terminal": "IMT Kalughat",
+      "chainage_km": 973,
+      "capacity_teu_per_annum": 77000,
+      "inaugurated": "2024-02-15"
+     },
+     {
+      "terminal": "Bhagalpur",
+      "chainage_km": 715,
+      "note": "floating terminal"
+     }
+    ],
+    "unit": "list (chainage in km along NW-1; capacity in TEU per annum)",
+    "year": "2024-25 (as on 31.03.2025)",
+    "denominator": "IWAI terminals/jetties in Bihar listed in MoPSW Table 1.2; chainage_km = distance along NW-1 as printed 'Ch.'; capacity_teu_per_annum = container handling capacity (TEU/annum) printed for IMT Kalughat only",
+    "source_org": "Ministry of Ports, Shipping & Waterways",
+    "document": "Statistics of Inland Water Transport 2024-25",
+    "url": "https://shipmin.gov.in/sites/default/files/Statistics%20of%20Inland%20Water%20Transport%202024-25.pdf",
+    "page": 17,
+    "status": "STATE_OR_REGION_ONLY",
+    "granularity": "state (Bihar)"
+   },
+   "nw1_cargo_whole_nw1_not_bihar_only": {
+    "master_key": "state.geo_infra.nw1_cargo",
+    "value": 16.38,
+    "unit": "million_tonnes",
+    "year": "2024-25 (financial year)",
+    "denominator": "cargo moved on the whole of NW-1 (Ganga-Bhagirathi-Hooghly, Haldia-Prayagraj/Allahabad), million tonnes; NOT Bihar-specific (no Bihar-only split in obtained documents)",
+    "source_org": "Ministry of Ports, Shipping & Waterways",
+    "document": "Statistics of Inland Water Transport 2024-25",
+    "url": "https://shipmin.gov.in/sites/default/files/Statistics%20of%20Inland%20Water%20Transport%202024-25.pdf",
+    "page": 36,
+    "status": "STATE_OR_REGION_ONLY",
+    "granularity": "national waterway NW-1 (West Bengal-Bihar-Uttar Pradesh); not Bihar-only",
+    "prior_year_2023_24": 12.82,
+    "yoy_growth_pct_computed": 27.8,
+    "derivation": "(16.38 / 12.82 - 1) x 100 from the two master values (computed)",
+    "excluded_figure": "PIB Annexure-II 84.78 Mt for NW-1 2025-26 is NOT used (uncorroborated ~5x jump; master note flags it)"
+   },
+   "nw37_gandak_jetties": {
+    "master_key": "state.geo_infra.nw37_gandak_jetties",
+    "value": "2 jetties established on NW-37 (Gandak river) in Bihar (PIB text: '2 Jetties on NW-37 in Bihar have been established'; type of jetty not stated in source)",
+    "unit": "text (count of jetties = 2)",
+    "year": "2026 (PIB background document, Jul 2026; as-of date not stated)",
+    "denominator": "number of jetties on NW-37 in Bihar as stated; NW-37 = Gandak river, 295.7 km total, of which 255.8 km in Bihar (MoPSW)",
+    "source_org": "Press Information Bureau (MoPSW)",
+    "document": "PIB background document on inland waterways, Jul 2026",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026729936101.pdf",
+    "page": 22,
+    "status": "STATE_OR_REGION_ONLY",
+    "granularity": "state (Bihar)"
+   },
+   "nw37_length": {
+    "text": "NW-37 Gandak 295.7 km total, 255.8 km in Bihar",
+    "evidence": {
+     "file": "data/raw_extracted/shipmin_iwt_statistics_2024_25.txt",
+     "line": 5555,
+     "text": "37 NW37 295.700 GANDAK RIVER Bihar(255.8km)& Uttar"
+    },
+    "also_in": "master nw37_gandak_jetties.denominator"
+   },
+   "fairway_target_text": {
+    "text": "Haldia-Barh 3 m; Barh-Ghazipur 2.5 m; Ghazipur-Varanasi 2.2 m (target LAD)",
+    "evidence": {
+     "file": "data/raw_extracted/shipmin_iwt_statistics_2024_25.txt",
+     "line": 1695,
+     "text": " Haldia – Barh stretch for 3 meter"
+    }
+   },
+   "supplementary_pib_evidence_not_in_master": {
+    "permanent_terminals_list_lines": [
+     {
+      "file": "data/raw_extracted/pib_doc2026729936101_waterways.txt",
+      "line": 259,
+      "text": "2 Intermodal Terminal Kalughat"
+     },
+     {
+      "file": "data/raw_extracted/pib_doc2026729936101_waterways.txt",
+      "line": 262,
+      "text": "3 MMT Sahibganj"
+     },
+     {
+      "file": "data/raw_extracted/pib_doc2026729936101_waterways.txt",
+      "line": 271,
+      "text": "6 MMT Haldia"
+     },
+     {
+      "file": "data/raw_extracted/pib_doc2026729936101_waterways.txt",
+      "line": 274,
+      "text": "7 Farakka Jetty (of Farakka Barrage Project)"
+     },
+     {
+      "file": "data/raw_extracted/pib_doc2026729936101_waterways.txt",
+      "line": 277,
+      "text": "8. Gaighat, Patna"
+     }
+    ],
+    "ro_pax_count_nw1": {
+     "file": "data/raw_extracted/pib_doc2026729936101_waterways.txt",
+     "line": 724,
+     "text": "66 community jetties, 20 floating terminals, 3 Multi-Modal Terminals (MMT), 1 Inter-Modal Terminal (IMT) and 4 Ro-Pax terminals have been constructed on"
+    },
+    "farakka_new_navigation_lock": {
+     "file": "data/raw_extracted/pib_doc2026729936101_waterways.txt",
+     "line": 741,
+     "text": "A new Navigation Lock at Farakka has been constructed."
+    }
+   },
+   "kalughat_container_capacity_teu_pa": {
+    "value": 77000,
+    "master_key": "state.geo_infra.nw1_terminals_bihar",
+    "inaugurated": "2024-02-15"
+   },
+   "gaps": [
+    "Bihar-only NW-1 cargo split (only whole-NW-1 16.38 Mt obtained)",
+    "Kalughat/Gaighat/Bhagalpur actual throughput",
+    "Surveyed LAD availability (days/yr at 2.5/3.0 m)",
+    "Locations of the 4 Ro-Pax terminals on NW-1"
+   ]
+  },
+  "nw1_architecture": {
+   "type": "commission_proposal",
+   "label": "End-to-end NW-1 Ganga corridor Buxar -> Haldia/Kolkata (PROPOSAL; stretch LAD flagged verified vs proposed)",
+   "order_upstream_to_downstream": [
+    "Buxar",
+    "Patna/Kalughat",
+    "Barh",
+    "Mokama/Barauni",
+    "Munger",
+    "Sultanganj",
+    "Bhagalpur",
+    "Kahalgaon",
+    "Manihari",
+    "Farakka",
+    "Haldia/Kolkata"
+   ],
+   "stretches": [
+    {
+     "id": "S1",
+     "name": "Buxar -> Patna (Kalughat/Gaighat)",
+     "chain": [
+      "Buxar",
+      "Doriganj/Koilwar",
+      "Patna Gaighat",
+      "IMT Kalughat"
+     ],
+     "schematic_length_km": 155.0,
+     "schematic_length_note": "sum of great-circle legs between approximate waypoints x 1.15 river-sinuosity assumption (design_proposal); NOT surveyed chainage",
+     "lad_verified_target_m": 2.5,
+     "lad_verified_rows": [
+      "Digha to Majhaua"
+     ],
+     "lad_verified_status": "VERIFIED target/maintained depth (MoPSW Table 1.2 row 'Digha to Majhaua'; fairway text 'Barh-Ghazipur 2.5 m'). Majhaua lies at the UP border per the table's next row 'Majhoua-Prayagraj'; the exact Buxar position inside the row is not printed.",
+     "lad_actual_surveyed_m": null,
+     "lad_actual_status": "GAP (no surveyed/available-depth series obtained; Table 1.2 depth is target/maintained)",
+     "lad_proposal": {
+      "type": "commission_proposal",
+      "basis": "design_proposal",
+      "phase1_m": 2.5,
+      "phase2_m": 3.0,
+      "raises_over_verified_m": 0.5,
+      "derivation": "Phase-1 = verified target held and made assured year-round; Phase-2 = 3.0 m continuous Haldia-Buxar so that the 1,500 t class barge is loadable (see barge_design)"
+     },
+     "barge_design_at_verified_lad": {
+      "basis": "design_proposal",
+      "lad_m": 2.5,
+      "design_draft_m": 2.0,
+      "dwt_t": 1310,
+      "derivation": "draft = LAD - 0.5 m under-keel clearance; displacement = L80 x B12 x draft x Cb0.85 (t, fresh water); DWT = displacement x (1 - 0.2 lightship); compare 1,500-2,000 t Jal Marg Vikas class in skill spec"
+     },
+     "barge_design_at_phase2_lad": {
+      "basis": "design_proposal",
+      "lad_m": 3.0,
+      "design_draft_m": 2.5,
+      "dwt_t": 1630,
+      "derivation": "draft = LAD - 0.5 m under-keel clearance; displacement = L80 x B12 x draft x Cb0.85 (t, fresh water); DWT = displacement x (1 - 0.2 lightship); compare 1,500-2,000 t Jal Marg Vikas class in skill spec"
+     },
+     "dredging_approach": {
+      "type": "commission_proposal",
+      "text": "Phase-1: sustain 2.5 m with annual pre-/post-monsoon maintenance dredging at the Son and Ghaghra/Gandak confluence shoals; Phase-2: capital dredging + river training (spurs/bandalling) to 3.0 m. Engineering judgement; no hydrographic series obtained."
+     },
+     "terminals_verified": [
+      "Patna (Gaighat)",
+      "IMT Kalughat"
+     ],
+     "terminals_proposed": [
+      "Buxar bulk & fly-ash/grain jetty with rail siding"
+     ],
+     "cold_chain_jetties_proposed": null,
+     "rail_river_intermodal_proposed": [
+      "Kalughat-Patna rail siding (IMT Kalughat verified; rail siding is a proposal)",
+      "Buxar rail siding"
+     ],
+     "ro_pax_proposed": null
+    },
+    {
+     "id": "S2",
+     "name": "Patna (Digha) -> Barh",
+     "chain": [
+      "Digha",
+      "Barh"
+     ],
+     "schematic_length_km": 73.6,
+     "schematic_length_note": "sum of great-circle legs between approximate waypoints x 1.15 river-sinuosity assumption (design_proposal); NOT surveyed chainage",
+     "lad_verified_target_m": 2.5,
+     "lad_verified_rows": [
+      "Barh to Digha"
+     ],
+     "lad_verified_status": "VERIFIED target/maintained depth (Table 1.2 row 'Barh to Digha' 2.5 m; target 3 m applies Haldia-Barh only)",
+     "lad_actual_surveyed_m": null,
+     "lad_actual_status": "GAP (no surveyed/available-depth series obtained; Table 1.2 depth is target/maintained)",
+     "lad_proposal": {
+      "type": "commission_proposal",
+      "basis": "design_proposal",
+      "phase1_m": 2.5,
+      "phase2_m": 3.0,
+      "raises_over_verified_m": 0.5,
+      "derivation": "Phase-1 = verified target held and made assured year-round; Phase-2 = 3.0 m continuous Haldia-Buxar so that the 1,500 t class barge is loadable (see barge_design)"
+     },
+     "barge_design_at_verified_lad": {
+      "basis": "design_proposal",
+      "lad_m": 2.5,
+      "design_draft_m": 2.0,
+      "dwt_t": 1310,
+      "derivation": "draft = LAD - 0.5 m under-keel clearance; displacement = L80 x B12 x draft x Cb0.85 (t, fresh water); DWT = displacement x (1 - 0.2 lightship); compare 1,500-2,000 t Jal Marg Vikas class in skill spec"
+     },
+     "barge_design_at_phase2_lad": {
+      "basis": "design_proposal",
+      "lad_m": 3.0,
+      "design_draft_m": 2.5,
+      "dwt_t": 1630,
+      "derivation": "draft = LAD - 0.5 m under-keel clearance; displacement = L80 x B12 x draft x Cb0.85 (t, fresh water); DWT = displacement x (1 - 0.2 lightship); compare 1,500-2,000 t Jal Marg Vikas class in skill spec"
+     },
+     "dredging_approach": {
+      "type": "commission_proposal",
+      "text": "Capital dredging campaign to lift Barh-Digha from 2.5 m to 3.0 m (the verified 3 m / 2.5 m break sits exactly at Barh); consolidates a continuous 3.0 m Haldia-Patna fairway."
+     },
+     "terminals_verified": [
+      "Patna (Gaighat)"
+     ],
+     "terminals_proposed": [
+      "Patna-Hajipur / Sonepur Ro-Pax ferry link (NW-1 x NW-37 interchange)"
+     ],
+     "cold_chain_jetties_proposed": [
+      "Kalughat cold-chain reefer yard"
+     ],
+     "rail_river_intermodal_proposed": [
+      "Patna Gaighat/Kalughat rail siding"
+     ],
+     "ro_pax_proposed": "Patna-Hajipur-Sonepur Ro-Pax shuttle (replaces seasonal Gandhi Setu congestion; Ro-Pax terminal sites not named in PIB, only count of 4 on NW-1)"
+    },
+    {
+     "id": "S3",
+     "name": "Barh -> Mokama -> Barauni -> Munger -> Sultanganj",
+     "chain": [
+      "Barh",
+      "Mokama",
+      "Barauni/Simaria",
+      "Munger",
+      "Sultanganj"
+     ],
+     "schematic_length_km": 129.9,
+     "schematic_length_note": "sum of great-circle legs between approximate waypoints x 1.15 river-sinuosity assumption (design_proposal); NOT surveyed chainage",
+     "lad_verified_target_m": 3.0,
+     "lad_verified_rows": [
+      "Mahendrapur to Barh",
+      "Sultanganj to Mahendrapur"
+     ],
+     "lad_verified_status": "VERIFIED target/maintained depth (rows 'Mahendrapur to Barh' and 'Sultanganj to Mahendrapur', both 3.0 m). Which row contains Munger/Barauni is not stated in the document (Mahendrapur position not given).",
+     "lad_actual_surveyed_m": null,
+     "lad_actual_status": "GAP (no surveyed/available-depth series obtained; Table 1.2 depth is target/maintained)",
+     "lad_proposal": {
+      "type": "commission_proposal",
+      "basis": "design_proposal",
+      "phase1_m": 3.0,
+      "phase2_m": 3.0,
+      "raises_over_verified_m": 0.0,
+      "derivation": "Phase-1 = verified target held and made assured year-round; Phase-2 = 3.0 m continuous Haldia-Buxar so that the 1,500 t class barge is loadable (see barge_design)"
+     },
+     "barge_design_at_verified_lad": {
+      "basis": "design_proposal",
+      "lad_m": 3.0,
+      "design_draft_m": 2.5,
+      "dwt_t": 1630,
+      "derivation": "draft = LAD - 0.5 m under-keel clearance; displacement = L80 x B12 x draft x Cb0.85 (t, fresh water); DWT = displacement x (1 - 0.2 lightship); compare 1,500-2,000 t Jal Marg Vikas class in skill spec"
+     },
+     "barge_design_at_phase2_lad": {
+      "basis": "design_proposal",
+      "lad_m": 3.0,
+      "design_draft_m": 2.5,
+      "dwt_t": 1630,
+      "derivation": "draft = LAD - 0.5 m under-keel clearance; displacement = L80 x B12 x draft x Cb0.85 (t, fresh water); DWT = displacement x (1 - 0.2 lightship); compare 1,500-2,000 t Jal Marg Vikas class in skill spec"
+     },
+     "dredging_approach": {
+      "type": "commission_proposal",
+      "text": "Hold 3.0 m; priority is measured year-round availability (no surveyed availability series obtained): fixed hydrographic survey twice yearly, shoal-triggered maintenance dredging; Burhi Gandak/Kosi-influenced sediment near Barauni-Munger."
+     },
+     "terminals_verified": [],
+     "terminals_proposed": [
+      "Munger-Barauni bulk/liquid jetty (industrial cluster there is not evidenced in master; siting study needed)",
+      "Mokama grain/fertiliser jetty with rail siding"
+     ],
+     "cold_chain_jetties_proposed": null,
+     "rail_river_intermodal_proposed": [
+      "Barauni junction rail-river transfer (proposal)"
+     ],
+     "ro_pax_proposed": null
+    },
+    {
+     "id": "S4",
+     "name": "Sultanganj -> Bhagalpur -> Kahalgaon",
+     "chain": [
+      "Sultanganj",
+      "Bhagalpur",
+      "Kahalgaon"
+     ],
+     "schematic_length_km": 61.4,
+     "schematic_length_note": "sum of great-circle legs between approximate waypoints x 1.15 river-sinuosity assumption (design_proposal); NOT surveyed chainage",
+     "lad_verified_target_m": 3.0,
+     "lad_verified_rows": [
+      "Kahalgaon to Sultanganj"
+     ],
+     "lad_verified_status": "VERIFIED target/maintained depth (Table 1.2 row 'Kahalgaon to Sultanganj' 3.0 m). Bhagalpur floating terminal Ch.715 km verified.",
+     "lad_actual_surveyed_m": null,
+     "lad_actual_status": "GAP (no surveyed/available-depth series obtained; Table 1.2 depth is target/maintained)",
+     "lad_proposal": {
+      "type": "commission_proposal",
+      "basis": "design_proposal",
+      "phase1_m": 3.0,
+      "phase2_m": 3.0,
+      "raises_over_verified_m": 0.0,
+      "derivation": "Phase-1 = verified target held and made assured year-round; Phase-2 = 3.0 m continuous Haldia-Buxar so that the 1,500 t class barge is loadable (see barge_design)"
+     },
+     "barge_design_at_verified_lad": {
+      "basis": "design_proposal",
+      "lad_m": 3.0,
+      "design_draft_m": 2.5,
+      "dwt_t": 1630,
+      "derivation": "draft = LAD - 0.5 m under-keel clearance; displacement = L80 x B12 x draft x Cb0.85 (t, fresh water); DWT = displacement x (1 - 0.2 lightship); compare 1,500-2,000 t Jal Marg Vikas class in skill spec"
+     },
+     "barge_design_at_phase2_lad": {
+      "basis": "design_proposal",
+      "lad_m": 3.0,
+      "design_draft_m": 2.5,
+      "dwt_t": 1630,
+      "derivation": "draft = LAD - 0.5 m under-keel clearance; displacement = L80 x B12 x draft x Cb0.85 (t, fresh water); DWT = displacement x (1 - 0.2 lightship); compare 1,500-2,000 t Jal Marg Vikas class in skill spec"
+     },
+     "dredging_approach": {
+      "type": "commission_proposal",
+      "text": "Hold 3.0 m; Bhagalpur floating terminal needs a permanent RCC berth (verified terminal is a floating terminal; proposal)."
+     },
+     "terminals_verified": [
+      "Bhagalpur"
+     ],
+     "terminals_proposed": [
+      "Bhagalpur permanent RCC berth + cold-chain jetty (litchi/mango/silk, no commodity data obtained)",
+      "Sultanganj Shravani-Mela pilgrim/Ro-Pax jetty",
+      "Kahalgaon bulk jetty"
+     ],
+     "cold_chain_jetties_proposed": [
+      "Bhagalpur"
+     ],
+     "rail_river_intermodal_proposed": [
+      "Bhagalpur station rail-river interchange (proposal)"
+     ],
+     "ro_pax_proposed": "Sultanganj-Ajgaibinath/Bhagalpur pilgrim Ro-Pax (proposal)"
+    },
+    {
+     "id": "S5",
+     "name": "Kahalgaon -> Manihari -> Sahibganj -> Farakka",
+     "chain": [
+      "Kahalgaon",
+      "Manihari",
+      "Sahibganj",
+      "Farakka"
+     ],
+     "schematic_length_km": 119.7,
+     "schematic_length_note": "sum of great-circle legs between approximate waypoints x 1.15 river-sinuosity assumption (design_proposal); NOT surveyed chainage",
+     "lad_verified_target_m": 3.0,
+     "lad_verified_rows": [],
+     "lad_verified_status": "VERIFIED only as the generic fairway target text 'Haldia-Barh stretch for 3 meter' (Statistics of IWT 2024-25 p.38); no stretch-specific table row for Kahalgaon-Farakka in the Bihar block (Bihar rows end at Kahalgaon). Surveyed depth NOT obtained.",
+     "lad_actual_surveyed_m": null,
+     "lad_actual_status": "GAP (no surveyed/available-depth series obtained; Table 1.2 depth is target/maintained)",
+     "lad_proposal": {
+      "type": "commission_proposal",
+      "basis": "design_proposal",
+      "phase1_m": 3.0,
+      "phase2_m": 3.0,
+      "raises_over_verified_m": 0.0,
+      "derivation": "Phase-1 = verified target held and made assured year-round; Phase-2 = 3.0 m continuous Haldia-Buxar so that the 1,500 t class barge is loadable (see barge_design)"
+     },
+     "barge_design_at_verified_lad": {
+      "basis": "design_proposal",
+      "lad_m": 3.0,
+      "design_draft_m": 2.5,
+      "dwt_t": 1630,
+      "derivation": "draft = LAD - 0.5 m under-keel clearance; displacement = L80 x B12 x draft x Cb0.85 (t, fresh water); DWT = displacement x (1 - 0.2 lightship); compare 1,500-2,000 t Jal Marg Vikas class in skill spec"
+     },
+     "barge_design_at_phase2_lad": {
+      "basis": "design_proposal",
+      "lad_m": 3.0,
+      "design_draft_m": 2.5,
+      "dwt_t": 1630,
+      "derivation": "draft = LAD - 0.5 m under-keel clearance; displacement = L80 x B12 x draft x Cb0.85 (t, fresh water); DWT = displacement x (1 - 0.2 lightship); compare 1,500-2,000 t Jal Marg Vikas class in skill spec"
+     },
+     "dredging_approach": {
+      "type": "commission_proposal",
+      "text": "Hold 3.0 m; shared Bihar-Jharkhand-WB stretch needs one IWAI hydrographic regime; Manihari-Sahibganj reach is the widest braided section (engineering judgement)."
+     },
+     "terminals_verified": [
+      "MMT Sahibganj",
+      "Farakka Jetty"
+     ],
+     "terminals_proposed": [
+      "Manihari agri-cold-chain jetty with Katihar ICD rail link"
+     ],
+     "cold_chain_jetties_proposed": [
+      "Manihari"
+     ],
+     "rail_river_intermodal_proposed": [
+      "Manihari-Katihar ICD",
+      "Sahibganj integrated cluster-cum-logistics park (PIB: taken up)"
+     ],
+     "ro_pax_proposed": "Manihari-Sahibganj Ro-Pax ferry (Bihar-Jharkhand crossing; proposal)"
+    },
+    {
+     "id": "S6",
+     "name": "Farakka -> Hooghly -> Kolkata / Haldia",
+     "chain": [
+      "Farakka",
+      "Berhampore",
+      "Nabadwip",
+      "Kolkata (Garden Reach)",
+      "Haldia"
+     ],
+     "schematic_length_km": 369.0,
+     "schematic_length_note": "sum of great-circle legs between approximate waypoints x 1.15 river-sinuosity assumption (design_proposal); NOT surveyed chainage",
+     "lad_verified_target_m": 3.0,
+     "lad_verified_rows": [],
+     "lad_verified_status": "VERIFIED only as generic target text (Haldia-Barh 3 m). Farakka new navigation lock constructed (PIB). Surveyed depth NOT obtained.",
+     "lad_actual_surveyed_m": null,
+     "lad_actual_status": "GAP (no surveyed/available-depth series obtained; Table 1.2 depth is target/maintained)",
+     "lad_proposal": {
+      "type": "commission_proposal",
+      "basis": "design_proposal",
+      "phase1_m": 3.0,
+      "phase2_m": 3.0,
+      "raises_over_verified_m": 0.0,
+      "derivation": "Phase-1 = verified target held and made assured year-round; Phase-2 = 3.0 m continuous Haldia-Buxar so that the 1,500 t class barge is loadable (see barge_design)"
+     },
+     "barge_design_at_verified_lad": {
+      "basis": "design_proposal",
+      "lad_m": 3.0,
+      "design_draft_m": 2.5,
+      "dwt_t": 1630,
+      "derivation": "draft = LAD - 0.5 m under-keel clearance; displacement = L80 x B12 x draft x Cb0.85 (t, fresh water); DWT = displacement x (1 - 0.2 lightship); compare 1,500-2,000 t Jal Marg Vikas class in skill spec"
+     },
+     "barge_design_at_phase2_lad": {
+      "basis": "design_proposal",
+      "lad_m": 3.0,
+      "design_draft_m": 2.5,
+      "dwt_t": 1630,
+      "derivation": "draft = LAD - 0.5 m under-keel clearance; displacement = L80 x B12 x draft x Cb0.85 (t, fresh water); DWT = displacement x (1 - 0.2 lightship); compare 1,500-2,000 t Jal Marg Vikas class in skill spec"
+     },
+     "dredging_approach": {
+      "type": "commission_proposal",
+      "text": "Out of Bihar jurisdiction (West Bengal / IWAI + Kolkata Port); listed to complete the end-to-end architecture. Tidal-assisted passage to Haldia."
+     },
+     "terminals_verified": [
+      "MMT Haldia",
+      "Garden Reach Jetty I and II",
+      "Farakka Jetty"
+     ],
+     "terminals_proposed": [],
+     "cold_chain_jetties_proposed": null,
+     "rail_river_intermodal_proposed": [
+      "Haldia MMT rail/road/sea transshipment"
+     ],
+     "ro_pax_proposed": null
+    }
+   ],
+   "lad_flag_summary": {
+    "verified_stretch_rows": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ],
+    "verified_generic_text_only": [
+     "S5",
+     "S6"
+    ],
+    "proposed_changes": [
+     "S1",
+     "S2"
+    ],
+    "note": "verified values are target/maintained depth per MoPSW, not surveyed availability"
+   },
+   "barge_design": {
+    "basis": "design_proposal",
+    "class": "self-propelled / push-tow barge 80 m x 12 m; loadable DWT depends on LAD",
+    "dwt_at_2_5m_lad_t": 1310,
+    "dwt_at_3_0m_lad_t": 1630,
+    "derivation": "draft = LAD - 0.5 m under-keel clearance; displacement = L80 x B12 x draft x Cb0.85 (t, fresh water); DWT = displacement x (1 - 0.2 lightship); compare 1,500-2,000 t Jal Marg Vikas class in skill spec",
+    "implication": "Phase-2 uplift of Barh-Buxar from 2.5 to 3.0 m raises loadable DWT by 24% (computed), bringing the 1,500 t Jal Marg Vikas class into the Patna-Buxar reach"
+   },
+   "cold_chain_jetties": {
+    "type": "commission_proposal",
+    "sites": [
+     "Kalughat",
+     "Bhagalpur",
+     "Manihari"
+    ],
+    "basis": "design_proposal",
+    "reefer_capacity_proposal": {
+     "reefer_teu_pa": 7700,
+     "derivation": "10% of IMT Kalughat verified capacity (77000 TEU/yr, master) reserved for reefer plugs; share is a design assumption, no perishables-by-water demand data obtained"
+    }
+   },
+   "rail_river_intermodal_hubs": {
+    "type": "commission_proposal",
+    "hubs": [
+     "Kalughat-Patna",
+     "Buxar",
+     "Barauni",
+     "Bhagalpur",
+     "Manihari-Katihar ICD",
+     "Sahibganj (PIB: integrated cluster-cum-logistics park taken up)"
+    ]
+   },
+   "ro_pax": {
+    "type": "commission_proposal",
+    "services": [
+     "Patna-Hajipur-Sonepur shuttle",
+     "Sultanganj-Bhagalpur pilgrim service",
+     "Manihari-Sahibganj crossing"
+    ],
+    "basis": "design_proposal",
+    "vessel": "200 passengers + 20 vehicles, 2.0 m draft",
+    "derivation": "vessel draft below Phase-1 minimum LAD 2.5 m minus 0.5 m under-keel clearance (2.0 m)"
+   }
+  },
+  "nw37_gandak_seasonal_plan": {
+   "type": "commission_proposal",
+   "stretch": "Valmikinagar barrage -> Bagaha -> Gopalganj reach -> Sonepur-Hajipur (confluence with NW-1)",
+   "verified": {
+    "bihar_jetties": 2,
+    "nw37_total_km": 295.7,
+    "nw37_bihar_km": 255.8,
+    "evidence": {
+     "file": "data/raw_extracted/shipmin_iwt_statistics_2024_25.txt",
+     "line": 5555,
+     "text": "37 NW37 295.700 GANDAK RIVER Bihar(255.8km)& Uttar"
+    }
+   },
+   "design": {
+    "basis": "design_proposal",
+    "service_window": "monsoon-fed, July-October only (hydrology judgement; no discharge series obtained)",
+    "seasonal_lad_m": 2.0,
+    "active_reach": "Gopalganj reach -> Sonepur (lower Gandak)",
+    "active_reach_schematic_km": 128.0,
+    "vessel": "300-500 t shallow barges / ferries",
+    "full_schematic_length_km": 270.9,
+    "derivation": "seasonal LAD 2.0 m = draft 1.5 m + 0.5 m under-keel; draft chosen below NW-1 Phase-1 vessel draft so barges interchange at Sonepur; km are schematic waypoint sums x1.15, not the official 255.8 km"
+   },
+   "uses": [
+    "monsoon agri/sand-stone barge feeder to Sonepur interchange",
+    "Valmikinagar eco-tourism (UDAN airport Valmiki Nagar is verified proposed-by-govt)",
+    "flood-season ferry/ambulance"
+   ],
+   "gaps": [
+    "Gandak lean-season depth/discharge",
+    "Locations/type of the 2 verified jetties (PIB does not say)"
+   ]
+  }
+ },
+ "aviation": {
+  "baseline_verified": {
+   "airports": {
+    "master_key": "state.geo_infra.airports",
+    "unit": "list",
+    "year": "2025",
+    "denominator": "airport status as published",
+    "source_org": "Ministry of Civil Aviation",
+    "document": "Annual Report 2025",
+    "url": "https://www.civilaviation.gov.in/sites/default/files/2026-04/annual-report-english-2025-moca.pdf",
+    "page": 137,
+    "status": "STATE_OR_REGION_ONLY",
+    "granularity": "state (Bihar)",
+    "value": [
+     {
+      "airport": "Patna (Jay Prakash Narayan Intl)",
+      "status": "operational",
+      "fact": "new terminal inaugurated 29.05.2025, ~₹1,200 crore",
+      "src": "moca"
+     },
+     {
+      "airport": "Bihta (civil enclave, AF station)",
+      "status": "under construction",
+      "fact": "foundation 29.05.2025; ₹1,413 crore; designed 50 lakh pax",
+      "src": "pib_av/moca"
+     },
+     {
+      "airport": "Darbhanga",
+      "status": "operational (UDAN)",
+      "fact": ">5 lakh passengers in FY2023-24; new terminal under development",
+      "src": "pib_av/moca"
+     },
+     {
+      "airport": "Gaya",
+      "status": "operational (international)",
+      "fact": "ILS/LPDME commissioned 15.05.2025",
+      "src": "moca"
+     },
+     {
+      "airport": "Purnea",
+      "status": "operational from 15.09.2025",
+      "fact": "interim terminal inaugurated 15.09.2025",
+      "src": "moca"
+     },
+     {
+      "airport": "Birpur, Madhubani, Muzaffarpur (+ others)",
+      "status": "proposed (AAI–Bihar MoU, small airports)",
+      "fact": "listed in MoCA AR 2025",
+      "src": "moca"
+     }
+    ]
+   },
+   "airport_traffic_fy2025_26": {
+    "master_key": "state.geo_infra.airport_traffic_fy2025_26",
+    "unit": "passengers (nos., arrival+departure, total = intl+dom); freight in metric tonnes (MT)",
+    "year": "FY 2025-26 (April 2025-March 2026) vs FY 2024-25",
+    "denominator": "total passengers (Annexure III-C) and total freight in MT (Annexure IV-C) handled at each AAI airport in Bihar",
+    "source_org": "Airports Authority of India",
+    "document": "Traffic News March 2026 - Annexure III-C (total passengers, April-March FY 2025-26 vs FY 2024-25); Traffic News March 2026 - Annexure IV-C (total freight, metric tonnes, April-March FY 2025-26 vs FY 2024-25)",
+    "url": "https://aaimgmt.aai.aero.in/files/traffic-news/en_69ea040b5e6bc.pdf",
+    "page": 5,
+    "status": "STATE_OR_REGION_ONLY",
+    "granularity": "airport (facility-level, 4 AAI airports in Bihar)",
+    "value": [
+     {
+      "airport": "Patna",
+      "district": "Patna",
+      "pax_fy2025_26": 4386376,
+      "pax_fy2024_25": 3819477,
+      "pax_yoy_growth_pct": 14.8,
+      "pax_yoy_note": "computed = (FY25-26 / FY24-25 - 1) x 100 from the two published values; AAI prints 14.8%",
+      "freight_mt_fy2025_26": 11298.3,
+      "freight_mt_fy2024_25": 9135.5
+     },
+     {
+      "airport": "Darbhanga",
+      "district": "Darbhanga",
+      "pax_fy2025_26": 774524,
+      "pax_fy2024_25": 523173,
+      "pax_yoy_growth_pct": 48.0,
+      "pax_yoy_note": "computed = (FY25-26 / FY24-25 - 1) x 100 from the two published values; AAI prints 48.0%",
+      "freight_mt_fy2025_26": 589.1,
+      "freight_mt_fy2024_25": 415.8
+     },
+     {
+      "airport": "Gaya",
+      "district": "Gaya",
+      "pax_fy2025_26": 357462,
+      "pax_fy2024_25": 329304,
+      "pax_yoy_growth_pct": 8.6,
+      "pax_yoy_note": "computed = (FY25-26 / FY24-25 - 1) x 100 from the two published values; AAI prints 8.6%",
+      "freight_mt_fy2025_26": 0.0,
+      "freight_mt_fy2024_25": 0.0
+     },
+     {
+      "airport": "Purnea",
+      "district": "Purnia",
+      "pax_fy2025_26": 162316,
+      "pax_fy2024_25": 0,
+      "pax_yoy_growth_pct": null,
+      "pax_yoy_note": "not computable: airport opened 15.09.2025 (MoCA AR 2025); FY2024-25 traffic = 0 as published",
+      "freight_mt_fy2025_26": 0.0,
+      "freight_mt_fy2024_25": 0.0
+     }
+    ]
+   },
+   "bihar_air_traffic_fy2025_26": {
+    "master_key": "state.geo_infra.bihar_air_traffic_fy2025_26",
+    "value": {
+     "aircraft_movements": {
+      "international": 933,
+      "domestic": 39838,
+      "total": 40771
+     },
+     "passengers": {
+      "international": 91104,
+      "domestic": 5589574,
+      "total": 5680678
+     },
+     "freight_mt": {
+      "international": 0.0,
+      "domestic": 11887.4,
+      "total": 11887.4
+     }
+    },
+    "unit": "aircraft movements (nos.); passengers (nos.); freight (metric tonnes)",
+    "year": "FY 2025-26 (April 2025-March 2026)",
+    "denominator": "all AAI airports in Bihar (Patna, Gaya, Darbhanga, Purnea), State/UT aggregate",
+    "source_org": "Airports Authority of India",
+    "document": "Traffic News March 2026 - Annexure VI-B (State/UT, April-March 2025-26)",
+    "url": "https://aaimgmt.aai.aero.in/files/traffic-news/en_69ea05323a65a.pdf",
+    "page": 2,
+    "status": "STATE_OR_REGION_ONLY",
+    "granularity": "state (Bihar)"
+   },
+   "udan_small_airports_bihar": {
+    "master_key": "projects_and_schemes.udan_small_airports_bihar",
+    "evidence": "Signed MoU on 30.06.2025 [between] Airports Authority of India and Bihar Government for Development of 06 selected Airports under UDAN Scheme. The Airports are Birpur, Saharsa, Munger, Valmiki Nagar, Madhubani and Muzaffarpur.",
+    "url": "https://www.civilaviation.gov.in/sites/default/files/2026-04/annual-report-english-2025-moca.pdf",
+    "page": 127
+   },
+   "like_for_like_state_pax_yoy_pct_excl_purnea": {
+    "value": 18.1,
+    "derivation": "(sum FY25-26 pax of Patna+Darbhanga+Gaya / sum FY24-25) -1 from master per-airport values (computed)"
+   },
+   "only_official_capacity_figure": "Bihta designed 50 lakh pax (PIB) = 5.0 M; runway/ICAO code/MPPA of all others NOT obtained (see gaps)"
+  },
+  "design_method": {
+   "basis": "design_proposal",
+   "assumptions": {
+    "phase1_horizon": "FY2031-32 (6 years after base)",
+    "phase1_years": 6,
+    "phase2_horizon": "FY2046-47 (15 further years; Vision 2047)",
+    "phase2_years": 15,
+    "phase1_cagr_rule": "0.5 x observed FY25-26 YoY pax growth, clipped to [8%, 15%]; 15% where no YoY exists (new airport ramp-up)",
+    "phase1_cagr_floor": 0.08,
+    "phase1_cagr_cap": 0.15,
+    "phase1_yoy_damping": 0.5,
+    "phase2_cagr": 0.06,
+    "patna_headroom": 1.15,
+    "cargo_cold_chain_share_hort_belt": 0.3,
+    "cargo_cold_chain_share_other": 0.1
+   },
+   "propensity_benchmark": {
+    "pax_per_1000_pop_by_airport_nearest_allocation": {
+     "Patna": 136.8,
+     "Darbhanga": 24.6,
+     "Gaya": 20.6
+    },
+    "benchmark_used": "Gaya",
+    "value": 20.6,
+    "note": "observed FY25-26 pax / Census-2011 pop of districts nearest to that airport (existing airports only); overlaps removed by nearest-airport allocation; Patna dominated by pax from beyond its allocation, so propensity is an upper bound for small catchments"
+   },
+   "freight_intensity_kg_per_pax_observed": {
+    "Patna": 2.58,
+    "Darbhanga": 0.76,
+    "Gaya": 0.0,
+    "Purnea": 0.0
+   },
+   "peak_hour_ratio_php_per_mppa": 600.0,
+   "runway_by_reference_code_m": {
+    "4E": 3200,
+    "4C": 2500,
+    "3C": 1600,
+    "2B": 1400
+   },
+   "existing_airport_allocation": {
+    "Patna": [
+     "Bhojpur",
+     "Buxar",
+     "Gopalganj",
+     "Lakhisarai",
+     "Nalanda",
+     "Patna",
+     "Saran",
+     "Sheikhpura",
+     "Siwan",
+     "Vaishali",
+     "West Champaran"
+    ],
+    "Darbhanga": [
+     "Begusarai",
+     "Darbhanga",
+     "East Champaran",
+     "Madhubani",
+     "Muzaffarpur",
+     "Saharsa",
+     "Samastipur",
+     "Sheohar",
+     "Sitamarhi"
+    ],
+    "Purnea": [
+     "Araria",
+     "Banka",
+     "Bhagalpur",
+     "Katihar",
+     "Khagaria",
+     "Kishanganj",
+     "Madhepura",
+     "Munger",
+     "Purnia",
+     "Supaul"
+    ],
+    "Gaya": [
+     "Arwal",
+     "Aurangabad",
+     "Gaya",
+     "Jamui",
+     "Jehanabad",
+     "Kaimur",
+     "Nawada",
+     "Rohtas"
+    ]
+   }
+  },
+  "masterplan": [
+   {
+    "airport_key": "Patna",
+    "airport": "Patna (Jay Prakash Narayan Intl, VEPT)",
+    "host_district": "Patna",
+    "status": "operational",
+    "rationale": {
+     "type": "commission_proposal",
+     "text": "Existing state gateway on a congested site (MoCA AR: Bihta is 'a strategic response to the growing congestion at Patna Airport'; see flag for FY25-26 pax vs Bihta's designed capacity). Retain as city/domestic airport at a capped MPPA; shift growth, wide-body and dedicated cargo to Bihta."
+    },
+    "site_coordinates_lonlat": [
+     85.088,
+     25.591
+    ],
+    "site_coordinates_note": "approximate, schematic; site selection not done",
+    "icao_aerodrome_reference_code": {
+     "value": "4C",
+     "basis": "design_proposal",
+     "existing_code_status": "GAP (existing ICAO aerodrome reference codes not in obtained documents)",
+     "derivation": "existing/under-construction airport: class chosen by role and target aircraft: A320/B737 narrow-body: 2,500 m; Annex 14 number = reference field length class, letter = wingspan class"
+    },
+    "icao_location_indicator": {
+     "value": "VEPT",
+     "status": "UNVERIFIED (public ICAO convention; not in obtained documents)",
+     "evidence": "design note: VEPT not in obtained documents (location indicator typed from ICAO convention; unverified)"
+    },
+    "runway_m": {
+     "value": 2500,
+     "basis": "design_proposal",
+     "meaning": "design/required length for the reference code; NOT the existing runway",
+     "existing_runway_verified": null,
+     "existing_runway_status": "GAP (existing runway lengths not in obtained documents)",
+     "derivation": "A320/B737 narrow-body: 2,500 m"
+    },
+    "phase1_mppa": {
+     "value": 5.0,
+     "basis": "design_proposal",
+     "horizon": "FY2031-32 (6 years after base)"
+    },
+    "phase2_mppa": {
+     "value": 5.0,
+     "basis": "design_proposal",
+     "horizon": "FY2046-47 (15 further years; Vision 2047)"
+    },
+    "mppa_derivation": "CAP, not growth: FY25-26 verified 4,386,376 pax x 1.15 design headroom = 5.04 M, floored to 5.0 M; unconstrained metro-system demand would be 6.96 M (Phase-1) and 16.68 M (Phase-2) at 8% then 6% CAGR, so the excess is routed to Bihta. Existing Patna terminal capacity: GAP.",
+    "design_peak_hour_pax": {
+     "phase1": 3000,
+     "phase2": 3000,
+     "basis": "design_proposal",
+     "derivation": "MPPA x 600 PHP per MPPA, the ratio implied by Bihta's verified 3,000 peak-hour pax at 5 M pax/yr (MoCA AR); small airports peak harder, so treat as lower bound"
+    },
+    "cargo_tpa": {
+     "phase1": 11298,
+     "phase2": 11298,
+     "basis": "design_proposal",
+     "unit": "tonnes per year",
+     "cold_chain_share": 0.1,
+     "cold_chain_tpa_phase1": 1130,
+     "cold_chain_tpa_phase2": 1130,
+     "cold_chain_share_basis": "design_proposal (no perishable air-freight data obtained)",
+     "derivation": "held at FY25-26 verified freight (11298.3 t) because the site is constrained; growth moves to Bihta"
+    },
+    "ground_link": {
+     "value": "Patna Metro / suburban RE-5 (Magadh) + city e-bus",
+     "type": "commission_proposal"
+    },
+    "catchment_radius_km": 100,
+    "catchment": {
+     "radius_km": 100,
+     "radius_basis": "design_proposal",
+     "districts": [
+      "Arwal",
+      "Bhojpur",
+      "Jehanabad",
+      "Muzaffarpur",
+      "Nalanda",
+      "Patna",
+      "Samastipur",
+      "Saran",
+      "Sheikhpura",
+      "Siwan",
+      "Vaishali"
+     ],
+     "n_districts": 11,
+     "population_census_2011": 33746998,
+     "complete": true,
+     "missing": [],
+     "origin": "approximate airport site [lon,lat] (not surveyed)",
+     "method": "Bihar districts whose area-weighted polygon centroid lies within radius (straight line, not isochrone); Census 2011 PCA district totals (master); excludes Nepal/UP/Jharkhand/WB",
+     "source": {
+      "master_key": "districts.<district>.population_census_2011",
+      "document": "Census 2011 Primary Census Abstract",
+      "status": "VERIFIED"
+     }
+    },
+    "catchment_population": 33746998,
+    "demand_evidence": {
+     "pax_fy2025_26": {
+      "master_key": "state.geo_infra.airport_traffic_fy2025_26",
+      "unit": "passengers (nos., arrival+departure, total = intl+dom); freight in metric tonnes (MT)",
+      "year": "FY 2025-26 (April 2025-March 2026) vs FY 2024-25",
+      "denominator": "total passengers (Annexure III-C) and total freight in MT (Annexure IV-C) handled at each AAI airport in Bihar",
+      "source_org": "Airports Authority of India",
+      "document": "Traffic News March 2026 - Annexure III-C (total passengers, April-March FY 2025-26 vs FY 2024-25); Traffic News March 2026 - Annexure IV-C (total freight, metric tonnes, April-March FY 2025-26 vs FY 2024-25)",
+      "url": "https://aaimgmt.aai.aero.in/files/traffic-news/en_69ea040b5e6bc.pdf",
+      "page": 5,
+      "status": "STATE_OR_REGION_ONLY",
+      "granularity": "airport (facility-level, 4 AAI airports in Bihar)",
+      "airport_value": 4386376,
+      "yoy_pct": 14.8
+     },
+     "flag": "Patna FY25-26 4.39 M pax = 88% of Bihta's whole designed 5 M; congestion acknowledged by MoCA",
+     "congestion_evidence": {
+      "file": "data/raw_extracted/moca_annual_report_2025.txt",
+      "line": 359,
+      "text": "growing congestion at Patna Airport. The new terminal at Bihta will span 66,000"
+     }
+    },
+    "verified_fact": {
+     "master_key": "projects_and_schemes.patna_new_terminal",
+     "evidence": "Patna Airport, developed at the cost of ₹1,200 crore approximately, was inaugurated",
+     "url": "https://www.civilaviation.gov.in/sites/default/files/2026-04/annual-report-english-2025-moca.pdf",
+     "page": 15,
+     "status": "VERIFIED"
+    }
+   },
+   {
+    "airport_key": "Bihta",
+    "airport": "Bihta civil enclave (Patna region)",
+    "host_district": "Patna",
+    "status": "under construction",
+    "rationale": {
+     "type": "commission_proposal",
+     "text": "Verified under construction (see verified_fact and demand_evidence for cost, date, designed capacity and terminal data). Commission proposal: make it the wide-body (4E) and cold-chain cargo gateway so Patna can be capped."
+    },
+    "site_coordinates_lonlat": [
+     84.87,
+     25.58
+    ],
+    "site_coordinates_note": "approximate, schematic; site selection not done",
+    "icao_aerodrome_reference_code": {
+     "value": "4E",
+     "basis": "design_proposal",
+     "existing_code_status": "GAP (existing ICAO aerodrome reference codes not in obtained documents)",
+     "derivation": "existing/under-construction airport: class chosen by role and target aircraft: wide-body (B787/A330 class): 3,200 m; Annex 14 number = reference field length class, letter = wingspan class"
+    },
+    "icao_location_indicator": {
+     "value": null,
+     "status": "GAP",
+     "evidence": "sharing AF-station; location indicator not obtained"
+    },
+    "runway_m": {
+     "value": 3200,
+     "basis": "design_proposal",
+     "meaning": "design/required length for the reference code; NOT the existing runway",
+     "existing_runway_verified": null,
+     "existing_runway_status": "GAP (existing runway lengths not in obtained documents)",
+     "derivation": "wide-body (B787/A330 class): 3,200 m"
+    },
+    "phase1_mppa": {
+     "value": 5.0,
+     "basis": "design_proposal",
+     "horizon": "FY2031-32 (6 years after base)"
+    },
+    "phase2_mppa": {
+     "value": 12.0,
+     "basis": "design_proposal",
+     "horizon": "FY2046-47 (15 further years; Vision 2047)"
+    },
+    "mppa_derivation": "Phase-1 = verified designed capacity 5.0 M (PIB/MoCA) which exceeds the 1.96 M spill-over from Patna system demand 6.96 M less Patna cap 5.0 M; Phase-2 = system demand 16.68 M - Patna cap 5.0 M, rounded up to 0.5 = 12.0 M (needs terminal expansion beyond verified design). System demand = Patna FY25-26 verified 4,386,376 pax x (1+8%)^6 x (1+6%)^15",
+    "design_peak_hour_pax": {
+     "phase1": 3000,
+     "phase2": 7200,
+     "basis": "design_proposal",
+     "derivation": "MPPA x 600 PHP per MPPA, the ratio implied by Bihta's verified 3,000 peak-hour pax at 5 M pax/yr (MoCA AR); small airports peak harder, so treat as lower bound"
+    },
+    "cargo_tpa": {
+     "phase1": 6631,
+     "phase2": 31670,
+     "basis": "design_proposal",
+     "unit": "tonnes per year",
+     "cold_chain_share": 0.3,
+     "cold_chain_tpa_phase1": 1989,
+     "cold_chain_tpa_phase2": 9501,
+     "cold_chain_share_basis": "design_proposal (no perishable air-freight data obtained)",
+     "derivation": "system freight = system pax x Patna observed intensity 2.58 kg/pax (verified freight/pax) less Patna's held volume"
+    },
+    "ground_link": {
+     "value": "Patna-Bihta elevated road/expressway + RE-5 Magadh loop and S-Bahn S1; NW-1 Kalughat cargo link",
+     "type": "commission_proposal"
+    },
+    "catchment_radius_km": 120,
+    "catchment": {
+     "radius_km": 120,
+     "radius_basis": "design_proposal",
+     "districts": [
+      "Arwal",
+      "Aurangabad",
+      "Bhojpur",
+      "Buxar",
+      "East Champaran",
+      "Gaya",
+      "Gopalganj",
+      "Jehanabad",
+      "Muzaffarpur",
+      "Nalanda",
+      "Nawada",
+      "Patna",
+      "Rohtas",
+      "Samastipur",
+      "Saran",
+      "Sheikhpura",
+      "Sheohar",
+      "Siwan",
+      "Vaishali"
+     ],
+     "n_districts": 19,
+     "population_census_2011": 55881534,
+     "complete": true,
+     "missing": [],
+     "origin": "approximate airport site [lon,lat] (not surveyed)",
+     "method": "Bihar districts whose area-weighted polygon centroid lies within radius (straight line, not isochrone); Census 2011 PCA district totals (master); excludes Nepal/UP/Jharkhand/WB",
+     "source": {
+      "master_key": "districts.<district>.population_census_2011",
+      "document": "Census 2011 Primary Census Abstract",
+      "status": "VERIFIED"
+     }
+    },
+    "catchment_population": 55881534,
+    "demand_evidence": {
+     "designed_capacity_verified": {
+      "master_key": "projects_and_schemes.bihta_civil_enclave",
+      "source_org": "Press Information Bureau (MoCA)",
+      "document": "Bihar's Growing Wings of Air Connectivity (15 Sep 2025)",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/sep/doc2025915637501.pdf",
+      "page": 3,
+      "status": "VERIFIED",
+      "text": "designed to handle 50 lakh passengers; Rs 1,413 crore; foundation stone 29.05.2025"
+     },
+     "moca_ar_terminal": {
+      "area_and_php": {
+       "file": "data/raw_extracted/moca_annual_report_2025.txt",
+       "line": 360,
+       "text": "square meters, initially handling 3,000 Peak Hour Passengers (PHP) and 5 million"
+      },
+      "area": {
+       "file": "data/raw_extracted/moca_annual_report_2025.txt",
+       "line": 359,
+       "text": "growing congestion at Patna Airport. The new terminal at Bihta will span 66,000"
+      }
+     },
+     "opening_date": "GAP (not stated in obtained sources)"
+    },
+    "verified_fact": {
+     "master_key": "projects_and_schemes.bihta_civil_enclave",
+     "evidence": "investment of ₹1,413 crore, the foundation stone for the new Civil Enclave at Bihta Air Force Station has been laid which will serve as a major hub in the west of Patna. Designed to handle 50 lakh passengers",
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/sep/doc2025915637501.pdf",
+     "page": 3,
+     "status": "VERIFIED"
+    }
+   },
+   {
+    "airport_key": "Darbhanga",
+    "airport": "Darbhanga (VEDB)",
+    "host_district": "Darbhanga",
+    "status": "operational (UDAN)",
+    "rationale": {
+     "type": "commission_proposal",
+     "text": "North Bihar mass-market airport and the only non-Patna airport with recorded freight (see demand_evidence). Makhana, litchi, fish and mango belt (horticulture belt assumed; commodity air demand not obtained)."
+    },
+    "site_coordinates_lonlat": [
+     85.917,
+     26.195
+    ],
+    "site_coordinates_note": "approximate, schematic; site selection not done",
+    "icao_aerodrome_reference_code": {
+     "value": "4C",
+     "basis": "design_proposal",
+     "existing_code_status": "GAP (existing ICAO aerodrome reference codes not in obtained documents)",
+     "derivation": "existing/under-construction airport: class chosen by role and target aircraft: A320/B737 narrow-body: 2,500 m; Annex 14 number = reference field length class, letter = wingspan class"
+    },
+    "icao_location_indicator": {
+     "value": "VEDB",
+     "status": "UNVERIFIED (public ICAO convention; not in obtained documents)",
+     "evidence": "typed from convention; unverified"
+    },
+    "runway_m": {
+     "value": 2500,
+     "basis": "design_proposal",
+     "meaning": "design/required length for the reference code; NOT the existing runway",
+     "existing_runway_verified": null,
+     "existing_runway_status": "GAP (existing runway lengths not in obtained documents)",
+     "derivation": "A320/B737 narrow-body: 2,500 m"
+    },
+    "phase1_mppa": {
+     "value": 1.8,
+     "basis": "design_proposal",
+     "horizon": "FY2031-32 (6 years after base)"
+    },
+    "phase2_mppa": {
+     "value": 4.5,
+     "basis": "design_proposal",
+     "horizon": "FY2046-47 (15 further years; Vision 2047)"
+    },
+    "mppa_derivation": "FY2025-26 AAI total pax (verified); Phase-1 CAGR 15.0% (0.5 x observed FY25-26 YoY pax growth, clipped to [8%, 15%]; 15% where no YoY exists (new airport ramp-up)), observed YoY 48.0%; Phase-1 demand 1.79 M -> MPPA 1.8; Phase-2 CAGR 6% x 15 yrs -> 4.29 M -> MPPA 4.5 (rounded up)",
+    "design_peak_hour_pax": {
+     "phase1": 1080,
+     "phase2": 2700,
+     "basis": "design_proposal",
+     "derivation": "MPPA x 600 PHP per MPPA, the ratio implied by Bihta's verified 3,000 peak-hour pax at 5 M pax/yr (MoCA AR); small airports peak harder, so treat as lower bound"
+    },
+    "cargo_tpa": {
+     "phase1": 1363,
+     "phase2": 3267,
+     "basis": "design_proposal",
+     "unit": "tonnes per year",
+     "cold_chain_share": 0.3,
+     "cold_chain_tpa_phase1": 409,
+     "cold_chain_tpa_phase2": 980,
+     "cold_chain_share_basis": "design_proposal (no perishable air-freight data obtained)",
+     "derivation": "FY25-26 verified freight 589.1 t grown with the airport's pax CAGR"
+    },
+    "ground_link": {
+     "value": "Darbhanga-Samastipur-Muzaffarpur rail (RE-3) + NH-27/NH-57 + AIIMS-Darbhanga e-BRT",
+     "type": "commission_proposal"
+    },
+    "catchment_radius_km": 100,
+    "catchment": {
+     "radius_km": 100,
+     "radius_basis": "design_proposal",
+     "districts": [
+      "Begusarai",
+      "Darbhanga",
+      "Madhubani",
+      "Muzaffarpur",
+      "Saharsa",
+      "Samastipur",
+      "Sheohar",
+      "Sitamarhi",
+      "Supaul",
+      "Vaishali"
+     ],
+     "n_districts": 10,
+     "population_census_2011": 32162511,
+     "complete": true,
+     "missing": [],
+     "origin": "approximate airport site [lon,lat] (not surveyed)",
+     "method": "Bihar districts whose area-weighted polygon centroid lies within radius (straight line, not isochrone); Census 2011 PCA district totals (master); excludes Nepal/UP/Jharkhand/WB",
+     "source": {
+      "master_key": "districts.<district>.population_census_2011",
+      "document": "Census 2011 Primary Census Abstract",
+      "status": "VERIFIED"
+     }
+    },
+    "catchment_population": 32162511,
+    "demand_evidence": {
+     "airport_traffic": {
+      "master_key": "state.geo_infra.airport_traffic_fy2025_26",
+      "pax_fy2025_26": 774524,
+      "pax_fy2024_25": 523173,
+      "yoy_pct": 48.0,
+      "freight_t_fy2025_26": 589.1,
+      "source_org": "Airports Authority of India",
+      "url": "https://aaimgmt.aai.aero.in/files/traffic-news/en_69ea040b5e6bc.pdf",
+      "status": "VERIFIED"
+     },
+     "district_pointer": "districts.Darbhanga.airport_passengers_fy2025_26"
+    },
+    "verified_fact": {
+     "master_key": "state.geo_infra.airports",
+     "unit": "list",
+     "year": "2025",
+     "denominator": "airport status as published",
+     "source_org": "Ministry of Civil Aviation",
+     "document": "Annual Report 2025",
+     "url": "https://www.civilaviation.gov.in/sites/default/files/2026-04/annual-report-english-2025-moca.pdf",
+     "page": 137,
+     "status": "STATE_OR_REGION_ONLY",
+     "granularity": "state (Bihar)",
+     "note": "see state.geo_infra.airports entry for Darbhanga"
+    },
+    "flag": "Darbhanga FY25-26 pax 774,524 vs 523,173 = +48.0% YoY (verified); ramp-up growth, so design Phase-1 CAGR is capped at 15%"
+   },
+   {
+    "airport_key": "Gaya",
+    "airport": "Gaya (VEGY)",
+    "host_district": "Gaya",
+    "status": "operational (international)",
+    "rationale": {
+     "type": "commission_proposal",
+     "text": "Buddhist-circuit international charters; instrument approaches published (VEGY, MoCA AR). Demand-light with zero recorded freight (see demand_evidence), so capacity is held and growth is tied to tourism and IMC Gaya Phase-2 (PRS budget proposal). Wide-body charter capability and existing runway not obtained (GAP)."
+    },
+    "site_coordinates_lonlat": [
+     84.951,
+     24.744
+    ],
+    "site_coordinates_note": "approximate, schematic; site selection not done",
+    "icao_aerodrome_reference_code": {
+     "value": "4C",
+     "basis": "design_proposal",
+     "existing_code_status": "GAP (existing ICAO aerodrome reference codes not in obtained documents)",
+     "derivation": "existing/under-construction airport: class chosen by role and target aircraft: A320/B737 narrow-body: 2,500 m; Annex 14 number = reference field length class, letter = wingspan class"
+    },
+    "icao_location_indicator": {
+     "value": "VEGY",
+     "status": "VERIFIED",
+     "evidence": {
+      "file": "data/raw_extracted/moca_annual_report_2025.txt",
+      "line": 2849,
+      "text": "23 ILS or LOC Z RWY 28 Gaya Airport, Gaya: VEGY"
+     }
+    },
+    "runway_m": {
+     "value": 2500,
+     "basis": "design_proposal",
+     "meaning": "design/required length for the reference code; NOT the existing runway",
+     "existing_runway_verified": null,
+     "existing_runway_status": "GAP (existing runway lengths not in obtained documents)",
+     "derivation": "A320/B737 narrow-body: 2,500 m"
+    },
+    "phase1_mppa": {
+     "value": 0.6,
+     "basis": "design_proposal",
+     "horizon": "FY2031-32 (6 years after base)"
+    },
+    "phase2_mppa": {
+     "value": 1.5,
+     "basis": "design_proposal",
+     "horizon": "FY2046-47 (15 further years; Vision 2047)"
+    },
+    "mppa_derivation": "FY2025-26 AAI total pax (verified); Phase-1 CAGR 8.0% (0.5 x observed FY25-26 YoY pax growth, clipped to [8%, 15%]; 15% where no YoY exists (new airport ramp-up)), observed YoY 8.6%; Phase-1 demand 0.57 M -> MPPA 0.6; Phase-2 CAGR 6% x 15 yrs -> 1.36 M -> MPPA 1.5 (rounded up)",
+    "design_peak_hour_pax": {
+     "phase1": 360,
+     "phase2": 900,
+     "basis": "design_proposal",
+     "derivation": "MPPA x 600 PHP per MPPA, the ratio implied by Bihta's verified 3,000 peak-hour pax at 5 M pax/yr (MoCA AR); small airports peak harder, so treat as lower bound"
+    },
+    "cargo_tpa": {
+     "phase1": 456,
+     "phase2": 1141,
+     "basis": "design_proposal",
+     "unit": "tonnes per year",
+     "cold_chain_share": 0.1,
+     "cold_chain_tpa_phase1": 46,
+     "cold_chain_tpa_phase2": 114,
+     "cold_chain_share_basis": "design_proposal (no perishable air-freight data obtained)",
+     "derivation": "airport pax x Darbhanga observed intensity 0.76 kg/pax (lowest non-zero verified intensity); belly cargo only"
+    },
+    "ground_link": {
+     "value": "Gaya Junction (RE-5/RE-6) + Bodh Gaya BRT/e-BRT",
+     "type": "commission_proposal"
+    },
+    "catchment_radius_km": 100,
+    "catchment": {
+     "radius_km": 100,
+     "radius_basis": "design_proposal",
+     "districts": [
+      "Arwal",
+      "Aurangabad",
+      "Bhojpur",
+      "Gaya",
+      "Jehanabad",
+      "Nalanda",
+      "Nawada",
+      "Patna",
+      "Rohtas",
+      "Sheikhpura"
+     ],
+     "n_districts": 10,
+     "population_census_2011": 26017578,
+     "complete": true,
+     "missing": [],
+     "origin": "approximate airport site [lon,lat] (not surveyed)",
+     "method": "Bihar districts whose area-weighted polygon centroid lies within radius (straight line, not isochrone); Census 2011 PCA district totals (master); excludes Nepal/UP/Jharkhand/WB",
+     "source": {
+      "master_key": "districts.<district>.population_census_2011",
+      "document": "Census 2011 Primary Census Abstract",
+      "status": "VERIFIED"
+     }
+    },
+    "catchment_population": 26017578,
+    "demand_evidence": {
+     "airport_traffic": {
+      "master_key": "state.geo_infra.airport_traffic_fy2025_26",
+      "pax_fy2025_26": 357462,
+      "pax_fy2024_25": 329304,
+      "yoy_pct": 8.6,
+      "freight_t_fy2025_26": 0.0,
+      "source_org": "Airports Authority of India",
+      "url": "https://aaimgmt.aai.aero.in/files/traffic-news/en_69ea040b5e6bc.pdf",
+      "status": "VERIFIED"
+     },
+     "district_pointer": "districts.Gaya.airport_passengers_fy2025_26"
+    },
+    "verified_fact": {
+     "master_key": "state.geo_infra.airports",
+     "unit": "list",
+     "year": "2025",
+     "denominator": "airport status as published",
+     "source_org": "Ministry of Civil Aviation",
+     "document": "Annual Report 2025",
+     "url": "https://www.civilaviation.gov.in/sites/default/files/2026-04/annual-report-english-2025-moca.pdf",
+     "page": 137,
+     "status": "STATE_OR_REGION_ONLY",
+     "granularity": "state (Bihar)",
+     "note": "see state.geo_infra.airports entry for Gaya"
+    }
+   },
+   {
+    "airport_key": "Purnea",
+    "airport": "Purnea (Purnia)",
+    "host_district": "Purnia",
+    "status": "operational from 15.09.2025",
+    "rationale": {
+     "type": "commission_proposal",
+     "text": "Seemanchal and Kosi-Seemanchal gateway, opened 15.09.2025 (part-year in FY25-26). Banana, maize, makhana, jute belt (commodity air demand not obtained)."
+    },
+    "site_coordinates_lonlat": [
+     87.41,
+     25.75
+    ],
+    "site_coordinates_note": "approximate, schematic; site selection not done",
+    "icao_aerodrome_reference_code": {
+     "value": "4C",
+     "basis": "design_proposal",
+     "existing_code_status": "GAP (existing ICAO aerodrome reference codes not in obtained documents)",
+     "derivation": "existing/under-construction airport: class chosen by role and target aircraft: A320/B737 narrow-body: 2,500 m; Annex 14 number = reference field length class, letter = wingspan class"
+    },
+    "icao_location_indicator": {
+     "value": null,
+     "status": "GAP",
+     "evidence": "location indicator not obtained"
+    },
+    "runway_m": {
+     "value": 2500,
+     "basis": "design_proposal",
+     "meaning": "design/required length for the reference code; NOT the existing runway",
+     "existing_runway_verified": null,
+     "existing_runway_status": "GAP (existing runway lengths not in obtained documents)",
+     "derivation": "A320/B737 narrow-body: 2,500 m"
+    },
+    "phase1_mppa": {
+     "value": 0.9,
+     "basis": "design_proposal",
+     "horizon": "FY2031-32 (6 years after base)"
+    },
+    "phase2_mppa": {
+     "value": 2.5,
+     "basis": "design_proposal",
+     "horizon": "FY2046-47 (15 further years; Vision 2047)"
+    },
+    "mppa_derivation": "Purnea opened 15.09.2025 so FY25-26 (162,316) is a part-year; design base = March-2026 month (30,532, parsed from master verified_against AAI line) x 12 = 366,384; seasonality unknown; Phase-1 CAGR 15.0% (0.5 x observed FY25-26 YoY pax growth, clipped to [8%, 15%]; 15% where no YoY exists (new airport ramp-up)), observed YoY None%; Phase-1 demand 0.85 M -> MPPA 0.9; Phase-2 CAGR 6% x 15 yrs -> 2.03 M -> MPPA 2.5 (rounded up)",
+    "design_peak_hour_pax": {
+     "phase1": 540,
+     "phase2": 1500,
+     "basis": "design_proposal",
+     "derivation": "MPPA x 600 PHP per MPPA, the ratio implied by Bihta's verified 3,000 peak-hour pax at 5 M pax/yr (MoCA AR); small airports peak harder, so treat as lower bound"
+    },
+    "cargo_tpa": {
+     "phase1": 685,
+     "phase2": 1901,
+     "basis": "design_proposal",
+     "unit": "tonnes per year",
+     "cold_chain_share": 0.3,
+     "cold_chain_tpa_phase1": 206,
+     "cold_chain_tpa_phase2": 570,
+     "cold_chain_share_basis": "design_proposal (no perishable air-freight data obtained)",
+     "derivation": "airport pax x Darbhanga observed intensity 0.76 kg/pax (lowest non-zero verified intensity); belly cargo only"
+    },
+    "ground_link": {
+     "value": "Purnia-Katihar-Kishanganj rail (RE-2) + NH-27/NH-31",
+     "type": "commission_proposal"
+    },
+    "catchment_radius_km": 120,
+    "catchment": {
+     "radius_km": 120,
+     "radius_basis": "design_proposal",
+     "districts": [
+      "Araria",
+      "Banka",
+      "Bhagalpur",
+      "Katihar",
+      "Khagaria",
+      "Kishanganj",
+      "Madhepura",
+      "Munger",
+      "Purnia",
+      "Saharsa",
+      "Supaul"
+     ],
+     "n_districts": 11,
+     "population_census_2011": 25076296,
+     "complete": true,
+     "missing": [],
+     "origin": "approximate airport site [lon,lat] (not surveyed)",
+     "method": "Bihar districts whose area-weighted polygon centroid lies within radius (straight line, not isochrone); Census 2011 PCA district totals (master); excludes Nepal/UP/Jharkhand/WB",
+     "source": {
+      "master_key": "districts.<district>.population_census_2011",
+      "document": "Census 2011 Primary Census Abstract",
+      "status": "VERIFIED"
+     }
+    },
+    "catchment_population": 25076296,
+    "demand_evidence": {
+     "airport_traffic": {
+      "master_key": "state.geo_infra.airport_traffic_fy2025_26",
+      "pax_fy2025_26": 162316,
+      "pax_fy2024_25": 0,
+      "yoy_pct": null,
+      "freight_t_fy2025_26": 0.0,
+      "source_org": "Airports Authority of India",
+      "url": "https://aaimgmt.aai.aero.in/files/traffic-news/en_69ea040b5e6bc.pdf",
+      "status": "VERIFIED"
+     },
+     "district_pointer": "districts.Purnia.airport_passengers_fy2025_26"
+    },
+    "verified_fact": {
+     "master_key": "projects_and_schemes.purnea_interim_terminal",
+     "evidence": "Purnea Inauguration of Interim Terminal Building at Purnea 15.09.2025",
+     "url": "https://www.civilaviation.gov.in/sites/default/files/2026-04/annual-report-english-2025-moca.pdf",
+     "page": 137,
+     "status": "VERIFIED"
+    },
+    "flag": "FY25-26 pax is a part-year (opened 15.09.2025); no YoY; March-month annualisation used as the design base"
+   },
+   {
+    "airport_key": "Sultanganj-Bhagalpur",
+    "airport": "Sultanganj-Bhagalpur (greenfield, site TBD)",
+    "host_district": "Bhagalpur",
+    "status": "commission-proposal",
+    "rationale": {
+     "type": "commission_proposal",
+     "text": "Fills the east-central gap between Patna and Purnea (computed distances in demand_evidence); NW-1 Bhagalpur floating terminal and silk/mango cluster. Greenfield; land and siting study required."
+    },
+    "site_coordinates_lonlat": [
+     86.9,
+     25.25
+    ],
+    "site_coordinates_note": "approximate, schematic; site selection not done",
+    "icao_aerodrome_reference_code": {
+     "value": "3C",
+     "basis": "design_proposal",
+     "existing_code_status": "n/a (not built)",
+     "derivation": "proposed airport: class chosen from Phase-2 demand (>=2.0 M -> 4C narrow-body; 0.5-2.0 M -> 3C turboprop; <0.5 M -> 2B commuter): ATR-72/Dash-8 turboprop (field length 1,200-1,799 m class): 1,600 m; Annex 14 number = reference field length class, letter = wingspan class"
+    },
+    "icao_location_indicator": {
+     "value": null,
+     "status": "GAP",
+     "evidence": "n/a"
+    },
+    "runway_m": {
+     "value": 1600,
+     "basis": "design_proposal",
+     "meaning": "design/required length for the reference code; NOT the existing runway",
+     "existing_runway_verified": null,
+     "existing_runway_status": "n/a (not built)",
+     "derivation": "ATR-72/Dash-8 turboprop (field length 1,200-1,799 m class): 1,600 m"
+    },
+    "phase1_mppa": {
+     "value": 0.4,
+     "basis": "design_proposal",
+     "horizon": "FY2031-32 (6 years after base)"
+    },
+    "phase2_mppa": {
+     "value": 1.0,
+     "basis": "design_proposal",
+     "horizon": "FY2046-47 (15 further years; Vision 2047)"
+    },
+    "mppa_derivation": "no observed traffic. Nearest-airport-allocated (4 existing + Bhagalpur, Rajgir, Raxaul, Sasaram sites; Bihta merged with Patna; straight-line) Census-2011 pop 11,768,246 (districts Banka, Bhagalpur, Jamui, Khagaria, Munger, Saharsa) x benchmark propensity 20.6 pax per 1,000 pop (Gaya, the lowest of the three mature airports, observed FY25-26 pax / its own nearest-airport allocated pop) = 0.243 M at FY25-26 level; grown at 8%/yr x 6 -> Phase-1 0.39 M (MPPA 0.4); then 6% x 15 yrs -> 0.92 M (MPPA 1.0). Upper bound: no capture-rate or fare/price elasticity applied",
+    "design_peak_hour_pax": {
+     "phase1": 240,
+     "phase2": 600,
+     "basis": "design_proposal",
+     "derivation": "MPPA x 600 PHP per MPPA, the ratio implied by Bihta's verified 3,000 peak-hour pax at 5 M pax/yr (MoCA AR); small airports peak harder, so treat as lower bound"
+    },
+    "cargo_tpa": {
+     "phase1": 304,
+     "phase2": 761,
+     "basis": "design_proposal",
+     "unit": "tonnes per year",
+     "cold_chain_share": 0.3,
+     "cold_chain_tpa_phase1": 91,
+     "cold_chain_tpa_phase2": 228,
+     "cold_chain_share_basis": "design_proposal (no perishable air-freight data obtained)",
+     "derivation": "airport pax x Darbhanga observed intensity 0.76 kg/pax (lowest non-zero verified intensity); belly cargo only"
+    },
+    "ground_link": {
+     "value": "Bhagalpur/Sultanganj rail (RE-1) + NW-1 Bhagalpur terminal (verified) + NH-80",
+     "type": "commission_proposal"
+    },
+    "catchment_radius_km": 100,
+    "catchment": {
+     "radius_km": 100,
+     "radius_basis": "design_proposal",
+     "districts": [
+      "Banka",
+      "Begusarai",
+      "Bhagalpur",
+      "Jamui",
+      "Katihar",
+      "Khagaria",
+      "Lakhisarai",
+      "Madhepura",
+      "Munger",
+      "Purnia",
+      "Saharsa"
+     ],
+     "n_districts": 11,
+     "population_census_2011": 24077109,
+     "complete": true,
+     "missing": [],
+     "origin": "approximate airport site [lon,lat] (not surveyed)",
+     "method": "Bihar districts whose area-weighted polygon centroid lies within radius (straight line, not isochrone); Census 2011 PCA district totals (master); excludes Nepal/UP/Jharkhand/WB",
+     "source": {
+      "master_key": "districts.<district>.population_census_2011",
+      "document": "Census 2011 Primary Census Abstract",
+      "status": "VERIFIED"
+     }
+    },
+    "catchment_population": 24077109,
+    "demand_evidence": {
+     "nearest_existing_airport": "Purnea",
+     "distance_to_nearest_existing_km": 75.6,
+     "distance_to_bihta_km": 207.2,
+     "redundancy_flag": "overlaps an existing airport within 80 km - weak standalone case",
+     "allocated_districts": [
+      "Banka",
+      "Bhagalpur",
+      "Jamui",
+      "Khagaria",
+      "Munger",
+      "Saharsa"
+     ],
+     "allocated_population_census_2011": 11768246,
+     "allocation_basis": "nearest-airport (tier A network)"
+    },
+    "verified_fact": null
+   },
+   {
+    "airport_key": "Rajgir",
+    "airport": "Rajgir (greenfield / tourism strip)",
+    "host_district": "Nalanda",
+    "status": "commission-proposal",
+    "rationale": {
+     "type": "commission_proposal",
+     "text": "Nalanda-Rajgir heritage tourism. Weak standalone aviation case (nearest existing airports shown in demand_evidence); recommended only as turboprop/heli-tourism strip, lowest priority."
+    },
+    "site_coordinates_lonlat": [
+     85.42,
+     25.03
+    ],
+    "site_coordinates_note": "approximate, schematic; site selection not done",
+    "icao_aerodrome_reference_code": {
+     "value": "3C",
+     "basis": "design_proposal",
+     "existing_code_status": "n/a (not built)",
+     "derivation": "proposed airport: class chosen from Phase-2 demand (>=2.0 M -> 4C narrow-body; 0.5-2.0 M -> 3C turboprop; <0.5 M -> 2B commuter): ATR-72/Dash-8 turboprop (field length 1,200-1,799 m class): 1,600 m; Annex 14 number = reference field length class, letter = wingspan class"
+    },
+    "icao_location_indicator": {
+     "value": null,
+     "status": "GAP",
+     "evidence": "n/a"
+    },
+    "runway_m": {
+     "value": 1600,
+     "basis": "design_proposal",
+     "meaning": "design/required length for the reference code; NOT the existing runway",
+     "existing_runway_verified": null,
+     "existing_runway_status": "n/a (not built)",
+     "derivation": "ATR-72/Dash-8 turboprop (field length 1,200-1,799 m class): 1,600 m"
+    },
+    "phase1_mppa": {
+     "value": 0.3,
+     "basis": "design_proposal",
+     "horizon": "FY2031-32 (6 years after base)"
+    },
+    "phase2_mppa": {
+     "value": 0.7,
+     "basis": "design_proposal",
+     "horizon": "FY2046-47 (15 further years; Vision 2047)"
+    },
+    "mppa_derivation": "no observed traffic. Nearest-airport-allocated (4 existing + Bhagalpur, Rajgir, Raxaul, Sasaram sites; Bihta merged with Patna; straight-line) Census-2011 pop 7,859,366 (districts Jehanabad, Lakhisarai, Nalanda, Nawada, Sheikhpura) x benchmark propensity 20.6 pax per 1,000 pop (Gaya, the lowest of the three mature airports, observed FY25-26 pax / its own nearest-airport allocated pop) = 0.162 M at FY25-26 level; grown at 8%/yr x 6 -> Phase-1 0.26 M (MPPA 0.3); then 6% x 15 yrs -> 0.62 M (MPPA 0.7). Upper bound: no capture-rate or fare/price elasticity applied",
+    "design_peak_hour_pax": {
+     "phase1": 180,
+     "phase2": 420,
+     "basis": "design_proposal",
+     "derivation": "MPPA x 600 PHP per MPPA, the ratio implied by Bihta's verified 3,000 peak-hour pax at 5 M pax/yr (MoCA AR); small airports peak harder, so treat as lower bound"
+    },
+    "cargo_tpa": {
+     "phase1": 228,
+     "phase2": 532,
+     "basis": "design_proposal",
+     "unit": "tonnes per year",
+     "cold_chain_share": 0.1,
+     "cold_chain_tpa_phase1": 23,
+     "cold_chain_tpa_phase2": 53,
+     "cold_chain_share_basis": "design_proposal (no perishable air-freight data obtained)",
+     "derivation": "airport pax x Darbhanga observed intensity 0.76 kg/pax (lowest non-zero verified intensity); belly cargo only"
+    },
+    "ground_link": {
+     "value": "Rajgir-Nalanda heritage rail (RE-5 Magadh)",
+     "type": "commission_proposal"
+    },
+    "catchment_radius_km": 60,
+    "catchment": {
+     "radius_km": 60,
+     "radius_basis": "design_proposal",
+     "districts": [
+      "Jehanabad",
+      "Nalanda",
+      "Nawada",
+      "Patna",
+      "Sheikhpura"
+     ],
+     "n_districts": 5,
+     "population_census_2011": 12696919,
+     "complete": true,
+     "missing": [],
+     "origin": "approximate airport site [lon,lat] (not surveyed)",
+     "method": "Bihar districts whose area-weighted polygon centroid lies within radius (straight line, not isochrone); Census 2011 PCA district totals (master); excludes Nepal/UP/Jharkhand/WB",
+     "source": {
+      "master_key": "districts.<district>.population_census_2011",
+      "document": "Census 2011 Primary Census Abstract",
+      "status": "VERIFIED"
+     }
+    },
+    "catchment_population": 12696919,
+    "demand_evidence": {
+     "nearest_existing_airport": "Gaya",
+     "distance_to_nearest_existing_km": 57.0,
+     "distance_to_bihta_km": 82.4,
+     "redundancy_flag": "overlaps an existing airport within 80 km - weak standalone case",
+     "allocated_districts": [
+      "Jehanabad",
+      "Lakhisarai",
+      "Nalanda",
+      "Nawada",
+      "Sheikhpura"
+     ],
+     "allocated_population_census_2011": 7859366,
+     "allocation_basis": "nearest-airport (tier A network)"
+    },
+    "verified_fact": null
+   },
+   {
+    "airport_key": "Raxaul",
+    "airport": "Raxaul (border, old airstrip)",
+    "host_district": "East Champaran",
+    "status": "commission-proposal",
+    "rationale": {
+     "type": "commission_proposal",
+     "text": "Nepal border trade and Birgunj-side demand (Nepali demand not in Census-based catchment, excluded). Short-haul turboprops."
+    },
+    "site_coordinates_lonlat": [
+     84.85,
+     26.98
+    ],
+    "site_coordinates_note": "approximate, schematic; site selection not done",
+    "icao_aerodrome_reference_code": {
+     "value": "3C",
+     "basis": "design_proposal",
+     "existing_code_status": "n/a (not built)",
+     "derivation": "proposed airport: class chosen from Phase-2 demand (>=2.0 M -> 4C narrow-body; 0.5-2.0 M -> 3C turboprop; <0.5 M -> 2B commuter): ATR-72/Dash-8 turboprop (field length 1,200-1,799 m class): 1,600 m; Annex 14 number = reference field length class, letter = wingspan class"
+    },
+    "icao_location_indicator": {
+     "value": null,
+     "status": "GAP",
+     "evidence": "n/a"
+    },
+    "runway_m": {
+     "value": 1600,
+     "basis": "design_proposal",
+     "meaning": "design/required length for the reference code; NOT the existing runway",
+     "existing_runway_verified": null,
+     "existing_runway_status": "n/a (not built)",
+     "derivation": "ATR-72/Dash-8 turboprop (field length 1,200-1,799 m class): 1,600 m"
+    },
+    "phase1_mppa": {
+     "value": 0.5,
+     "basis": "design_proposal",
+     "horizon": "FY2031-32 (6 years after base)"
+    },
+    "phase2_mppa": {
+     "value": 1.0,
+     "basis": "design_proposal",
+     "horizon": "FY2046-47 (15 further years; Vision 2047)"
+    },
+    "mppa_derivation": "no observed traffic. Nearest-airport-allocated (4 existing + Bhagalpur, Rajgir, Raxaul, Sasaram sites; Bihta merged with Patna; straight-line) Census-2011 pop 12,252,671 (districts East Champaran, Gopalganj, Sheohar, West Champaran) x benchmark propensity 20.6 pax per 1,000 pop (Gaya, the lowest of the three mature airports, observed FY25-26 pax / its own nearest-airport allocated pop) = 0.253 M at FY25-26 level; grown at 8%/yr x 6 -> Phase-1 0.40 M (MPPA 0.5); then 6% x 15 yrs -> 0.96 M (MPPA 1.0). Upper bound: no capture-rate or fare/price elasticity applied",
+    "design_peak_hour_pax": {
+     "phase1": 300,
+     "phase2": 600,
+     "basis": "design_proposal",
+     "derivation": "MPPA x 600 PHP per MPPA, the ratio implied by Bihta's verified 3,000 peak-hour pax at 5 M pax/yr (MoCA AR); small airports peak harder, so treat as lower bound"
+    },
+    "cargo_tpa": {
+     "phase1": 380,
+     "phase2": 761,
+     "basis": "design_proposal",
+     "unit": "tonnes per year",
+     "cold_chain_share": 0.1,
+     "cold_chain_tpa_phase1": 38,
+     "cold_chain_tpa_phase2": 76,
+     "cold_chain_share_basis": "design_proposal (no perishable air-freight data obtained)",
+     "derivation": "airport pax x Darbhanga observed intensity 0.76 kg/pax (lowest non-zero verified intensity); belly cargo only"
+    },
+    "ground_link": {
+     "value": "Raxaul ICP + Motihari rail (RE-4) + NH-27/NH-527",
+     "type": "commission_proposal"
+    },
+    "catchment_radius_km": 80,
+    "catchment": {
+     "radius_km": 80,
+     "radius_basis": "design_proposal",
+     "districts": [
+      "East Champaran",
+      "Gopalganj",
+      "Sheohar",
+      "West Champaran"
+     ],
+     "n_districts": 4,
+     "population_census_2011": 12252671,
+     "complete": true,
+     "missing": [],
+     "origin": "approximate airport site [lon,lat] (not surveyed)",
+     "method": "Bihar districts whose area-weighted polygon centroid lies within radius (straight line, not isochrone); Census 2011 PCA district totals (master); excludes Nepal/UP/Jharkhand/WB",
+     "source": {
+      "master_key": "districts.<district>.population_census_2011",
+      "document": "Census 2011 Primary Census Abstract",
+      "status": "VERIFIED"
+     }
+    },
+    "catchment_population": 12252671,
+    "demand_evidence": {
+     "nearest_existing_airport": "Darbhanga",
+     "distance_to_nearest_existing_km": 137.4,
+     "distance_to_bihta_km": 155.7,
+     "redundancy_flag": "no existing airport within 80 km",
+     "allocated_districts": [
+      "East Champaran",
+      "Gopalganj",
+      "Sheohar",
+      "West Champaran"
+     ],
+     "allocated_population_census_2011": 12252671,
+     "allocation_basis": "nearest-airport (tier A network)"
+    },
+    "verified_fact": null
+   },
+   {
+    "airport_key": "Sasaram",
+    "airport": "Rohtas-Kaimur (Sasaram)",
+    "host_district": "Rohtas",
+    "status": "commission-proposal",
+    "rationale": {
+     "type": "commission_proposal",
+     "text": "Western plateau, Kaimur eco-tourism and Sasaram. Nearest existing airports shown in demand_evidence: low priority; justified only as a regional feeder."
+    },
+    "site_coordinates_lonlat": [
+     84.03,
+     24.95
+    ],
+    "site_coordinates_note": "approximate, schematic; site selection not done",
+    "icao_aerodrome_reference_code": {
+     "value": "3C",
+     "basis": "design_proposal",
+     "existing_code_status": "n/a (not built)",
+     "derivation": "proposed airport: class chosen from Phase-2 demand (>=2.0 M -> 4C narrow-body; 0.5-2.0 M -> 3C turboprop; <0.5 M -> 2B commuter): ATR-72/Dash-8 turboprop (field length 1,200-1,799 m class): 1,600 m; Annex 14 number = reference field length class, letter = wingspan class"
+    },
+    "icao_location_indicator": {
+     "value": null,
+     "status": "GAP",
+     "evidence": "n/a"
+    },
+    "runway_m": {
+     "value": 1600,
+     "basis": "design_proposal",
+     "meaning": "design/required length for the reference code; NOT the existing runway",
+     "existing_runway_verified": null,
+     "existing_runway_status": "n/a (not built)",
+     "derivation": "ATR-72/Dash-8 turboprop (field length 1,200-1,799 m class): 1,600 m"
+    },
+    "phase1_mppa": {
+     "value": 0.3,
+     "basis": "design_proposal",
+     "horizon": "FY2031-32 (6 years after base)"
+    },
+    "phase2_mppa": {
+     "value": 0.7,
+     "basis": "design_proposal",
+     "horizon": "FY2046-47 (15 further years; Vision 2047)"
+    },
+    "mppa_derivation": "no observed traffic. Nearest-airport-allocated (4 existing + Bhagalpur, Rajgir, Raxaul, Sasaram sites; Bihta merged with Patna; straight-line) Census-2011 pop 8,832,727 (districts Aurangabad, Buxar, Kaimur, Rohtas) x benchmark propensity 20.6 pax per 1,000 pop (Gaya, the lowest of the three mature airports, observed FY25-26 pax / its own nearest-airport allocated pop) = 0.182 M at FY25-26 level; grown at 8%/yr x 6 -> Phase-1 0.29 M (MPPA 0.3); then 6% x 15 yrs -> 0.69 M (MPPA 0.7). Upper bound: no capture-rate or fare/price elasticity applied",
+    "design_peak_hour_pax": {
+     "phase1": 180,
+     "phase2": 420,
+     "basis": "design_proposal",
+     "derivation": "MPPA x 600 PHP per MPPA, the ratio implied by Bihta's verified 3,000 peak-hour pax at 5 M pax/yr (MoCA AR); small airports peak harder, so treat as lower bound"
+    },
+    "cargo_tpa": {
+     "phase1": 228,
+     "phase2": 532,
+     "basis": "design_proposal",
+     "unit": "tonnes per year",
+     "cold_chain_share": 0.1,
+     "cold_chain_tpa_phase1": 23,
+     "cold_chain_tpa_phase2": 53,
+     "cold_chain_share_basis": "design_proposal (no perishable air-freight data obtained)",
+     "derivation": "airport pax x Darbhanga observed intensity 0.76 kg/pax (lowest non-zero verified intensity); belly cargo only"
+    },
+    "ground_link": {
+     "value": "Grand Chord/NH-19 Sasaram (RE-6)",
+     "type": "commission_proposal"
+    },
+    "catchment_radius_km": 80,
+    "catchment": {
+     "radius_km": 80,
+     "radius_basis": "design_proposal",
+     "districts": [
+      "Arwal",
+      "Aurangabad",
+      "Bhojpur",
+      "Buxar",
+      "Kaimur",
+      "Rohtas"
+     ],
+     "n_districts": 6,
+     "population_census_2011": 12261977,
+     "complete": true,
+     "missing": [],
+     "origin": "approximate airport site [lon,lat] (not surveyed)",
+     "method": "Bihar districts whose area-weighted polygon centroid lies within radius (straight line, not isochrone); Census 2011 PCA district totals (master); excludes Nepal/UP/Jharkhand/WB",
+     "source": {
+      "master_key": "districts.<district>.population_census_2011",
+      "document": "Census 2011 Primary Census Abstract",
+      "status": "VERIFIED"
+     }
+    },
+    "catchment_population": 12261977,
+    "demand_evidence": {
+     "nearest_existing_airport": "Gaya",
+     "distance_to_nearest_existing_km": 95.7,
+     "distance_to_bihta_km": 109.7,
+     "redundancy_flag": "no existing airport within 80 km",
+     "allocated_districts": [
+      "Aurangabad",
+      "Buxar",
+      "Kaimur",
+      "Rohtas"
+     ],
+     "allocated_population_census_2011": 8832727,
+     "allocation_basis": "nearest-airport (tier A network)"
+    },
+    "verified_fact": null
+   },
+   {
+    "airport_key": "Valmiki Nagar",
+    "airport": "Valmiki Nagar (UDAN, MoU 30.06.2025)",
+    "host_district": "West Champaran",
+    "status": "proposed-by-govt (AAI-Bihar MoU)",
+    "rationale": {
+     "type": "commission_proposal",
+     "text": "Verified MoU airport: eco-tourism and Gandak NW-37 head; very low demand, air-ambulance role."
+    },
+    "site_coordinates_lonlat": [
+     84.0,
+     27.38
+    ],
+    "site_coordinates_note": "approximate, schematic; site selection not done",
+    "icao_aerodrome_reference_code": {
+     "value": "2B",
+     "basis": "design_proposal",
+     "existing_code_status": "n/a (not built)",
+     "derivation": "proposed airport: class chosen from Phase-2 demand (>=2.0 M -> 4C narrow-body; 0.5-2.0 M -> 3C turboprop; <0.5 M -> 2B commuter): Do-228/Twin Otter-class commuter, ATR-42 upgradeable (field length 800-1,199 m class): 1,400 m incl. margin; Annex 14 number = reference field length class, letter = wingspan class"
+    },
+    "icao_location_indicator": {
+     "value": null,
+     "status": "GAP",
+     "evidence": "n/a"
+    },
+    "runway_m": {
+     "value": 1400,
+     "basis": "design_proposal",
+     "meaning": "design/required length for the reference code; NOT the existing runway",
+     "existing_runway_verified": null,
+     "existing_runway_status": "n/a (not built)",
+     "derivation": "Do-228/Twin Otter-class commuter, ATR-42 upgradeable (field length 800-1,199 m class): 1,400 m incl. margin"
+    },
+    "phase1_mppa": {
+     "value": 0.2,
+     "basis": "design_proposal",
+     "horizon": "FY2031-32 (6 years after base)"
+    },
+    "phase2_mppa": {
+     "value": 0.4,
+     "basis": "design_proposal",
+     "horizon": "FY2046-47 (15 further years; Vision 2047)"
+    },
+    "mppa_derivation": "no observed traffic. Host district only (UDAN-MoU strips assumed to feed, not capture) Census-2011 pop 3,935,042 (districts West Champaran) x benchmark propensity 20.6 pax per 1,000 pop (Gaya, the lowest of the three mature airports, observed FY25-26 pax / its own nearest-airport allocated pop) = 0.081 M at FY25-26 level; grown at 8%/yr x 6 -> Phase-1 0.13 M (MPPA 0.2); then 6% x 15 yrs -> 0.31 M (MPPA 0.4). Upper bound: no capture-rate or fare/price elasticity applied",
+    "design_peak_hour_pax": {
+     "phase1": 120,
+     "phase2": 240,
+     "basis": "design_proposal",
+     "derivation": "MPPA x 600 PHP per MPPA, the ratio implied by Bihta's verified 3,000 peak-hour pax at 5 M pax/yr (MoCA AR); small airports peak harder, so treat as lower bound"
+    },
+    "cargo_tpa": {
+     "phase1": 152,
+     "phase2": 304,
+     "basis": "design_proposal",
+     "unit": "tonnes per year",
+     "cold_chain_share": 0.1,
+     "cold_chain_tpa_phase1": 15,
+     "cold_chain_tpa_phase2": 30,
+     "cold_chain_share_basis": "design_proposal (no perishable air-freight data obtained)",
+     "derivation": "airport pax x Darbhanga observed intensity 0.76 kg/pax (lowest non-zero verified intensity); belly cargo only"
+    },
+    "ground_link": {
+     "value": "Bagaha rail + NW-37 Valmikinagar",
+     "type": "commission_proposal"
+    },
+    "catchment_radius_km": 60,
+    "catchment": {
+     "radius_km": 60,
+     "radius_basis": "design_proposal",
+     "districts": [
+      "West Champaran"
+     ],
+     "n_districts": 1,
+     "population_census_2011": 3935042,
+     "complete": true,
+     "missing": [],
+     "origin": "approximate airport site [lon,lat] (not surveyed)",
+     "method": "Bihar districts whose area-weighted polygon centroid lies within radius (straight line, not isochrone); Census 2011 PCA district totals (master); excludes Nepal/UP/Jharkhand/WB",
+     "source": {
+      "master_key": "districts.<district>.population_census_2011",
+      "document": "Census 2011 Primary Census Abstract",
+      "status": "VERIFIED"
+     }
+    },
+    "catchment_population": 3935042,
+    "demand_evidence": {
+     "nearest_existing_airport": "Patna",
+     "distance_to_nearest_existing_km": 226.5,
+     "distance_to_bihta_km": 218.1,
+     "redundancy_flag": "no existing airport within 80 km",
+     "allocated_districts": [
+      "West Champaran"
+     ],
+     "allocated_population_census_2011": 3935042,
+     "allocation_basis": "host district only"
+    },
+    "verified_fact": {
+     "master_key": "projects_and_schemes.udan_small_airports_bihar",
+     "text": "AAI-Bihar MoU 30.06.2025 names Birpur, Saharsa, Munger, Valmiki Nagar, Madhubani, Muzaffarpur",
+     "url": "https://www.civilaviation.gov.in/sites/default/files/2026-04/annual-report-english-2025-moca.pdf",
+     "page": 127,
+     "status": "VERIFIED"
+    }
+   },
+   {
+    "airport_key": "Birpur",
+    "airport": "Birpur (UDAN, MoU 30.06.2025)",
+    "host_district": "Supaul",
+    "status": "proposed-by-govt (AAI-Bihar MoU)",
+    "rationale": {
+     "type": "commission_proposal",
+     "text": "Verified MoU airport: Kosi flood-belt strip; disaster-response/air-ambulance role."
+    },
+    "site_coordinates_lonlat": [
+     86.95,
+     26.5
+    ],
+    "site_coordinates_note": "approximate, schematic; site selection not done",
+    "icao_aerodrome_reference_code": {
+     "value": "2B",
+     "basis": "design_proposal",
+     "existing_code_status": "n/a (not built)",
+     "derivation": "proposed airport: class chosen from Phase-2 demand (>=2.0 M -> 4C narrow-body; 0.5-2.0 M -> 3C turboprop; <0.5 M -> 2B commuter): Do-228/Twin Otter-class commuter, ATR-42 upgradeable (field length 800-1,199 m class): 1,400 m incl. margin; Annex 14 number = reference field length class, letter = wingspan class"
+    },
+    "icao_location_indicator": {
+     "value": null,
+     "status": "GAP",
+     "evidence": "n/a"
+    },
+    "runway_m": {
+     "value": 1400,
+     "basis": "design_proposal",
+     "meaning": "design/required length for the reference code; NOT the existing runway",
+     "existing_runway_verified": null,
+     "existing_runway_status": "n/a (not built)",
+     "derivation": "Do-228/Twin Otter-class commuter, ATR-42 upgradeable (field length 800-1,199 m class): 1,400 m incl. margin"
+    },
+    "phase1_mppa": {
+     "value": 0.1,
+     "basis": "design_proposal",
+     "horizon": "FY2031-32 (6 years after base)"
+    },
+    "phase2_mppa": {
+     "value": 0.2,
+     "basis": "design_proposal",
+     "horizon": "FY2046-47 (15 further years; Vision 2047)"
+    },
+    "mppa_derivation": "no observed traffic. Host district only (UDAN-MoU strips assumed to feed, not capture) Census-2011 pop 2,229,076 (districts Supaul) x benchmark propensity 20.6 pax per 1,000 pop (Gaya, the lowest of the three mature airports, observed FY25-26 pax / its own nearest-airport allocated pop) = 0.046 M at FY25-26 level; grown at 8%/yr x 6 -> Phase-1 0.07 M (MPPA 0.1); then 6% x 15 yrs -> 0.17 M (MPPA 0.2). Upper bound: no capture-rate or fare/price elasticity applied",
+    "design_peak_hour_pax": {
+     "phase1": 60,
+     "phase2": 120,
+     "basis": "design_proposal",
+     "derivation": "MPPA x 600 PHP per MPPA, the ratio implied by Bihta's verified 3,000 peak-hour pax at 5 M pax/yr (MoCA AR); small airports peak harder, so treat as lower bound"
+    },
+    "cargo_tpa": {
+     "phase1": 76,
+     "phase2": 152,
+     "basis": "design_proposal",
+     "unit": "tonnes per year",
+     "cold_chain_share": 0.1,
+     "cold_chain_tpa_phase1": 8,
+     "cold_chain_tpa_phase2": 15,
+     "cold_chain_share_basis": "design_proposal (no perishable air-freight data obtained)",
+     "derivation": "airport pax x Darbhanga observed intensity 0.76 kg/pax (lowest non-zero verified intensity); belly cargo only"
+    },
+    "ground_link": {
+     "value": "Supaul-Saharsa rail + Kosi barrage road",
+     "type": "commission_proposal"
+    },
+    "catchment_radius_km": 60,
+    "catchment": {
+     "radius_km": 60,
+     "radius_basis": "design_proposal",
+     "districts": [
+      "Araria",
+      "Supaul"
+     ],
+     "n_districts": 2,
+     "population_census_2011": 5040645,
+     "complete": true,
+     "missing": [],
+     "origin": "approximate airport site [lon,lat] (not surveyed)",
+     "method": "Bihar districts whose area-weighted polygon centroid lies within radius (straight line, not isochrone); Census 2011 PCA district totals (master); excludes Nepal/UP/Jharkhand/WB",
+     "source": {
+      "master_key": "districts.<district>.population_census_2011",
+      "document": "Census 2011 Primary Census Abstract",
+      "status": "VERIFIED"
+     }
+    },
+    "catchment_population": 5040645,
+    "demand_evidence": {
+     "nearest_existing_airport": "Purnea",
+     "distance_to_nearest_existing_km": 95.2,
+     "distance_to_bihta_km": 231.6,
+     "redundancy_flag": "no existing airport within 80 km",
+     "allocated_districts": [
+      "Supaul"
+     ],
+     "allocated_population_census_2011": 2229076,
+     "allocation_basis": "host district only"
+    },
+    "verified_fact": {
+     "master_key": "projects_and_schemes.udan_small_airports_bihar",
+     "text": "AAI-Bihar MoU 30.06.2025 names Birpur, Saharsa, Munger, Valmiki Nagar, Madhubani, Muzaffarpur",
+     "url": "https://www.civilaviation.gov.in/sites/default/files/2026-04/annual-report-english-2025-moca.pdf",
+     "page": 127,
+     "status": "VERIFIED"
+    }
+   },
+   {
+    "airport_key": "Saharsa",
+    "airport": "Saharsa (UDAN, MoU 30.06.2025)",
+    "host_district": "Saharsa",
+    "status": "proposed-by-govt (AAI-Bihar MoU)",
+    "rationale": {
+     "type": "commission_proposal",
+     "text": "Verified MoU airport, Kosi division HQ; turboprop strip, flood response."
+    },
+    "site_coordinates_lonlat": [
+     86.6,
+     25.88
+    ],
+    "site_coordinates_note": "approximate, schematic; site selection not done",
+    "icao_aerodrome_reference_code": {
+     "value": "2B",
+     "basis": "design_proposal",
+     "existing_code_status": "n/a (not built)",
+     "derivation": "proposed airport: class chosen from Phase-2 demand (>=2.0 M -> 4C narrow-body; 0.5-2.0 M -> 3C turboprop; <0.5 M -> 2B commuter): Do-228/Twin Otter-class commuter, ATR-42 upgradeable (field length 800-1,199 m class): 1,400 m incl. margin; Annex 14 number = reference field length class, letter = wingspan class"
+    },
+    "icao_location_indicator": {
+     "value": null,
+     "status": "GAP",
+     "evidence": "n/a"
+    },
+    "runway_m": {
+     "value": 1400,
+     "basis": "design_proposal",
+     "meaning": "design/required length for the reference code; NOT the existing runway",
+     "existing_runway_verified": null,
+     "existing_runway_status": "n/a (not built)",
+     "derivation": "Do-228/Twin Otter-class commuter, ATR-42 upgradeable (field length 800-1,199 m class): 1,400 m incl. margin"
+    },
+    "phase1_mppa": {
+     "value": 0.1,
+     "basis": "design_proposal",
+     "horizon": "FY2031-32 (6 years after base)"
+    },
+    "phase2_mppa": {
+     "value": 0.2,
+     "basis": "design_proposal",
+     "horizon": "FY2046-47 (15 further years; Vision 2047)"
+    },
+    "mppa_derivation": "no observed traffic. Host district only (UDAN-MoU strips assumed to feed, not capture) Census-2011 pop 1,900,661 (districts Saharsa) x benchmark propensity 20.6 pax per 1,000 pop (Gaya, the lowest of the three mature airports, observed FY25-26 pax / its own nearest-airport allocated pop) = 0.039 M at FY25-26 level; grown at 8%/yr x 6 -> Phase-1 0.06 M (MPPA 0.1); then 6% x 15 yrs -> 0.15 M (MPPA 0.2). Upper bound: no capture-rate or fare/price elasticity applied",
+    "design_peak_hour_pax": {
+     "phase1": 60,
+     "phase2": 120,
+     "basis": "design_proposal",
+     "derivation": "MPPA x 600 PHP per MPPA, the ratio implied by Bihta's verified 3,000 peak-hour pax at 5 M pax/yr (MoCA AR); small airports peak harder, so treat as lower bound"
+    },
+    "cargo_tpa": {
+     "phase1": 76,
+     "phase2": 152,
+     "basis": "design_proposal",
+     "unit": "tonnes per year",
+     "cold_chain_share": 0.1,
+     "cold_chain_tpa_phase1": 8,
+     "cold_chain_tpa_phase2": 15,
+     "cold_chain_share_basis": "design_proposal (no perishable air-freight data obtained)",
+     "derivation": "airport pax x Darbhanga observed intensity 0.76 kg/pax (lowest non-zero verified intensity); belly cargo only"
+    },
+    "ground_link": {
+     "value": "Saharsa Junction (RE-2 Kosi-Seemanchal loop)",
+     "type": "commission_proposal"
+    },
+    "catchment_radius_km": 60,
+    "catchment": {
+     "radius_km": 60,
+     "radius_basis": "design_proposal",
+     "districts": [
+      "Darbhanga",
+      "Khagaria",
+      "Madhepura",
+      "Saharsa",
+      "Supaul"
+     ],
+     "n_districts": 5,
+     "population_census_2011": 11735770,
+     "complete": true,
+     "missing": [],
+     "origin": "approximate airport site [lon,lat] (not surveyed)",
+     "method": "Bihar districts whose area-weighted polygon centroid lies within radius (straight line, not isochrone); Census 2011 PCA district totals (master); excludes Nepal/UP/Jharkhand/WB",
+     "source": {
+      "master_key": "districts.<district>.population_census_2011",
+      "document": "Census 2011 Primary Census Abstract",
+      "status": "VERIFIED"
+     }
+    },
+    "catchment_population": 11735770,
+    "demand_evidence": {
+     "nearest_existing_airport": "Darbhanga",
+     "distance_to_nearest_existing_km": 76.7,
+     "distance_to_bihta_km": 176.5,
+     "redundancy_flag": "overlaps an existing airport within 80 km - weak standalone case",
+     "allocated_districts": [
+      "Saharsa"
+     ],
+     "allocated_population_census_2011": 1900661,
+     "allocation_basis": "host district only"
+    },
+    "verified_fact": {
+     "master_key": "projects_and_schemes.udan_small_airports_bihar",
+     "text": "AAI-Bihar MoU 30.06.2025 names Birpur, Saharsa, Munger, Valmiki Nagar, Madhubani, Muzaffarpur",
+     "url": "https://www.civilaviation.gov.in/sites/default/files/2026-04/annual-report-english-2025-moca.pdf",
+     "page": 127,
+     "status": "VERIFIED"
+    }
+   },
+   {
+    "airport_key": "Munger",
+    "airport": "Munger (UDAN, MoU 30.06.2025)",
+    "host_district": "Munger",
+    "status": "proposed-by-govt (AAI-Bihar MoU)",
+    "rationale": {
+     "type": "commission_proposal",
+     "text": "Verified MoU airport, Munger division HQ; The greenfield Sultanganj-Bhagalpur airport and Munger are near alternatives (see overlap flags), not additive."
+    },
+    "site_coordinates_lonlat": [
+     86.47,
+     25.37
+    ],
+    "site_coordinates_note": "approximate, schematic; site selection not done",
+    "icao_aerodrome_reference_code": {
+     "value": "2B",
+     "basis": "design_proposal",
+     "existing_code_status": "n/a (not built)",
+     "derivation": "proposed airport: class chosen from Phase-2 demand (>=2.0 M -> 4C narrow-body; 0.5-2.0 M -> 3C turboprop; <0.5 M -> 2B commuter): Do-228/Twin Otter-class commuter, ATR-42 upgradeable (field length 800-1,199 m class): 1,400 m incl. margin; Annex 14 number = reference field length class, letter = wingspan class"
+    },
+    "icao_location_indicator": {
+     "value": null,
+     "status": "GAP",
+     "evidence": "n/a"
+    },
+    "runway_m": {
+     "value": 1400,
+     "basis": "design_proposal",
+     "meaning": "design/required length for the reference code; NOT the existing runway",
+     "existing_runway_verified": null,
+     "existing_runway_status": "n/a (not built)",
+     "derivation": "Do-228/Twin Otter-class commuter, ATR-42 upgradeable (field length 800-1,199 m class): 1,400 m incl. margin"
+    },
+    "phase1_mppa": {
+     "value": 0.1,
+     "basis": "design_proposal",
+     "horizon": "FY2031-32 (6 years after base)"
+    },
+    "phase2_mppa": {
+     "value": 0.2,
+     "basis": "design_proposal",
+     "horizon": "FY2046-47 (15 further years; Vision 2047)"
+    },
+    "mppa_derivation": "no observed traffic. Host district only (UDAN-MoU strips assumed to feed, not capture) Census-2011 pop 1,367,765 (districts Munger) x benchmark propensity 20.6 pax per 1,000 pop (Gaya, the lowest of the three mature airports, observed FY25-26 pax / its own nearest-airport allocated pop) = 0.028 M at FY25-26 level; grown at 8%/yr x 6 -> Phase-1 0.04 M (MPPA 0.1); then 6% x 15 yrs -> 0.11 M (MPPA 0.2). Upper bound: no capture-rate or fare/price elasticity applied",
+    "design_peak_hour_pax": {
+     "phase1": 60,
+     "phase2": 120,
+     "basis": "design_proposal",
+     "derivation": "MPPA x 600 PHP per MPPA, the ratio implied by Bihta's verified 3,000 peak-hour pax at 5 M pax/yr (MoCA AR); small airports peak harder, so treat as lower bound"
+    },
+    "cargo_tpa": {
+     "phase1": 76,
+     "phase2": 152,
+     "basis": "design_proposal",
+     "unit": "tonnes per year",
+     "cold_chain_share": 0.1,
+     "cold_chain_tpa_phase1": 8,
+     "cold_chain_tpa_phase2": 15,
+     "cold_chain_share_basis": "design_proposal (no perishable air-freight data obtained)",
+     "derivation": "airport pax x Darbhanga observed intensity 0.76 kg/pax (lowest non-zero verified intensity); belly cargo only"
+    },
+    "ground_link": {
+     "value": "Munger/Jamalpur rail (RE-1) + NW-1 Munger",
+     "type": "commission_proposal"
+    },
+    "catchment_radius_km": 60,
+    "catchment": {
+     "radius_km": 60,
+     "radius_basis": "design_proposal",
+     "districts": [
+      "Begusarai",
+      "Khagaria",
+      "Lakhisarai",
+      "Munger",
+      "Saharsa"
+     ],
+     "n_districts": 5,
+     "population_census_2011": 8906765,
+     "complete": true,
+     "missing": [],
+     "origin": "approximate airport site [lon,lat] (not surveyed)",
+     "method": "Bihar districts whose area-weighted polygon centroid lies within radius (straight line, not isochrone); Census 2011 PCA district totals (master); excludes Nepal/UP/Jharkhand/WB",
+     "source": {
+      "master_key": "districts.<district>.population_census_2011",
+      "document": "Census 2011 Primary Census Abstract",
+      "status": "VERIFIED"
+     }
+    },
+    "catchment_population": 8906765,
+    "demand_evidence": {
+     "nearest_existing_airport": "Purnea",
+     "distance_to_nearest_existing_km": 103.3,
+     "distance_to_bihta_km": 162.3,
+     "redundancy_flag": "no existing airport within 80 km",
+     "allocated_districts": [
+      "Munger"
+     ],
+     "allocated_population_census_2011": 1367765,
+     "allocation_basis": "host district only"
+    },
+    "verified_fact": {
+     "master_key": "projects_and_schemes.udan_small_airports_bihar",
+     "text": "AAI-Bihar MoU 30.06.2025 names Birpur, Saharsa, Munger, Valmiki Nagar, Madhubani, Muzaffarpur",
+     "url": "https://www.civilaviation.gov.in/sites/default/files/2026-04/annual-report-english-2025-moca.pdf",
+     "page": 127,
+     "status": "VERIFIED"
+    }
+   },
+   {
+    "airport_key": "Madhubani",
+    "airport": "Madhubani (UDAN, MoU 30.06.2025)",
+    "host_district": "Madhubani",
+    "status": "proposed-by-govt (AAI-Bihar MoU)",
+    "rationale": {
+     "type": "commission_proposal",
+     "text": "Verified MoU airport; Madhubani art tourism; close to Darbhanga (see redundancy flag), so largely redundant by straight-line distance."
+    },
+    "site_coordinates_lonlat": [
+     86.07,
+     26.35
+    ],
+    "site_coordinates_note": "approximate, schematic; site selection not done",
+    "icao_aerodrome_reference_code": {
+     "value": "2B",
+     "basis": "design_proposal",
+     "existing_code_status": "n/a (not built)",
+     "derivation": "proposed airport: class chosen from Phase-2 demand (>=2.0 M -> 4C narrow-body; 0.5-2.0 M -> 3C turboprop; <0.5 M -> 2B commuter): Do-228/Twin Otter-class commuter, ATR-42 upgradeable (field length 800-1,199 m class): 1,400 m incl. margin; Annex 14 number = reference field length class, letter = wingspan class"
+    },
+    "icao_location_indicator": {
+     "value": null,
+     "status": "GAP",
+     "evidence": "n/a"
+    },
+    "runway_m": {
+     "value": 1400,
+     "basis": "design_proposal",
+     "meaning": "design/required length for the reference code; NOT the existing runway",
+     "existing_runway_verified": null,
+     "existing_runway_status": "n/a (not built)",
+     "derivation": "Do-228/Twin Otter-class commuter, ATR-42 upgradeable (field length 800-1,199 m class): 1,400 m incl. margin"
+    },
+    "phase1_mppa": {
+     "value": 0.2,
+     "basis": "design_proposal",
+     "horizon": "FY2031-32 (6 years after base)"
+    },
+    "phase2_mppa": {
+     "value": 0.4,
+     "basis": "design_proposal",
+     "horizon": "FY2046-47 (15 further years; Vision 2047)"
+    },
+    "mppa_derivation": "no observed traffic. Host district only (UDAN-MoU strips assumed to feed, not capture) Census-2011 pop 4,487,379 (districts Madhubani) x benchmark propensity 20.6 pax per 1,000 pop (Gaya, the lowest of the three mature airports, observed FY25-26 pax / its own nearest-airport allocated pop) = 0.093 M at FY25-26 level; grown at 8%/yr x 6 -> Phase-1 0.15 M (MPPA 0.2); then 6% x 15 yrs -> 0.35 M (MPPA 0.4). Upper bound: no capture-rate or fare/price elasticity applied",
+    "design_peak_hour_pax": {
+     "phase1": 120,
+     "phase2": 240,
+     "basis": "design_proposal",
+     "derivation": "MPPA x 600 PHP per MPPA, the ratio implied by Bihta's verified 3,000 peak-hour pax at 5 M pax/yr (MoCA AR); small airports peak harder, so treat as lower bound"
+    },
+    "cargo_tpa": {
+     "phase1": 152,
+     "phase2": 304,
+     "basis": "design_proposal",
+     "unit": "tonnes per year",
+     "cold_chain_share": 0.1,
+     "cold_chain_tpa_phase1": 15,
+     "cold_chain_tpa_phase2": 30,
+     "cold_chain_share_basis": "design_proposal (no perishable air-freight data obtained)",
+     "derivation": "airport pax x Darbhanga observed intensity 0.76 kg/pax (lowest non-zero verified intensity); belly cargo only"
+    },
+    "ground_link": {
+     "value": "Madhubani-Darbhanga rail (RE-3)",
+     "type": "commission_proposal"
+    },
+    "catchment_radius_km": 60,
+    "catchment": {
+     "radius_km": 60,
+     "radius_basis": "design_proposal",
+     "districts": [
+      "Darbhanga",
+      "Madhubani",
+      "Sitamarhi"
+     ],
+     "n_districts": 3,
+     "population_census_2011": 11848338,
+     "complete": true,
+     "missing": [],
+     "origin": "approximate airport site [lon,lat] (not surveyed)",
+     "method": "Bihar districts whose area-weighted polygon centroid lies within radius (straight line, not isochrone); Census 2011 PCA district totals (master); excludes Nepal/UP/Jharkhand/WB",
+     "source": {
+      "master_key": "districts.<district>.population_census_2011",
+      "document": "Census 2011 Primary Census Abstract",
+      "status": "VERIFIED"
+     }
+    },
+    "catchment_population": 11848338,
+    "demand_evidence": {
+     "nearest_existing_airport": "Darbhanga",
+     "distance_to_nearest_existing_km": 23.0,
+     "distance_to_bihta_km": 147.4,
+     "redundancy_flag": "overlaps an existing airport within 80 km - weak standalone case",
+     "allocated_districts": [
+      "Madhubani"
+     ],
+     "allocated_population_census_2011": 4487379,
+     "allocation_basis": "host district only"
+    },
+    "verified_fact": {
+     "master_key": "projects_and_schemes.udan_small_airports_bihar",
+     "text": "AAI-Bihar MoU 30.06.2025 names Birpur, Saharsa, Munger, Valmiki Nagar, Madhubani, Muzaffarpur",
+     "url": "https://www.civilaviation.gov.in/sites/default/files/2026-04/annual-report-english-2025-moca.pdf",
+     "page": 127,
+     "status": "VERIFIED"
+    }
+   },
+   {
+    "airport_key": "Muzaffarpur",
+    "airport": "Muzaffarpur (UDAN, MoU 30.06.2025)",
+    "host_district": "Muzaffarpur",
+    "status": "proposed-by-govt (AAI-Bihar MoU)",
+    "rationale": {
+     "type": "commission_proposal",
+     "text": "Verified MoU airport; Tirhut division HQ and litchi belt. Darbhanga and Bihta are the nearest larger airports (see redundancy flag), so demand is shared."
+    },
+    "site_coordinates_lonlat": [
+     85.39,
+     26.12
+    ],
+    "site_coordinates_note": "approximate, schematic; site selection not done",
+    "icao_aerodrome_reference_code": {
+     "value": "2B",
+     "basis": "design_proposal",
+     "existing_code_status": "n/a (not built)",
+     "derivation": "proposed airport: class chosen from Phase-2 demand (>=2.0 M -> 4C narrow-body; 0.5-2.0 M -> 3C turboprop; <0.5 M -> 2B commuter): Do-228/Twin Otter-class commuter, ATR-42 upgradeable (field length 800-1,199 m class): 1,400 m incl. margin; Annex 14 number = reference field length class, letter = wingspan class"
+    },
+    "icao_location_indicator": {
+     "value": null,
+     "status": "GAP",
+     "evidence": "n/a"
+    },
+    "runway_m": {
+     "value": 1400,
+     "basis": "design_proposal",
+     "meaning": "design/required length for the reference code; NOT the existing runway",
+     "existing_runway_verified": null,
+     "existing_runway_status": "n/a (not built)",
+     "derivation": "Do-228/Twin Otter-class commuter, ATR-42 upgradeable (field length 800-1,199 m class): 1,400 m incl. margin"
+    },
+    "phase1_mppa": {
+     "value": 0.2,
+     "basis": "design_proposal",
+     "horizon": "FY2031-32 (6 years after base)"
+    },
+    "phase2_mppa": {
+     "value": 0.4,
+     "basis": "design_proposal",
+     "horizon": "FY2046-47 (15 further years; Vision 2047)"
+    },
+    "mppa_derivation": "no observed traffic. Host district only (UDAN-MoU strips assumed to feed, not capture) Census-2011 pop 4,801,062 (districts Muzaffarpur) x benchmark propensity 20.6 pax per 1,000 pop (Gaya, the lowest of the three mature airports, observed FY25-26 pax / its own nearest-airport allocated pop) = 0.099 M at FY25-26 level; grown at 8%/yr x 6 -> Phase-1 0.16 M (MPPA 0.2); then 6% x 15 yrs -> 0.38 M (MPPA 0.4). Upper bound: no capture-rate or fare/price elasticity applied",
+    "design_peak_hour_pax": {
+     "phase1": 120,
+     "phase2": 240,
+     "basis": "design_proposal",
+     "derivation": "MPPA x 600 PHP per MPPA, the ratio implied by Bihta's verified 3,000 peak-hour pax at 5 M pax/yr (MoCA AR); small airports peak harder, so treat as lower bound"
+    },
+    "cargo_tpa": {
+     "phase1": 152,
+     "phase2": 304,
+     "basis": "design_proposal",
+     "unit": "tonnes per year",
+     "cold_chain_share": 0.3,
+     "cold_chain_tpa_phase1": 46,
+     "cold_chain_tpa_phase2": 91,
+     "cold_chain_share_basis": "design_proposal (no perishable air-freight data obtained)",
+     "derivation": "airport pax x Darbhanga observed intensity 0.76 kg/pax (lowest non-zero verified intensity); belly cargo only"
+    },
+    "ground_link": {
+     "value": "Muzaffarpur Junction (RE-3, RE-4) + Tier-2 BRT",
+     "type": "commission_proposal"
+    },
+    "catchment_radius_km": 60,
+    "catchment": {
+     "radius_km": 60,
+     "radius_basis": "design_proposal",
+     "districts": [
+      "Muzaffarpur",
+      "Sheohar",
+      "Sitamarhi",
+      "Vaishali"
+     ],
+     "n_districts": 4,
+     "population_census_2011": 12375903,
+     "complete": true,
+     "missing": [],
+     "origin": "approximate airport site [lon,lat] (not surveyed)",
+     "method": "Bihar districts whose area-weighted polygon centroid lies within radius (straight line, not isochrone); Census 2011 PCA district totals (master); excludes Nepal/UP/Jharkhand/WB",
+     "source": {
+      "master_key": "districts.<district>.population_census_2011",
+      "document": "Census 2011 Primary Census Abstract",
+      "status": "VERIFIED"
+     }
+    },
+    "catchment_population": 12375903,
+    "demand_evidence": {
+     "nearest_existing_airport": "Darbhanga",
+     "distance_to_nearest_existing_km": 53.3,
+     "distance_to_bihta_km": 79.5,
+     "redundancy_flag": "overlaps an existing airport within 80 km - weak standalone case",
+     "allocated_districts": [
+      "Muzaffarpur"
+     ],
+     "allocated_population_census_2011": 4801062,
+     "allocation_basis": "host district only"
+    },
+    "verified_fact": {
+     "master_key": "projects_and_schemes.udan_small_airports_bihar",
+     "text": "AAI-Bihar MoU 30.06.2025 names Birpur, Saharsa, Munger, Valmiki Nagar, Madhubani, Muzaffarpur",
+     "url": "https://www.civilaviation.gov.in/sites/default/files/2026-04/annual-report-english-2025-moca.pdf",
+     "page": 127,
+     "status": "VERIFIED"
+    }
+   }
+  ],
+  "coverage_analysis": {
+   "existing_plus_bihta_districts_covered": 34,
+   "all_airports_districts_covered": 38,
+   "not_covered_by_any_airport_radius": [],
+   "existing_only_uncovered": [
+    "Jamui",
+    "Kaimur",
+    "Lakhisarai",
+    "West Champaran"
+   ],
+   "basis": "straight-line centroid-within-radius; Bihta/Patna treated separately for radius, one node for allocation"
+  },
+  "gaps": [
+   "Existing runway lengths and ICAO aerodrome reference codes",
+   "Terminal MPPA of Patna/Gaya/Darbhanga/Purnea",
+   "Bihta opening date",
+   "Perishable air-cargo share",
+   "Road-network isochrones (catchment is straight-line)"
+  ]
+ },
+ "public_transport": {
+  "regional_rail_loops": {
+   "type": "commission_proposal",
+   "standard": "German RE/S-Bahn analogue: electric EMU, 110-160 km/h, clock-face (Taktfahrplan) 60-min base / 30-min peak, integrated state tariff and through-ticketing with e-bus grid",
+   "baseline_verified": {
+    "rail_route_length_state": {
+     "master_key": "state.geo_infra.rail_route",
+     "value": 4015.0,
+     "unit": "km",
+     "year": "2025",
+     "denominator": "railway route length, end-March",
+     "source_org": "Reserve Bank of India",
+     "document": "Handbook of Statistics on Indian States 2025-26",
+     "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/0HSIS30112026_FL51CD1464EA2843638B1C96BC30BE2889.PDF",
+     "page": 332,
+     "status": "STATE_OR_REGION_ONLY",
+     "granularity": "state (Bihar)"
+    }
+   },
+   "assumptions": {
+    "circuity_rail": 1.25,
+    "re_commercial_speed_kmh": 80,
+    "re_top_speed_kmh": "110-160",
+    "re_layover_factor": 1.1
+   },
+   "loops": [
+    {
+     "type": "commission_proposal",
+     "id": "RE-1",
+     "name": "Ganga Corridor (Buxar-Bhagalpur)",
+     "topology": "line/spur",
+     "district_hq_stops": [
+      "Buxar",
+      "Bhojpur",
+      "Patna",
+      "Lakhisarai",
+      "Munger",
+      "Bhagalpur"
+     ],
+     "division_hqs_served": [
+      "Bhagalpur",
+      "Munger",
+      "Patna"
+     ],
+     "division_hq_stops": [
+      "Bhagalpur",
+      "Munger",
+      "Patna"
+     ],
+     "length_km": 405.3,
+     "length_derivation": "sum of great-circle legs between approximate district-HQ coordinates x 1.25 rail circuity (design_proposal); existing line/electrification status NOT verified",
+     "service": {
+      "basis": "design_proposal",
+      "top_speed_kmh": "110-160",
+      "commercial_speed_kmh": 80,
+      "cycle_time_h": 10.13,
+      "base_headway_min": 60,
+      "peak_headway_min": 30,
+      "trainsets_base": 12,
+      "trainsets_peak": 24,
+      "derivation": "cycle = (loop length, or 2 x line length) / 80 km/h; base trainsets = ceil(cycle x 1.1 layover) at 60-min headway, x2 for the two directions of a closed ring; peak (30-min) doubles"
+     },
+     "population_served_census_2011_district_totals": 15679667,
+     "population_note": "sum of Census-2011 totals of districts having a stop (districts, not station catchments)",
+     "polyline_lonlat": [
+      [
+       83.98,
+       25.57
+      ],
+      [
+       84.66,
+       25.56
+      ],
+      [
+       85.14,
+       25.61
+      ],
+      [
+       86.1,
+       25.17
+      ],
+      [
+       86.47,
+       25.38
+      ],
+      [
+       87.0,
+       25.24
+      ]
+     ]
+    },
+    {
+     "type": "commission_proposal",
+     "id": "RE-2",
+     "name": "Kosi-Seemanchal Ring",
+     "topology": "closed ring (clock-face loop)",
+     "district_hq_stops": [
+      "Bhagalpur",
+      "Khagaria",
+      "Saharsa",
+      "Madhepura",
+      "Purnia",
+      "Katihar"
+     ],
+     "division_hqs_served": [
+      "Bhagalpur",
+      "Kosi",
+      "Purnia"
+     ],
+     "division_hq_stops": [
+      "Bhagalpur",
+      "Saharsa",
+      "Purnia"
+     ],
+     "length_km": 361.1,
+     "length_derivation": "sum of great-circle legs between approximate district-HQ coordinates x 1.25 rail circuity (design_proposal); existing line/electrification status NOT verified",
+     "service": {
+      "basis": "design_proposal",
+      "top_speed_kmh": "110-160",
+      "commercial_speed_kmh": 80,
+      "cycle_time_h": 4.51,
+      "base_headway_min": 60,
+      "peak_headway_min": 30,
+      "trainsets_base": 10,
+      "trainsets_peak": 20,
+      "derivation": "cycle = (loop length, or 2 x line length) / 80 km/h; base trainsets = ceil(cycle x 1.1 layover) at 60-min headway, x2 for the two directions of a closed ring; peak (30-min) doubles"
+     },
+     "population_served_census_2011_district_totals": 14942723,
+     "population_note": "sum of Census-2011 totals of districts having a stop (districts, not station catchments)",
+     "polyline_lonlat": [
+      [
+       87.0,
+       25.24
+      ],
+      [
+       86.47,
+       25.5
+      ],
+      [
+       86.6,
+       25.88
+      ],
+      [
+       86.79,
+       25.92
+      ],
+      [
+       87.47,
+       25.78
+      ],
+      [
+       87.57,
+       25.54
+      ],
+      [
+       87.0,
+       25.24
+      ]
+     ]
+    },
+    {
+     "type": "commission_proposal",
+     "id": "RE-3",
+     "name": "Mithila Ring",
+     "topology": "closed ring (clock-face loop)",
+     "district_hq_stops": [
+      "Patna",
+      "Vaishali",
+      "Muzaffarpur",
+      "Darbhanga",
+      "Samastipur",
+      "Begusarai"
+     ],
+     "division_hqs_served": [
+      "Darbhanga",
+      "Patna",
+      "Tirhut"
+     ],
+     "division_hq_stops": [
+      "Darbhanga",
+      "Patna",
+      "Muzaffarpur"
+     ],
+     "length_km": 388.4,
+     "length_derivation": "sum of great-circle legs between approximate district-HQ coordinates x 1.25 rail circuity (design_proposal); existing line/electrification status NOT verified",
+     "service": {
+      "basis": "design_proposal",
+      "top_speed_kmh": "110-160",
+      "commercial_speed_kmh": 80,
+      "cycle_time_h": 4.86,
+      "base_headway_min": 60,
+      "peak_headway_min": 30,
+      "trainsets_base": 12,
+      "trainsets_peak": 24,
+      "derivation": "cycle = (loop length, or 2 x line length) / 80 km/h; base trainsets = ceil(cycle x 1.1 layover) at 60-min headway, x2 for the two directions of a closed ring; peak (30-min) doubles"
+     },
+     "population_served_census_2011_district_totals": 25304040,
+     "population_note": "sum of Census-2011 totals of districts having a stop (districts, not station catchments)",
+     "polyline_lonlat": [
+      [
+       85.14,
+       25.61
+      ],
+      [
+       85.21,
+       25.69
+      ],
+      [
+       85.39,
+       26.12
+      ],
+      [
+       85.9,
+       26.16
+      ],
+      [
+       85.78,
+       25.86
+      ],
+      [
+       86.13,
+       25.42
+      ],
+      [
+       85.14,
+       25.61
+      ]
+     ]
+    },
+    {
+     "type": "commission_proposal",
+     "id": "RE-4",
+     "name": "Saran-Champaran Ring",
+     "topology": "closed ring (clock-face loop)",
+     "district_hq_stops": [
+      "Vaishali",
+      "Saran",
+      "Siwan",
+      "Gopalganj",
+      "West Champaran",
+      "East Champaran",
+      "Muzaffarpur"
+     ],
+     "division_hqs_served": [
+      "Saran",
+      "Tirhut"
+     ],
+     "division_hq_stops": [
+      "Saran",
+      "Muzaffarpur"
+     ],
+     "length_km": 434.8,
+     "length_derivation": "sum of great-circle legs between approximate district-HQ coordinates x 1.25 rail circuity (design_proposal); existing line/electrification status NOT verified",
+     "service": {
+      "basis": "design_proposal",
+      "top_speed_kmh": "110-160",
+      "commercial_speed_kmh": 80,
+      "cycle_time_h": 5.43,
+      "base_headway_min": 60,
+      "peak_headway_min": 30,
+      "trainsets_base": 12,
+      "trainsets_peak": 24,
+      "derivation": "cycle = (loop length, or 2 x line length) / 80 km/h; base trainsets = ceil(cycle x 1.1 layover) at 60-min headway, x2 for the two directions of a closed ring; peak (30-min) doubles"
+     },
+     "population_served_census_2011_district_totals": 27174834,
+     "population_note": "sum of Census-2011 totals of districts having a stop (districts, not station catchments)",
+     "polyline_lonlat": [
+      [
+       85.21,
+       25.69
+      ],
+      [
+       84.73,
+       25.78
+      ],
+      [
+       84.36,
+       26.22
+      ],
+      [
+       84.44,
+       26.47
+      ],
+      [
+       84.5,
+       26.8
+      ],
+      [
+       84.92,
+       26.65
+      ],
+      [
+       85.39,
+       26.12
+      ],
+      [
+       85.21,
+       25.69
+      ]
+     ]
+    },
+    {
+     "type": "commission_proposal",
+     "id": "RE-5",
+     "name": "Magadh Ring",
+     "topology": "closed ring (clock-face loop)",
+     "district_hq_stops": [
+      "Patna",
+      "Nalanda",
+      "Nawada",
+      "Gaya",
+      "Jehanabad"
+     ],
+     "division_hqs_served": [
+      "Magadh",
+      "Patna"
+     ],
+     "division_hq_stops": [
+      "Gaya",
+      "Patna"
+     ],
+     "length_km": 302.4,
+     "length_derivation": "sum of great-circle legs between approximate district-HQ coordinates x 1.25 rail circuity (design_proposal); existing line/electrification status NOT verified",
+     "service": {
+      "basis": "design_proposal",
+      "top_speed_kmh": "110-160",
+      "commercial_speed_kmh": 80,
+      "cycle_time_h": 3.78,
+      "base_headway_min": 60,
+      "peak_headway_min": 30,
+      "trainsets_base": 10,
+      "trainsets_peak": 20,
+      "derivation": "cycle = (loop length, or 2 x line length) / 80 km/h; base trainsets = ceil(cycle x 1.1 layover) at 60-min headway, x2 for the two directions of a closed ring; peak (30-min) doubles"
+     },
+     "population_served_census_2011_district_totals": 16451995,
+     "population_note": "sum of Census-2011 totals of districts having a stop (districts, not station catchments)",
+     "polyline_lonlat": [
+      [
+       85.14,
+       25.61
+      ],
+      [
+       85.52,
+       25.2
+      ],
+      [
+       85.54,
+       24.88
+      ],
+      [
+       85.01,
+       24.8
+      ],
+      [
+       84.99,
+       25.21
+      ],
+      [
+       85.14,
+       25.61
+      ]
+     ]
+    },
+    {
+     "type": "commission_proposal",
+     "id": "RE-6",
+     "name": "Shahabad-Magadh Ring",
+     "topology": "closed ring (clock-face loop)",
+     "district_hq_stops": [
+      "Gaya",
+      "Aurangabad",
+      "Kaimur",
+      "Rohtas",
+      "Buxar",
+      "Bhojpur",
+      "Patna",
+      "Jehanabad"
+     ],
+     "division_hqs_served": [
+      "Magadh",
+      "Patna"
+     ],
+     "division_hq_stops": [
+      "Gaya",
+      "Patna"
+     ],
+     "length_km": 587.4,
+     "length_derivation": "sum of great-circle legs between approximate district-HQ coordinates x 1.25 rail circuity (design_proposal); existing line/electrification status NOT verified",
+     "service": {
+      "basis": "design_proposal",
+      "top_speed_kmh": "110-160",
+      "commercial_speed_kmh": 80,
+      "cycle_time_h": 7.34,
+      "base_headway_min": 60,
+      "peak_headway_min": 30,
+      "trainsets_base": 18,
+      "trainsets_peak": 36,
+      "derivation": "cycle = (loop length, or 2 x line length) / 80 km/h; base trainsets = ceil(cycle x 1.1 layover) at 60-min headway, x2 for the two directions of a closed ring; peak (30-min) doubles"
+     },
+     "population_served_census_2011_district_totals": 22916330,
+     "population_note": "sum of Census-2011 totals of districts having a stop (districts, not station catchments)",
+     "polyline_lonlat": [
+      [
+       85.01,
+       24.8
+      ],
+      [
+       84.37,
+       24.75
+      ],
+      [
+       83.61,
+       25.04
+      ],
+      [
+       84.03,
+       24.95
+      ],
+      [
+       83.98,
+       25.57
+      ],
+      [
+       84.66,
+       25.56
+      ],
+      [
+       85.14,
+       25.61
+      ],
+      [
+       84.99,
+       25.21
+      ],
+      [
+       85.01,
+       24.8
+      ]
+     ]
+    },
+    {
+     "type": "commission_proposal",
+     "id": "RE-7",
+     "name": "Seemanchal-Terai Spur (non-loop branches)",
+     "topology": "line/spur",
+     "district_hq_stops": [
+      "Purnia",
+      "Araria",
+      "Kishanganj"
+     ],
+     "division_hqs_served": [
+      "Purnia"
+     ],
+     "division_hq_stops": [
+      "Purnia"
+     ],
+     "length_km": 105.9,
+     "length_derivation": "sum of great-circle legs between approximate district-HQ coordinates x 1.25 rail circuity (design_proposal); existing line/electrification status NOT verified",
+     "service": {
+      "basis": "design_proposal",
+      "top_speed_kmh": "110-160",
+      "commercial_speed_kmh": 80,
+      "cycle_time_h": 2.65,
+      "base_headway_min": 60,
+      "peak_headway_min": 30,
+      "trainsets_base": 3,
+      "trainsets_peak": 6,
+      "derivation": "cycle = (loop length, or 2 x line length) / 80 km/h; base trainsets = ceil(cycle x 1.1 layover) at 60-min headway, x2 for the two directions of a closed ring; peak (30-min) doubles"
+     },
+     "population_served_census_2011_district_totals": 7766588,
+     "population_note": "sum of Census-2011 totals of districts having a stop (districts, not station catchments)",
+     "polyline_lonlat": [
+      [
+       87.47,
+       25.78
+      ],
+      [
+       87.52,
+       26.15
+      ],
+      [
+       87.95,
+       26.1
+      ]
+     ]
+    },
+    {
+     "type": "commission_proposal",
+     "id": "RE-8",
+     "name": "Mithila-Himalaya Spur (non-loop branches)",
+     "topology": "line/spur",
+     "district_hq_stops": [
+      "Darbhanga",
+      "Madhubani",
+      "Sitamarhi",
+      "Sheohar",
+      "Muzaffarpur"
+     ],
+     "division_hqs_served": [
+      "Darbhanga",
+      "Tirhut"
+     ],
+     "division_hq_stops": [
+      "Darbhanga",
+      "Muzaffarpur"
+     ],
+     "length_km": 195.6,
+     "length_derivation": "sum of great-circle legs between approximate district-HQ coordinates x 1.25 rail circuity (design_proposal); existing line/electrification status NOT verified",
+     "service": {
+      "basis": "design_proposal",
+      "top_speed_kmh": "110-160",
+      "commercial_speed_kmh": 80,
+      "cycle_time_h": 4.89,
+      "base_headway_min": 60,
+      "peak_headway_min": 30,
+      "trainsets_base": 6,
+      "trainsets_peak": 12,
+      "derivation": "cycle = (loop length, or 2 x line length) / 80 km/h; base trainsets = ceil(cycle x 1.1 layover) at 60-min headway, x2 for the two directions of a closed ring; peak (30-min) doubles"
+     },
+     "population_served_census_2011_district_totals": 17305646,
+     "population_note": "sum of Census-2011 totals of districts having a stop (districts, not station catchments)",
+     "polyline_lonlat": [
+      [
+       85.9,
+       26.16
+      ],
+      [
+       86.07,
+       26.35
+      ],
+      [
+       85.49,
+       26.59
+      ],
+      [
+       85.3,
+       26.52
+      ],
+      [
+       85.39,
+       26.12
+      ]
+     ]
+    },
+    {
+     "type": "commission_proposal",
+     "id": "RE-9",
+     "name": "Kosi-North Spur",
+     "topology": "line/spur",
+     "district_hq_stops": [
+      "Saharsa",
+      "Supaul"
+     ],
+     "division_hqs_served": [
+      "Kosi"
+     ],
+     "division_hq_stops": [
+      "Saharsa"
+     ],
+     "length_km": 33.4,
+     "length_derivation": "sum of great-circle legs between approximate district-HQ coordinates x 1.25 rail circuity (design_proposal); existing line/electrification status NOT verified",
+     "service": {
+      "basis": "design_proposal",
+      "top_speed_kmh": "110-160",
+      "commercial_speed_kmh": 80,
+      "cycle_time_h": 0.83,
+      "base_headway_min": 60,
+      "peak_headway_min": 30,
+      "trainsets_base": 1,
+      "trainsets_peak": 2,
+      "derivation": "cycle = (loop length, or 2 x line length) / 80 km/h; base trainsets = ceil(cycle x 1.1 layover) at 60-min headway, x2 for the two directions of a closed ring; peak (30-min) doubles"
+     },
+     "population_served_census_2011_district_totals": 4129737,
+     "population_note": "sum of Census-2011 totals of districts having a stop (districts, not station catchments)",
+     "polyline_lonlat": [
+      [
+       86.6,
+       25.88
+      ],
+      [
+       86.6,
+       26.12
+      ]
+     ]
+    },
+    {
+     "type": "commission_proposal",
+     "id": "RE-10",
+     "name": "Munger-South Spur",
+     "topology": "line/spur",
+     "district_hq_stops": [
+      "Munger",
+      "Sheikhpura",
+      "Jamui",
+      "Banka",
+      "Bhagalpur"
+     ],
+     "division_hqs_served": [
+      "Bhagalpur",
+      "Munger"
+     ],
+     "division_hq_stops": [
+      "Bhagalpur",
+      "Munger"
+     ],
+     "length_km": 287.3,
+     "length_derivation": "sum of great-circle legs between approximate district-HQ coordinates x 1.25 rail circuity (design_proposal); existing line/electrification status NOT verified",
+     "service": {
+      "basis": "design_proposal",
+      "top_speed_kmh": "110-160",
+      "commercial_speed_kmh": 80,
+      "cycle_time_h": 7.18,
+      "base_headway_min": 60,
+      "peak_headway_min": 30,
+      "trainsets_base": 8,
+      "trainsets_peak": 16,
+      "derivation": "cycle = (loop length, or 2 x line length) / 80 km/h; base trainsets = ceil(cycle x 1.1 layover) at 60-min headway, x2 for the two directions of a closed ring; peak (30-min) doubles"
+     },
+     "population_served_census_2011_district_totals": 8837041,
+     "population_note": "sum of Census-2011 totals of districts having a stop (districts, not station catchments)",
+     "polyline_lonlat": [
+      [
+       86.47,
+       25.38
+      ],
+      [
+       85.84,
+       25.14
+      ],
+      [
+       86.22,
+       24.92
+      ],
+      [
+       86.98,
+       24.89
+      ],
+      [
+       87.0,
+       25.24
+      ]
+     ]
+    }
+   ],
+   "division_hq_coverage": {
+    "required": 9,
+    "covered": 9,
+    "all_9_covered": true,
+    "map_division_to_hq": {
+     "Patna": "Patna",
+     "Tirhut": "Muzaffarpur",
+     "Munger": "Munger",
+     "Magadh": "Gaya",
+     "Purnia": "Purnia",
+     "Darbhanga": "Darbhanga",
+     "Saran": "Saran",
+     "Kosi": "Saharsa",
+     "Bhagalpur": "Bhagalpur"
+    },
+    "map_division_to_loops": {
+     "Bhagalpur": [
+      "RE-1",
+      "RE-2",
+      "RE-10"
+     ],
+     "Munger": [
+      "RE-1",
+      "RE-10"
+     ],
+     "Patna": [
+      "RE-1",
+      "RE-3",
+      "RE-5",
+      "RE-6"
+     ],
+     "Kosi": [
+      "RE-2",
+      "RE-9"
+     ],
+     "Purnia": [
+      "RE-2",
+      "RE-7"
+     ],
+     "Darbhanga": [
+      "RE-3",
+      "RE-8"
+     ],
+     "Tirhut": [
+      "RE-3",
+      "RE-4",
+      "RE-8"
+     ],
+     "Saran": [
+      "RE-4"
+     ],
+     "Magadh": [
+      "RE-5",
+      "RE-6"
+     ]
+    }
+   },
+   "districts_without_rail_loop_stop": [
+    "Arwal"
+   ],
+   "note": "Alignments use district-HQ pairs; line existence, doubling, electrification and clearance are NOT verified (master has only the state route length) - listed in gaps.",
+   "polylines": [
+    {
+     "id": "RE-1",
+     "name": "Ganga Corridor (Buxar-Bhagalpur)",
+     "coords_lonlat": [
+      [
+       83.98,
+       25.57
+      ],
+      [
+       84.66,
+       25.56
+      ],
+      [
+       85.14,
+       25.61
+      ],
+      [
+       86.1,
+       25.17
+      ],
+      [
+       86.47,
+       25.38
+      ],
+      [
+       87.0,
+       25.24
+      ]
+     ]
+    },
+    {
+     "id": "RE-2",
+     "name": "Kosi-Seemanchal Ring",
+     "coords_lonlat": [
+      [
+       87.0,
+       25.24
+      ],
+      [
+       86.47,
+       25.5
+      ],
+      [
+       86.6,
+       25.88
+      ],
+      [
+       86.79,
+       25.92
+      ],
+      [
+       87.47,
+       25.78
+      ],
+      [
+       87.57,
+       25.54
+      ],
+      [
+       87.0,
+       25.24
+      ]
+     ]
+    },
+    {
+     "id": "RE-3",
+     "name": "Mithila Ring",
+     "coords_lonlat": [
+      [
+       85.14,
+       25.61
+      ],
+      [
+       85.21,
+       25.69
+      ],
+      [
+       85.39,
+       26.12
+      ],
+      [
+       85.9,
+       26.16
+      ],
+      [
+       85.78,
+       25.86
+      ],
+      [
+       86.13,
+       25.42
+      ],
+      [
+       85.14,
+       25.61
+      ]
+     ]
+    },
+    {
+     "id": "RE-4",
+     "name": "Saran-Champaran Ring",
+     "coords_lonlat": [
+      [
+       85.21,
+       25.69
+      ],
+      [
+       84.73,
+       25.78
+      ],
+      [
+       84.36,
+       26.22
+      ],
+      [
+       84.44,
+       26.47
+      ],
+      [
+       84.5,
+       26.8
+      ],
+      [
+       84.92,
+       26.65
+      ],
+      [
+       85.39,
+       26.12
+      ],
+      [
+       85.21,
+       25.69
+      ]
+     ]
+    },
+    {
+     "id": "RE-5",
+     "name": "Magadh Ring",
+     "coords_lonlat": [
+      [
+       85.14,
+       25.61
+      ],
+      [
+       85.52,
+       25.2
+      ],
+      [
+       85.54,
+       24.88
+      ],
+      [
+       85.01,
+       24.8
+      ],
+      [
+       84.99,
+       25.21
+      ],
+      [
+       85.14,
+       25.61
+      ]
+     ]
+    },
+    {
+     "id": "RE-6",
+     "name": "Shahabad-Magadh Ring",
+     "coords_lonlat": [
+      [
+       85.01,
+       24.8
+      ],
+      [
+       84.37,
+       24.75
+      ],
+      [
+       83.61,
+       25.04
+      ],
+      [
+       84.03,
+       24.95
+      ],
+      [
+       83.98,
+       25.57
+      ],
+      [
+       84.66,
+       25.56
+      ],
+      [
+       85.14,
+       25.61
+      ],
+      [
+       84.99,
+       25.21
+      ],
+      [
+       85.01,
+       24.8
+      ]
+     ]
+    },
+    {
+     "id": "RE-7",
+     "name": "Seemanchal-Terai Spur (non-loop branches)",
+     "coords_lonlat": [
+      [
+       87.47,
+       25.78
+      ],
+      [
+       87.52,
+       26.15
+      ],
+      [
+       87.95,
+       26.1
+      ]
+     ]
+    },
+    {
+     "id": "RE-8",
+     "name": "Mithila-Himalaya Spur (non-loop branches)",
+     "coords_lonlat": [
+      [
+       85.9,
+       26.16
+      ],
+      [
+       86.07,
+       26.35
+      ],
+      [
+       85.49,
+       26.59
+      ],
+      [
+       85.3,
+       26.52
+      ],
+      [
+       85.39,
+       26.12
+      ]
+     ]
+    },
+    {
+     "id": "RE-9",
+     "name": "Kosi-North Spur",
+     "coords_lonlat": [
+      [
+       86.6,
+       25.88
+      ],
+      [
+       86.6,
+       26.12
+      ]
+     ]
+    },
+    {
+     "id": "RE-10",
+     "name": "Munger-South Spur",
+     "coords_lonlat": [
+      [
+       86.47,
+       25.38
+      ],
+      [
+       85.84,
+       25.14
+      ],
+      [
+       86.22,
+       24.92
+      ],
+      [
+       86.98,
+       24.89
+      ],
+      [
+       87.0,
+       25.24
+      ]
+     ]
+    }
+   ]
+  },
+  "intercity_ebus_grid": {
+   "type": "commission_proposal",
+   "design": {
+    "basis": "design_proposal",
+    "topology": "hub-and-spoke: 38 district HQs -> 9 division-HQ hubs (feeder), hubs linked by 5 express trunk lines (10 edges)",
+    "all_38_district_hqs_connected": true,
+    "hubs": {
+     "Patna": "Patna",
+     "Tirhut": "Muzaffarpur",
+     "Munger": "Munger",
+     "Magadh": "Gaya",
+     "Purnia": "Purnia",
+     "Darbhanga": "Darbhanga",
+     "Saran": "Saran",
+     "Kosi": "Saharsa",
+     "Bhagalpur": "Bhagalpur"
+    },
+    "trunk_lines": {
+     "T1 East (Patna-Munger-Bhagalpur-Purnia)": [
+      "Patna",
+      "Munger",
+      "Bhagalpur",
+      "Purnia"
+     ],
+     "T2 North (Purnia-Saharsa-Darbhanga-Muzaffarpur)": [
+      "Purnia",
+      "Saharsa",
+      "Darbhanga",
+      "Muzaffarpur"
+     ],
+     "T3 West (Muzaffarpur-Saran-Patna)": [
+      "Muzaffarpur",
+      "Saran",
+      "Patna"
+     ],
+     "T4 South (Patna-Gaya)": [
+      "Patna",
+      "Gaya"
+     ],
+     "T5 Kosi link (Bhagalpur-Saharsa)": [
+      "Bhagalpur",
+      "Saharsa"
+     ]
+    },
+    "max_trunk_lines_between_hubs": 3,
+    "max_transfers_district_to_district": 4,
+    "transfers_derivation": "worst case journey = feeder line + (max trunk lines between any two hubs) + feeder line; transfers = lines - 1; computed by BFS over the express-line graph (non-HQ district to non-HQ district in different divisions)",
+    "fleet_phase1": 389,
+    "fleet_derivation": "per link: round-trip = 2 x road_km / 45 km/h + 0.5 h; buses = ceil(round-trip / headway) x 1.15 spares; headway 30 min on trunks and for links touching a >=3.5 M district else 60 min; road_km = great-circle x 1.3",
+    "depot_charging": {
+     "basis": "design_proposal",
+     "per_bus_kw": 50.0,
+     "derivation": "300 kWh battery / 6 h overnight window; depot MW = buses based x kW per bus",
+     "depots": {
+      "Araria": {
+       "buses_based": 2,
+       "charging_mw": 0.1
+      },
+      "Arwal": {
+       "buses_based": 5,
+       "charging_mw": 0.25
+      },
+      "Aurangabad": {
+       "buses_based": 6,
+       "charging_mw": 0.3
+      },
+      "Banka": {
+       "buses_based": 2,
+       "charging_mw": 0.1
+      },
+      "Begusarai": {
+       "buses_based": 2,
+       "charging_mw": 0.1
+      },
+      "Bhagalpur": {
+       "buses_based": 20,
+       "charging_mw": 1.0
+      },
+      "Bhojpur": {
+       "buses_based": 5,
+       "charging_mw": 0.25
+      },
+      "Buxar": {
+       "buses_based": 9,
+       "charging_mw": 0.45
+      },
+      "Darbhanga": {
+       "buses_based": 17,
+       "charging_mw": 0.85
+      },
+      "East Champaran": {
+       "buses_based": 6,
+       "charging_mw": 0.3
+      },
+      "Gaya": {
+       "buses_based": 27,
+       "charging_mw": 1.35
+      },
+      "Gopalganj": {
+       "buses_based": 7,
+       "charging_mw": 0.35
+      },
+      "Jamui": {
+       "buses_based": 3,
+       "charging_mw": 0.15
+      },
+      "Jehanabad": {
+       "buses_based": 5,
+       "charging_mw": 0.25
+      },
+      "Kaimur": {
+       "buses_based": 13,
+       "charging_mw": 0.65
+      },
+      "Katihar": {
+       "buses_based": 2,
+       "charging_mw": 0.1
+      },
+      "Khagaria": {
+       "buses_based": 2,
+       "charging_mw": 0.1
+      },
+      "Kishanganj": {
+       "buses_based": 3,
+       "charging_mw": 0.15
+      },
+      "Lakhisarai": {
+       "buses_based": 3,
+       "charging_mw": 0.15
+      },
+      "Madhepura": {
+       "buses_based": 2,
+       "charging_mw": 0.1
+      },
+      "Madhubani": {
+       "buses_based": 3,
+       "charging_mw": 0.15
+      },
+      "Munger": {
+       "buses_based": 27,
+       "charging_mw": 1.35
+      },
+      "Muzaffarpur": {
+       "buses_based": 40,
+       "charging_mw": 2.0
+      },
+      "Nalanda": {
+       "buses_based": 5,
+       "charging_mw": 0.25
+      },
+      "Nawada": {
+       "buses_based": 5,
+       "charging_mw": 0.25
+      },
+      "Patna": {
+       "buses_based": 63,
+       "charging_mw": 3.15
+      },
+      "Purnia": {
+       "buses_based": 20,
+       "charging_mw": 1.0
+      },
+      "Rohtas": {
+       "buses_based": 10,
+       "charging_mw": 0.5
+      },
+      "Saharsa": {
+       "buses_based": 23,
+       "charging_mw": 1.15
+      },
+      "Samastipur": {
+       "buses_based": 4,
+       "charging_mw": 0.2
+      },
+      "Saran": {
+       "buses_based": 23,
+       "charging_mw": 1.15
+      },
+      "Sheikhpura": {
+       "buses_based": 3,
+       "charging_mw": 0.15
+      },
+      "Sheohar": {
+       "buses_based": 5,
+       "charging_mw": 0.25
+      },
+      "Sitamarhi": {
+       "buses_based": 5,
+       "charging_mw": 0.25
+      },
+      "Siwan": {
+       "buses_based": 6,
+       "charging_mw": 0.3
+      },
+      "Supaul": {
+       "buses_based": 2,
+       "charging_mw": 0.1
+      },
+      "Vaishali": {
+       "buses_based": 5,
+       "charging_mw": 0.25
+      },
+      "West Champaran": {
+       "buses_based": 9,
+       "charging_mw": 0.45
+      }
+     },
+     "total_mw": 19.9
+    },
+    "links": [
+     {
+      "from": "Araria",
+      "to": "Purnia",
+      "kind": "feeder",
+      "road_km": 53.9,
+      "headway_min": 60,
+      "buses": 4
+     },
+     {
+      "from": "Arwal",
+      "to": "Gaya",
+      "kind": "feeder",
+      "road_km": 78.1,
+      "headway_min": 30,
+      "buses": 10
+     },
+     {
+      "from": "Aurangabad",
+      "to": "Gaya",
+      "kind": "feeder",
+      "road_km": 84.3,
+      "headway_min": 30,
+      "buses": 11
+     },
+     {
+      "from": "Banka",
+      "to": "Bhagalpur",
+      "kind": "feeder",
+      "road_km": 50.7,
+      "headway_min": 60,
+      "buses": 4
+     },
+     {
+      "from": "Begusarai",
+      "to": "Munger",
+      "kind": "feeder",
+      "road_km": 44.8,
+      "headway_min": 60,
+      "buses": 4
+     },
+     {
+      "from": "Bhojpur",
+      "to": "Patna",
+      "kind": "feeder",
+      "road_km": 63.0,
+      "headway_min": 30,
+      "buses": 9
+     },
+     {
+      "from": "Buxar",
+      "to": "Patna",
+      "kind": "feeder",
+      "road_km": 151.3,
+      "headway_min": 30,
+      "buses": 18
+     },
+     {
+      "from": "East Champaran",
+      "to": "Muzaffarpur",
+      "kind": "feeder",
+      "road_km": 97.8,
+      "headway_min": 30,
+      "buses": 12
+     },
+     {
+      "from": "Gopalganj",
+      "to": "Saran",
+      "kind": "feeder",
+      "road_km": 106.6,
+      "headway_min": 30,
+      "buses": 13
+     },
+     {
+      "from": "Jamui",
+      "to": "Munger",
+      "kind": "feeder",
+      "road_km": 74.1,
+      "headway_min": 60,
+      "buses": 5
+     },
+     {
+      "from": "Jehanabad",
+      "to": "Gaya",
+      "kind": "feeder",
+      "road_km": 59.3,
+      "headway_min": 30,
+      "buses": 9
+     },
+     {
+      "from": "Kaimur",
+      "to": "Patna",
+      "kind": "feeder",
+      "road_km": 216.2,
+      "headway_min": 30,
+      "buses": 25
+     },
+     {
+      "from": "Katihar",
+      "to": "Purnia",
+      "kind": "feeder",
+      "road_km": 37.1,
+      "headway_min": 60,
+      "buses": 4
+     },
+     {
+      "from": "Khagaria",
+      "to": "Munger",
+      "kind": "feeder",
+      "road_km": 17.3,
+      "headway_min": 60,
+      "buses": 3
+     },
+     {
+      "from": "Kishanganj",
+      "to": "Purnia",
+      "kind": "feeder",
+      "road_km": 77.7,
+      "headway_min": 60,
+      "buses": 5
+     },
+     {
+      "from": "Lakhisarai",
+      "to": "Munger",
+      "kind": "feeder",
+      "road_km": 57.1,
+      "headway_min": 60,
+      "buses": 5
+     },
+     {
+      "from": "Madhepura",
+      "to": "Saharsa",
+      "kind": "feeder",
+      "road_km": 25.4,
+      "headway_min": 60,
+      "buses": 3
+     },
+     {
+      "from": "Madhubani",
+      "to": "Darbhanga",
+      "kind": "feeder",
+      "road_km": 35.2,
+      "headway_min": 30,
+      "buses": 6
+     },
+     {
+      "from": "Nalanda",
+      "to": "Patna",
+      "kind": "feeder",
+      "road_km": 77.3,
+      "headway_min": 30,
+      "buses": 10
+     },
+     {
+      "from": "Nawada",
+      "to": "Gaya",
+      "kind": "feeder",
+      "road_km": 70.5,
+      "headway_min": 30,
+      "buses": 10
+     },
+     {
+      "from": "Rohtas",
+      "to": "Patna",
+      "kind": "feeder",
+      "road_km": 173.6,
+      "headway_min": 30,
+      "buses": 20
+     },
+     {
+      "from": "Samastipur",
+      "to": "Darbhanga",
+      "kind": "feeder",
+      "road_km": 46.1,
+      "headway_min": 30,
+      "buses": 7
+     },
+     {
+      "from": "Sheikhpura",
+      "to": "Munger",
+      "kind": "feeder",
+      "road_km": 89.4,
+      "headway_min": 60,
+      "buses": 6
+     },
+     {
+      "from": "Sheohar",
+      "to": "Muzaffarpur",
+      "kind": "feeder",
+      "road_km": 59.0,
+      "headway_min": 30,
+      "buses": 9
+     },
+     {
+      "from": "Sitamarhi",
+      "to": "Muzaffarpur",
+      "kind": "feeder",
+      "road_km": 69.2,
+      "headway_min": 30,
+      "buses": 10
+     },
+     {
+      "from": "Siwan",
+      "to": "Saran",
+      "kind": "feeder",
+      "road_km": 79.7,
+      "headway_min": 30,
+      "buses": 11
+     },
+     {
+      "from": "Supaul",
+      "to": "Saharsa",
+      "kind": "feeder",
+      "road_km": 34.7,
+      "headway_min": 60,
+      "buses": 4
+     },
+     {
+      "from": "Vaishali",
+      "to": "Muzaffarpur",
+      "kind": "feeder",
+      "road_km": 66.4,
+      "headway_min": 30,
+      "buses": 9
+     },
+     {
+      "from": "West Champaran",
+      "to": "Muzaffarpur",
+      "kind": "feeder",
+      "road_km": 151.4,
+      "headway_min": 30,
+      "buses": 18
+     },
+     {
+      "from": "Patna",
+      "to": "Gaya",
+      "kind": "trunk",
+      "road_km": 118.3,
+      "headway_min": 30,
+      "buses": 14
+     },
+     {
+      "from": "Patna",
+      "to": "Munger",
+      "kind": "trunk",
+      "road_km": 176.7,
+      "headway_min": 30,
+      "buses": 20
+     },
+     {
+      "from": "Munger",
+      "to": "Bhagalpur",
+      "kind": "trunk",
+      "road_km": 72.2,
+      "headway_min": 30,
+      "buses": 10
+     },
+     {
+      "from": "Bhagalpur",
+      "to": "Purnia",
+      "kind": "trunk",
+      "road_km": 99.3,
+      "headway_min": 30,
+      "buses": 12
+     },
+     {
+      "from": "Purnia",
+      "to": "Saharsa",
+      "kind": "trunk",
+      "road_km": 114.1,
+      "headway_min": 30,
+      "buses": 14
+     },
+     {
+      "from": "Saharsa",
+      "to": "Darbhanga",
+      "kind": "trunk",
+      "road_km": 99.5,
+      "headway_min": 30,
+      "buses": 12
+     },
+     {
+      "from": "Darbhanga",
+      "to": "Muzaffarpur",
+      "kind": "trunk",
+      "road_km": 66.4,
+      "headway_min": 30,
+      "buses": 9
+     },
+     {
+      "from": "Muzaffarpur",
+      "to": "Saran",
+      "kind": "trunk",
+      "road_km": 98.9,
+      "headway_min": 30,
+      "buses": 12
+     },
+     {
+      "from": "Saran",
+      "to": "Patna",
+      "kind": "trunk",
+      "road_km": 58.8,
+      "headway_min": 30,
+      "buses": 9
+     },
+     {
+      "from": "Bhagalpur",
+      "to": "Saharsa",
+      "kind": "trunk",
+      "road_km": 106.2,
+      "headway_min": 30,
+      "buses": 13
+     }
+    ]
+   },
+   "link_to_budget": {
+    "master_key": "projects_and_schemes.expressways_ebus",
+    "evidence": "Transport: Five new expressways will be built. Public buses will be converted to CNG and electric buses. More than 2,000 public charging stations will be established.",
+    "url": "https://prsindia.org/files/budget/budget_state/bihar/2026/Budget_Analysis_2026-27-Bihar.pdf",
+    "page": 1,
+    "stage": "proposal"
+   },
+   "polylines_lonlat": [
+    {
+     "from": "Patna",
+     "to": "Gaya",
+     "coords": [
+      [
+       85.14,
+       25.61
+      ],
+      [
+       85.01,
+       24.8
+      ]
+     ]
+    },
+    {
+     "from": "Patna",
+     "to": "Munger",
+     "coords": [
+      [
+       85.14,
+       25.61
+      ],
+      [
+       86.47,
+       25.38
+      ]
+     ]
+    },
+    {
+     "from": "Munger",
+     "to": "Bhagalpur",
+     "coords": [
+      [
+       86.47,
+       25.38
+      ],
+      [
+       87.0,
+       25.24
+      ]
+     ]
+    },
+    {
+     "from": "Bhagalpur",
+     "to": "Purnia",
+     "coords": [
+      [
+       87.0,
+       25.24
+      ],
+      [
+       87.47,
+       25.78
+      ]
+     ]
+    },
+    {
+     "from": "Purnia",
+     "to": "Saharsa",
+     "coords": [
+      [
+       87.47,
+       25.78
+      ],
+      [
+       86.6,
+       25.88
+      ]
+     ]
+    },
+    {
+     "from": "Saharsa",
+     "to": "Darbhanga",
+     "coords": [
+      [
+       86.6,
+       25.88
+      ],
+      [
+       85.9,
+       26.16
+      ]
+     ]
+    },
+    {
+     "from": "Darbhanga",
+     "to": "Muzaffarpur",
+     "coords": [
+      [
+       85.9,
+       26.16
+      ],
+      [
+       85.39,
+       26.12
+      ]
+     ]
+    },
+    {
+     "from": "Muzaffarpur",
+     "to": "Saran",
+     "coords": [
+      [
+       85.39,
+       26.12
+      ],
+      [
+       84.73,
+       25.78
+      ]
+     ]
+    },
+    {
+     "from": "Saran",
+     "to": "Patna",
+     "coords": [
+      [
+       84.73,
+       25.78
+      ],
+      [
+       85.14,
+       25.61
+      ]
+     ]
+    },
+    {
+     "from": "Bhagalpur",
+     "to": "Saharsa",
+     "coords": [
+      [
+       87.0,
+       25.24
+      ],
+      [
+       86.6,
+       25.88
+      ]
+     ]
+    }
+   ]
+  },
+  "tier2_city_transit": {
+   "type": "commission_proposal",
+   "cities": [
+    {
+     "city": "Muzaffarpur",
+     "district": "Muzaffarpur",
+     "proposed_mode": "e-bus / BRT-lite (bus lanes on main corridors)",
+     "decision_mode": "e-bus / BRT-lite",
+     "high_sensitivity": {
+      "basis": "design_proposal",
+      "phpdt_2047_high": 9089,
+      "mode": "LRT/tram or BRT",
+      "derivation": "2047 scenario with PT share 0.50 and main-corridor share 0.40 instead of 0.30 and 0.20"
+     },
+     "inputs_verified": {
+      "district_population_census_2011": {
+       "master_key": "districts.Muzaffarpur.population_census_2011",
+       "value": 4801062,
+       "unit": "persons",
+       "year": "2011",
+       "denominator": "Census 2011 total population (persons enumerated), district",
+       "source_org": "Office of the Registrar General & Census Commissioner, India",
+       "document": "Census 2011 Primary Census Abstract (district)",
+       "url": "https://censusindia.gov.in/nada/index.php/catalog/42557/download/46183/2011-IndiaStateDist-0000.xlsx",
+       "page": null,
+       "status": "VERIFIED"
+      },
+      "urban_share_pct": {
+       "master_key": "districts.Muzaffarpur.urban_share",
+       "value": 9.86,
+       "unit": "percent",
+       "year": "2011",
+       "denominator": "urban population / total population (Census 2011)",
+       "source_org": "Office of the Registrar General & Census Commissioner, India",
+       "document": "Census 2011 Primary Census Abstract (district)",
+       "url": "https://censusindia.gov.in/nada/index.php/catalog/42557/download/46183/2011-IndiaStateDist-0000.xlsx",
+       "page": null,
+       "status": "VERIFIED"
+      }
+     },
+     "urban_population_2011_district": {
+      "value": 473385,
+      "basis": "computed = district population x urban share /100 (both Census 2011, same district); district-level urban pop used as an upper bound for the city (includes other towns)"
+     },
+     "phpdt_design": {
+      "basis": "design_proposal",
+      "phpdt_2011_base": 1363,
+      "phpdt_2047_scenario": 2727,
+      "derivation": "urban pop x 1.0 trips/person/day x 0.3 PT share x 0.08 peak-hour share x 0.2 main-corridor share x 0.6 peak-direction share; 2047 = x2.0 urban growth scenario. All factors design assumptions (no origin-destination survey obtained)"
+     },
+     "metro_justified": false
+    },
+    {
+     "city": "Gaya",
+     "district": "Gaya",
+     "proposed_mode": "e-bus / BRT-lite (Gaya station - Bodh Gaya - IMC corridor)",
+     "decision_mode": "e-bus / BRT-lite",
+     "high_sensitivity": {
+      "basis": "design_proposal",
+      "phpdt_2047_high": 11163,
+      "mode": "LRT/tram or BRT",
+      "derivation": "2047 scenario with PT share 0.50 and main-corridor share 0.40 instead of 0.30 and 0.20"
+     },
+     "inputs_verified": {
+      "district_population_census_2011": {
+       "master_key": "districts.Gaya.population_census_2011",
+       "value": 4391418,
+       "unit": "persons",
+       "year": "2011",
+       "denominator": "Census 2011 total population (persons enumerated), district",
+       "source_org": "Office of the Registrar General & Census Commissioner, India",
+       "document": "Census 2011 Primary Census Abstract (district)",
+       "url": "https://censusindia.gov.in/nada/index.php/catalog/42557/download/46183/2011-IndiaStateDist-0000.xlsx",
+       "page": null,
+       "status": "VERIFIED"
+      },
+      "urban_share_pct": {
+       "master_key": "districts.Gaya.urban_share",
+       "value": 13.24,
+       "unit": "percent",
+       "year": "2011",
+       "denominator": "urban population / total population (Census 2011)",
+       "source_org": "Office of the Registrar General & Census Commissioner, India",
+       "document": "Census 2011 Primary Census Abstract (district)",
+       "url": "https://censusindia.gov.in/nada/index.php/catalog/42557/download/46183/2011-IndiaStateDist-0000.xlsx",
+       "page": null,
+       "status": "VERIFIED"
+      }
+     },
+     "urban_population_2011_district": {
+      "value": 581424,
+      "basis": "computed = district population x urban share /100 (both Census 2011, same district); district-level urban pop used as an upper bound for the city (includes other towns)"
+     },
+     "phpdt_design": {
+      "basis": "design_proposal",
+      "phpdt_2011_base": 1675,
+      "phpdt_2047_scenario": 3349,
+      "derivation": "urban pop x 1.0 trips/person/day x 0.3 PT share x 0.08 peak-hour share x 0.2 main-corridor share x 0.6 peak-direction share; 2047 = x2.0 urban growth scenario. All factors design assumptions (no origin-destination survey obtained)"
+     },
+     "metro_justified": false
+    },
+    {
+     "city": "Bhagalpur",
+     "district": "Bhagalpur",
+     "proposed_mode": "e-bus / BRT-lite (station - riverfront - NW-1 terminal corridor)",
+     "decision_mode": "e-bus / BRT-lite",
+     "high_sensitivity": {
+      "basis": "design_proposal",
+      "phpdt_2047_high": 11566,
+      "mode": "LRT/tram or BRT",
+      "derivation": "2047 scenario with PT share 0.50 and main-corridor share 0.40 instead of 0.30 and 0.20"
+     },
+     "inputs_verified": {
+      "district_population_census_2011": {
+       "master_key": "districts.Bhagalpur.population_census_2011",
+       "value": 3037766,
+       "unit": "persons",
+       "year": "2011",
+       "denominator": "Census 2011 total population (persons enumerated), district",
+       "source_org": "Office of the Registrar General & Census Commissioner, India",
+       "document": "Census 2011 Primary Census Abstract (district)",
+       "url": "https://censusindia.gov.in/nada/index.php/catalog/42557/download/46183/2011-IndiaStateDist-0000.xlsx",
+       "page": null,
+       "status": "VERIFIED"
+      },
+      "urban_share_pct": {
+       "master_key": "districts.Bhagalpur.urban_share",
+       "value": 19.83,
+       "unit": "percent",
+       "year": "2011",
+       "denominator": "urban population / total population (Census 2011)",
+       "source_org": "Office of the Registrar General & Census Commissioner, India",
+       "document": "Census 2011 Primary Census Abstract (district)",
+       "url": "https://censusindia.gov.in/nada/index.php/catalog/42557/download/46183/2011-IndiaStateDist-0000.xlsx",
+       "page": null,
+       "status": "VERIFIED"
+      }
+     },
+     "urban_population_2011_district": {
+      "value": 602389,
+      "basis": "computed = district population x urban share /100 (both Census 2011, same district); district-level urban pop used as an upper bound for the city (includes other towns)"
+     },
+     "phpdt_design": {
+      "basis": "design_proposal",
+      "phpdt_2011_base": 1735,
+      "phpdt_2047_scenario": 3470,
+      "derivation": "urban pop x 1.0 trips/person/day x 0.3 PT share x 0.08 peak-hour share x 0.2 main-corridor share x 0.6 peak-direction share; 2047 = x2.0 urban growth scenario. All factors design assumptions (no origin-destination survey obtained)"
+     },
+     "metro_justified": false
+    },
+    {
+     "city": "Darbhanga",
+     "district": "Darbhanga",
+     "proposed_mode": "e-bus / BRT-lite (station - AIIMS - airport corridor)",
+     "decision_mode": "e-bus / BRT-lite",
+     "high_sensitivity": {
+      "basis": "design_proposal",
+      "phpdt_2047_high": 7363,
+      "mode": "LRT/tram or BRT",
+      "derivation": "2047 scenario with PT share 0.50 and main-corridor share 0.40 instead of 0.30 and 0.20"
+     },
+     "inputs_verified": {
+      "district_population_census_2011": {
+       "master_key": "districts.Darbhanga.population_census_2011",
+       "value": 3937385,
+       "unit": "persons",
+       "year": "2011",
+       "denominator": "Census 2011 total population (persons enumerated), district",
+       "source_org": "Office of the Registrar General & Census Commissioner, India",
+       "document": "Census 2011 Primary Census Abstract (district)",
+       "url": "https://censusindia.gov.in/nada/index.php/catalog/42557/download/46183/2011-IndiaStateDist-0000.xlsx",
+       "page": null,
+       "status": "VERIFIED"
+      },
+      "urban_share_pct": {
+       "master_key": "districts.Darbhanga.urban_share",
+       "value": 9.74,
+       "unit": "percent",
+       "year": "2011",
+       "denominator": "urban population / total population (Census 2011)",
+       "source_org": "Office of the Registrar General & Census Commissioner, India",
+       "document": "Census 2011 Primary Census Abstract (district)",
+       "url": "https://censusindia.gov.in/nada/index.php/catalog/42557/download/46183/2011-IndiaStateDist-0000.xlsx",
+       "page": null,
+       "status": "VERIFIED"
+      }
+     },
+     "urban_population_2011_district": {
+      "value": 383501,
+      "basis": "computed = district population x urban share /100 (both Census 2011, same district); district-level urban pop used as an upper bound for the city (includes other towns)"
+     },
+     "phpdt_design": {
+      "basis": "design_proposal",
+      "phpdt_2011_base": 1104,
+      "phpdt_2047_scenario": 2209,
+      "derivation": "urban pop x 1.0 trips/person/day x 0.3 PT share x 0.08 peak-hour share x 0.2 main-corridor share x 0.6 peak-direction share; 2047 = x2.0 urban growth scenario. All factors design assumptions (no origin-destination survey obtained)"
+     },
+     "metro_justified": false
+    },
+    {
+     "city": "Purnia",
+     "district": "Purnia",
+     "proposed_mode": "e-bus / BRT-lite (city - airport - Katihar link)",
+     "decision_mode": "e-bus / BRT-lite",
+     "high_sensitivity": {
+      "basis": "design_proposal",
+      "phpdt_2047_high": 6588,
+      "mode": "LRT/tram or BRT",
+      "derivation": "2047 scenario with PT share 0.50 and main-corridor share 0.40 instead of 0.30 and 0.20"
+     },
+     "inputs_verified": {
+      "district_population_census_2011": {
+       "master_key": "districts.Purnia.population_census_2011",
+       "value": 3264619,
+       "unit": "persons",
+       "year": "2011",
+       "denominator": "Census 2011 total population (persons enumerated), district",
+       "source_org": "Office of the Registrar General & Census Commissioner, India",
+       "document": "Census 2011 Primary Census Abstract (district)",
+       "url": "https://censusindia.gov.in/nada/index.php/catalog/42557/download/46183/2011-IndiaStateDist-0000.xlsx",
+       "page": null,
+       "status": "VERIFIED"
+      },
+      "urban_share_pct": {
+       "master_key": "districts.Purnia.urban_share",
+       "value": 10.51,
+       "unit": "percent",
+       "year": "2011",
+       "denominator": "urban population / total population (Census 2011)",
+       "source_org": "Office of the Registrar General & Census Commissioner, India",
+       "document": "Census 2011 Primary Census Abstract (district)",
+       "url": "https://censusindia.gov.in/nada/index.php/catalog/42557/download/46183/2011-IndiaStateDist-0000.xlsx",
+       "page": null,
+       "status": "VERIFIED"
+      }
+     },
+     "urban_population_2011_district": {
+      "value": 343111,
+      "basis": "computed = district population x urban share /100 (both Census 2011, same district); district-level urban pop used as an upper bound for the city (includes other towns)"
+     },
+     "phpdt_design": {
+      "basis": "design_proposal",
+      "phpdt_2011_base": 988,
+      "phpdt_2047_scenario": 1976,
+      "derivation": "urban pop x 1.0 trips/person/day x 0.3 PT share x 0.08 peak-hour share x 0.2 main-corridor share x 0.6 peak-direction share; 2047 = x2.0 urban growth scenario. All factors design assumptions (no origin-destination survey obtained)"
+     },
+     "metro_justified": false
+    }
+   ],
+   "thresholds": {
+    "basis": "reference",
+    "metro_phpdt": 15000,
+    "lrt_tram_phpdt": 5000,
+    "status": "UNVERIFIED_REFERENCE",
+    "note": "MoHUA Metro Neo planning reference: heavy metro economical above ~15,000 PHPDT; bus-based up to ~5,000 PHPDT; LRT/tram in between. Found via web search of the MoHUA Metro Neo/Metro Rail Policy 2017 documents; the PDF text was NOT downloaded or page-verified - status UNVERIFIED_REFERENCE."
+   },
+   "rule": "PHPDT >= 15,000 -> heavy metro; 5,000-15,000 -> LRT/tram or BRT; < 5,000 -> e-bus/BRT-lite. Applied to the 2047 scenario value (and a high sensitivity); result per city in cities[].decision_mode / high_sensitivity.mode (demand surveys required).",
+   "all_below_metro": true
+  },
+  "rural_last_mile": {
+   "type": "commission_proposal",
+   "design": {
+    "basis": "design_proposal",
+    "villages_total_statewide": 46682.0,
+    "villages_note": "sum of master districts.*.villages (each district's own value; none imputed)"
+   },
+   "text": "Panchayat e-rickshaw/minibus feeders timed to RE-loop station and e-bus depot arrivals; flood-season boat ambulance and ferry in Kosi/Seemanchal; PMGSY roads as the feeder alignment layer.",
+   "baseline": {
+    "master_key": "state.geo_infra.pmgsy_roads",
+    "value": 62620.0,
+    "unit": "km",
+    "year": "2025-26",
+    "denominator": "road constructed under PMGSY (cumulative)",
+    "source_org": "Reserve Bank of India",
+    "document": "Handbook of Statistics on Indian States 2025-26",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/0HSIS30112026_FL51CD1464EA2843638B1C96BC30BE2889.PDF",
+    "page": 341,
+    "status": "STATE_OR_REGION_ONLY",
+    "granularity": "state (Bihar)"
+   },
+   "gaps": [
+    "feeder demand/occupancy",
+    "village-to-station distance"
+   ]
+  },
+  "_hq_offset_check_km": {
+   "worst_district": "West Champaran",
+   "worst_km": 35.1
+  }
+ },
+ "dashboard_layers": {
+  "note": "all coordinates [lon,lat]; waterway polylines are SCHEMATIC; HQ/airport/terminal points approximate; every proposal tagged",
+  "waterways": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        83.98,
+        25.57
+       ],
+       [
+        84.8,
+        25.58
+       ],
+       [
+        85.17,
+        25.62
+       ],
+       [
+        85.02,
+        25.64
+       ],
+       [
+        85.1,
+        25.65
+       ],
+       [
+        85.71,
+        25.48
+       ],
+       [
+        85.92,
+        25.4
+       ],
+       [
+        86.03,
+        25.47
+       ],
+       [
+        86.47,
+        25.38
+       ],
+       [
+        86.74,
+        25.24
+       ],
+       [
+        87.0,
+        25.25
+       ],
+       [
+        87.27,
+        25.26
+       ],
+       [
+        87.62,
+        25.34
+       ],
+       [
+        87.64,
+        25.24
+       ],
+       [
+        87.92,
+        24.8
+       ],
+       [
+        88.25,
+        24.1
+       ],
+       [
+        88.37,
+        23.41
+       ],
+       [
+        88.3,
+        22.54
+       ],
+       [
+        88.07,
+        22.03
+       ]
+      ]
+     },
+     "properties": {
+      "id": "NW-1",
+      "label": "NW-1 Ganga (schematic course)",
+      "schematic": true,
+      "waypoints": [
+       "Buxar",
+       "Doriganj/Koilwar",
+       "Patna Gaighat",
+       "IMT Kalughat",
+       "Digha",
+       "Barh",
+       "Mokama",
+       "Barauni/Simaria",
+       "Munger",
+       "Sultanganj",
+       "Bhagalpur",
+       "Kahalgaon",
+       "Manihari",
+       "Sahibganj",
+       "Farakka",
+       "Berhampore",
+       "Nabadwip",
+       "Kolkata (Garden Reach)",
+       "Haldia"
+      ],
+      "basis": "approximate river-course waypoints, not surveyed"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        83.92,
+        27.44
+       ],
+       [
+        84.1,
+        27.1
+       ],
+       [
+        84.3,
+        26.75
+       ],
+       [
+        84.5,
+        26.45
+       ],
+       [
+        84.7,
+        26.05
+       ],
+       [
+        85.0,
+        25.8
+       ],
+       [
+        85.17,
+        25.68
+       ]
+      ]
+     },
+     "properties": {
+      "id": "NW-37",
+      "label": "NW-37 Gandak (schematic course)",
+      "schematic": true,
+      "waypoints": [
+       "Valmikinagar barrage",
+       "Bagaha",
+       "Gandak mid-reach (Bettiah/Gopalganj border)",
+       "Gopalganj (Hathua/Sidhwalia reach)",
+       "Saran-Siwan/Vaishali reach",
+       "Hajipur reach",
+       "Sonepur-Hajipur confluence with NW-1"
+      ],
+      "basis": "approximate river-course waypoints, not surveyed"
+     }
+    }
+   ]
+  },
+  "nw1_terminals": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       85.17,
+       25.62
+      ]
+     },
+     "properties": {
+      "name": "Patna (Gaighat)",
+      "layer": "nw1_terminal_verified",
+      "schematic": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       85.02,
+       25.64
+      ]
+     },
+     "properties": {
+      "name": "IMT Kalughat",
+      "layer": "nw1_terminal_verified",
+      "schematic": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       87.0,
+       25.25
+      ]
+     },
+     "properties": {
+      "name": "Bhagalpur",
+      "layer": "nw1_terminal_verified",
+      "schematic": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       83.98,
+       25.57
+      ]
+     },
+     "properties": {
+      "name": "Buxar jetty",
+      "layer": "nw1_terminal_proposed",
+      "type": "commission_proposal",
+      "schematic": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       86.03,
+       25.47
+      ]
+     },
+     "properties": {
+      "name": "Barauni-Munger jetty",
+      "layer": "nw1_terminal_proposed",
+      "type": "commission_proposal",
+      "schematic": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       87.62,
+       25.34
+      ]
+     },
+     "properties": {
+      "name": "Manihari jetty",
+      "layer": "nw1_terminal_proposed",
+      "type": "commission_proposal",
+      "schematic": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       86.74,
+       25.24
+      ]
+     },
+     "properties": {
+      "name": "Sultanganj jetty",
+      "layer": "nw1_terminal_proposed",
+      "type": "commission_proposal",
+      "schematic": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       87.27,
+       25.26
+      ]
+     },
+     "properties": {
+      "name": "Kahalgaon jetty",
+      "layer": "nw1_terminal_proposed",
+      "type": "commission_proposal",
+      "schematic": true
+     }
+    }
+   ]
+  },
+  "rail_loops": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        83.98,
+        25.57
+       ],
+       [
+        84.66,
+        25.56
+       ],
+       [
+        85.14,
+        25.61
+       ],
+       [
+        86.1,
+        25.17
+       ],
+       [
+        86.47,
+        25.38
+       ],
+       [
+        87.0,
+        25.24
+       ]
+      ]
+     },
+     "properties": {
+      "id": "RE-1",
+      "name": "Ganga Corridor (Buxar-Bhagalpur)",
+      "type": "commission_proposal",
+      "layer": "rail_loop"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        87.0,
+        25.24
+       ],
+       [
+        86.47,
+        25.5
+       ],
+       [
+        86.6,
+        25.88
+       ],
+       [
+        86.79,
+        25.92
+       ],
+       [
+        87.47,
+        25.78
+       ],
+       [
+        87.57,
+        25.54
+       ],
+       [
+        87.0,
+        25.24
+       ]
+      ]
+     },
+     "properties": {
+      "id": "RE-2",
+      "name": "Kosi-Seemanchal Ring",
+      "type": "commission_proposal",
+      "layer": "rail_loop"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        85.14,
+        25.61
+       ],
+       [
+        85.21,
+        25.69
+       ],
+       [
+        85.39,
+        26.12
+       ],
+       [
+        85.9,
+        26.16
+       ],
+       [
+        85.78,
+        25.86
+       ],
+       [
+        86.13,
+        25.42
+       ],
+       [
+        85.14,
+        25.61
+       ]
+      ]
+     },
+     "properties": {
+      "id": "RE-3",
+      "name": "Mithila Ring",
+      "type": "commission_proposal",
+      "layer": "rail_loop"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        85.21,
+        25.69
+       ],
+       [
+        84.73,
+        25.78
+       ],
+       [
+        84.36,
+        26.22
+       ],
+       [
+        84.44,
+        26.47
+       ],
+       [
+        84.5,
+        26.8
+       ],
+       [
+        84.92,
+        26.65
+       ],
+       [
+        85.39,
+        26.12
+       ],
+       [
+        85.21,
+        25.69
+       ]
+      ]
+     },
+     "properties": {
+      "id": "RE-4",
+      "name": "Saran-Champaran Ring",
+      "type": "commission_proposal",
+      "layer": "rail_loop"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        85.14,
+        25.61
+       ],
+       [
+        85.52,
+        25.2
+       ],
+       [
+        85.54,
+        24.88
+       ],
+       [
+        85.01,
+        24.8
+       ],
+       [
+        84.99,
+        25.21
+       ],
+       [
+        85.14,
+        25.61
+       ]
+      ]
+     },
+     "properties": {
+      "id": "RE-5",
+      "name": "Magadh Ring",
+      "type": "commission_proposal",
+      "layer": "rail_loop"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        85.01,
+        24.8
+       ],
+       [
+        84.37,
+        24.75
+       ],
+       [
+        83.61,
+        25.04
+       ],
+       [
+        84.03,
+        24.95
+       ],
+       [
+        83.98,
+        25.57
+       ],
+       [
+        84.66,
+        25.56
+       ],
+       [
+        85.14,
+        25.61
+       ],
+       [
+        84.99,
+        25.21
+       ],
+       [
+        85.01,
+        24.8
+       ]
+      ]
+     },
+     "properties": {
+      "id": "RE-6",
+      "name": "Shahabad-Magadh Ring",
+      "type": "commission_proposal",
+      "layer": "rail_loop"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        87.47,
+        25.78
+       ],
+       [
+        87.52,
+        26.15
+       ],
+       [
+        87.95,
+        26.1
+       ]
+      ]
+     },
+     "properties": {
+      "id": "RE-7",
+      "name": "Seemanchal-Terai Spur (non-loop branches)",
+      "type": "commission_proposal",
+      "layer": "rail_loop"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        85.9,
+        26.16
+       ],
+       [
+        86.07,
+        26.35
+       ],
+       [
+        85.49,
+        26.59
+       ],
+       [
+        85.3,
+        26.52
+       ],
+       [
+        85.39,
+        26.12
+       ]
+      ]
+     },
+     "properties": {
+      "id": "RE-8",
+      "name": "Mithila-Himalaya Spur (non-loop branches)",
+      "type": "commission_proposal",
+      "layer": "rail_loop"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        86.6,
+        25.88
+       ],
+       [
+        86.6,
+        26.12
+       ]
+      ]
+     },
+     "properties": {
+      "id": "RE-9",
+      "name": "Kosi-North Spur",
+      "type": "commission_proposal",
+      "layer": "rail_loop"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        86.47,
+        25.38
+       ],
+       [
+        85.84,
+        25.14
+       ],
+       [
+        86.22,
+        24.92
+       ],
+       [
+        86.98,
+        24.89
+       ],
+       [
+        87.0,
+        25.24
+       ]
+      ]
+     },
+     "properties": {
+      "id": "RE-10",
+      "name": "Munger-South Spur",
+      "type": "commission_proposal",
+      "layer": "rail_loop"
+     }
+    }
+   ]
+  },
+  "district_hqs": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       87.52,
+       26.15
+      ]
+     },
+     "properties": {
+      "district": "Araria",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       84.68,
+       25.25
+      ]
+     },
+     "properties": {
+      "district": "Arwal",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       84.37,
+       24.75
+      ]
+     },
+     "properties": {
+      "district": "Aurangabad",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       86.98,
+       24.89
+      ]
+     },
+     "properties": {
+      "district": "Banka",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       86.13,
+       25.42
+      ]
+     },
+     "properties": {
+      "district": "Begusarai",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       87.0,
+       25.24
+      ]
+     },
+     "properties": {
+      "district": "Bhagalpur",
+      "layer": "district_hq",
+      "division_hq": true,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       84.66,
+       25.56
+      ]
+     },
+     "properties": {
+      "district": "Bhojpur",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       83.98,
+       25.57
+      ]
+     },
+     "properties": {
+      "district": "Buxar",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       85.9,
+       26.16
+      ]
+     },
+     "properties": {
+      "district": "Darbhanga",
+      "layer": "district_hq",
+      "division_hq": true,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       84.92,
+       26.65
+      ]
+     },
+     "properties": {
+      "district": "East Champaran",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       85.01,
+       24.8
+      ]
+     },
+     "properties": {
+      "district": "Gaya",
+      "layer": "district_hq",
+      "division_hq": true,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       84.44,
+       26.47
+      ]
+     },
+     "properties": {
+      "district": "Gopalganj",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       86.22,
+       24.92
+      ]
+     },
+     "properties": {
+      "district": "Jamui",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       84.99,
+       25.21
+      ]
+     },
+     "properties": {
+      "district": "Jehanabad",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       83.61,
+       25.04
+      ]
+     },
+     "properties": {
+      "district": "Kaimur",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       87.57,
+       25.54
+      ]
+     },
+     "properties": {
+      "district": "Katihar",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       86.47,
+       25.5
+      ]
+     },
+     "properties": {
+      "district": "Khagaria",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       87.95,
+       26.1
+      ]
+     },
+     "properties": {
+      "district": "Kishanganj",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       86.1,
+       25.17
+      ]
+     },
+     "properties": {
+      "district": "Lakhisarai",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       86.79,
+       25.92
+      ]
+     },
+     "properties": {
+      "district": "Madhepura",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       86.07,
+       26.35
+      ]
+     },
+     "properties": {
+      "district": "Madhubani",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       86.47,
+       25.38
+      ]
+     },
+     "properties": {
+      "district": "Munger",
+      "layer": "district_hq",
+      "division_hq": true,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       85.39,
+       26.12
+      ]
+     },
+     "properties": {
+      "district": "Muzaffarpur",
+      "layer": "district_hq",
+      "division_hq": true,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       85.52,
+       25.2
+      ]
+     },
+     "properties": {
+      "district": "Nalanda",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       85.54,
+       24.88
+      ]
+     },
+     "properties": {
+      "district": "Nawada",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       85.14,
+       25.61
+      ]
+     },
+     "properties": {
+      "district": "Patna",
+      "layer": "district_hq",
+      "division_hq": true,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       87.47,
+       25.78
+      ]
+     },
+     "properties": {
+      "district": "Purnia",
+      "layer": "district_hq",
+      "division_hq": true,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       84.03,
+       24.95
+      ]
+     },
+     "properties": {
+      "district": "Rohtas",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       86.6,
+       25.88
+      ]
+     },
+     "properties": {
+      "district": "Saharsa",
+      "layer": "district_hq",
+      "division_hq": true,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       85.78,
+       25.86
+      ]
+     },
+     "properties": {
+      "district": "Samastipur",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       84.73,
+       25.78
+      ]
+     },
+     "properties": {
+      "district": "Saran",
+      "layer": "district_hq",
+      "division_hq": true,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       85.84,
+       25.14
+      ]
+     },
+     "properties": {
+      "district": "Sheikhpura",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       85.3,
+       26.52
+      ]
+     },
+     "properties": {
+      "district": "Sheohar",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       85.49,
+       26.59
+      ]
+     },
+     "properties": {
+      "district": "Sitamarhi",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       84.36,
+       26.22
+      ]
+     },
+     "properties": {
+      "district": "Siwan",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       86.6,
+       26.12
+      ]
+     },
+     "properties": {
+      "district": "Supaul",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       85.21,
+       25.69
+      ]
+     },
+     "properties": {
+      "district": "Vaishali",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       84.5,
+       26.8
+      ]
+     },
+     "properties": {
+      "district": "West Champaran",
+      "layer": "district_hq",
+      "division_hq": false,
+      "approximate": true
+     }
+    }
+   ]
+  },
+  "ebus_trunk": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        85.14,
+        25.61
+       ],
+       [
+        85.01,
+        24.8
+       ]
+      ]
+     },
+     "properties": {
+      "from": "Patna",
+      "to": "Gaya",
+      "layer": "ebus_trunk",
+      "type": "commission_proposal"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        85.14,
+        25.61
+       ],
+       [
+        86.47,
+        25.38
+       ]
+      ]
+     },
+     "properties": {
+      "from": "Patna",
+      "to": "Munger",
+      "layer": "ebus_trunk",
+      "type": "commission_proposal"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        86.47,
+        25.38
+       ],
+       [
+        87.0,
+        25.24
+       ]
+      ]
+     },
+     "properties": {
+      "from": "Munger",
+      "to": "Bhagalpur",
+      "layer": "ebus_trunk",
+      "type": "commission_proposal"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        87.0,
+        25.24
+       ],
+       [
+        87.47,
+        25.78
+       ]
+      ]
+     },
+     "properties": {
+      "from": "Bhagalpur",
+      "to": "Purnia",
+      "layer": "ebus_trunk",
+      "type": "commission_proposal"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        87.47,
+        25.78
+       ],
+       [
+        86.6,
+        25.88
+       ]
+      ]
+     },
+     "properties": {
+      "from": "Purnia",
+      "to": "Saharsa",
+      "layer": "ebus_trunk",
+      "type": "commission_proposal"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        86.6,
+        25.88
+       ],
+       [
+        85.9,
+        26.16
+       ]
+      ]
+     },
+     "properties": {
+      "from": "Saharsa",
+      "to": "Darbhanga",
+      "layer": "ebus_trunk",
+      "type": "commission_proposal"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        85.9,
+        26.16
+       ],
+       [
+        85.39,
+        26.12
+       ]
+      ]
+     },
+     "properties": {
+      "from": "Darbhanga",
+      "to": "Muzaffarpur",
+      "layer": "ebus_trunk",
+      "type": "commission_proposal"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        85.39,
+        26.12
+       ],
+       [
+        84.73,
+        25.78
+       ]
+      ]
+     },
+     "properties": {
+      "from": "Muzaffarpur",
+      "to": "Saran",
+      "layer": "ebus_trunk",
+      "type": "commission_proposal"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        84.73,
+        25.78
+       ],
+       [
+        85.14,
+        25.61
+       ]
+      ]
+     },
+     "properties": {
+      "from": "Saran",
+      "to": "Patna",
+      "layer": "ebus_trunk",
+      "type": "commission_proposal"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        87.0,
+        25.24
+       ],
+       [
+        86.6,
+        25.88
+       ]
+      ]
+     },
+     "properties": {
+      "from": "Bhagalpur",
+      "to": "Saharsa",
+      "layer": "ebus_trunk",
+      "type": "commission_proposal"
+     }
+    }
+   ]
+  },
+  "airports": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       85.088,
+       25.591
+      ]
+     },
+     "properties": {
+      "airport": "Patna (Jay Prakash Narayan Intl, VEPT)",
+      "status": "operational",
+      "icao_ref_code": "4C",
+      "runway_m_design": 2500,
+      "phase1_mppa": 5.0,
+      "phase2_mppa": 5.0,
+      "catchment_radius_km": 100,
+      "catchment_population": 33746998,
+      "approximate_site": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       84.87,
+       25.58
+      ]
+     },
+     "properties": {
+      "airport": "Bihta civil enclave (Patna region)",
+      "status": "under construction",
+      "icao_ref_code": "4E",
+      "runway_m_design": 3200,
+      "phase1_mppa": 5.0,
+      "phase2_mppa": 12.0,
+      "catchment_radius_km": 120,
+      "catchment_population": 55881534,
+      "approximate_site": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       85.917,
+       26.195
+      ]
+     },
+     "properties": {
+      "airport": "Darbhanga (VEDB)",
+      "status": "operational (UDAN)",
+      "icao_ref_code": "4C",
+      "runway_m_design": 2500,
+      "phase1_mppa": 1.8,
+      "phase2_mppa": 4.5,
+      "catchment_radius_km": 100,
+      "catchment_population": 32162511,
+      "approximate_site": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       84.951,
+       24.744
+      ]
+     },
+     "properties": {
+      "airport": "Gaya (VEGY)",
+      "status": "operational (international)",
+      "icao_ref_code": "4C",
+      "runway_m_design": 2500,
+      "phase1_mppa": 0.6,
+      "phase2_mppa": 1.5,
+      "catchment_radius_km": 100,
+      "catchment_population": 26017578,
+      "approximate_site": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       87.41,
+       25.75
+      ]
+     },
+     "properties": {
+      "airport": "Purnea (Purnia)",
+      "status": "operational from 15.09.2025",
+      "icao_ref_code": "4C",
+      "runway_m_design": 2500,
+      "phase1_mppa": 0.9,
+      "phase2_mppa": 2.5,
+      "catchment_radius_km": 120,
+      "catchment_population": 25076296,
+      "approximate_site": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       86.9,
+       25.25
+      ]
+     },
+     "properties": {
+      "airport": "Sultanganj-Bhagalpur (greenfield, site TBD)",
+      "status": "commission-proposal",
+      "icao_ref_code": "3C",
+      "runway_m_design": 1600,
+      "phase1_mppa": 0.4,
+      "phase2_mppa": 1.0,
+      "catchment_radius_km": 100,
+      "catchment_population": 24077109,
+      "approximate_site": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       85.42,
+       25.03
+      ]
+     },
+     "properties": {
+      "airport": "Rajgir (greenfield / tourism strip)",
+      "status": "commission-proposal",
+      "icao_ref_code": "3C",
+      "runway_m_design": 1600,
+      "phase1_mppa": 0.3,
+      "phase2_mppa": 0.7,
+      "catchment_radius_km": 60,
+      "catchment_population": 12696919,
+      "approximate_site": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       84.85,
+       26.98
+      ]
+     },
+     "properties": {
+      "airport": "Raxaul (border, old airstrip)",
+      "status": "commission-proposal",
+      "icao_ref_code": "3C",
+      "runway_m_design": 1600,
+      "phase1_mppa": 0.5,
+      "phase2_mppa": 1.0,
+      "catchment_radius_km": 80,
+      "catchment_population": 12252671,
+      "approximate_site": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       84.03,
+       24.95
+      ]
+     },
+     "properties": {
+      "airport": "Rohtas-Kaimur (Sasaram)",
+      "status": "commission-proposal",
+      "icao_ref_code": "3C",
+      "runway_m_design": 1600,
+      "phase1_mppa": 0.3,
+      "phase2_mppa": 0.7,
+      "catchment_radius_km": 80,
+      "catchment_population": 12261977,
+      "approximate_site": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       84.0,
+       27.38
+      ]
+     },
+     "properties": {
+      "airport": "Valmiki Nagar (UDAN, MoU 30.06.2025)",
+      "status": "proposed-by-govt (AAI-Bihar MoU)",
+      "icao_ref_code": "2B",
+      "runway_m_design": 1400,
+      "phase1_mppa": 0.2,
+      "phase2_mppa": 0.4,
+      "catchment_radius_km": 60,
+      "catchment_population": 3935042,
+      "approximate_site": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       86.95,
+       26.5
+      ]
+     },
+     "properties": {
+      "airport": "Birpur (UDAN, MoU 30.06.2025)",
+      "status": "proposed-by-govt (AAI-Bihar MoU)",
+      "icao_ref_code": "2B",
+      "runway_m_design": 1400,
+      "phase1_mppa": 0.1,
+      "phase2_mppa": 0.2,
+      "catchment_radius_km": 60,
+      "catchment_population": 5040645,
+      "approximate_site": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       86.6,
+       25.88
+      ]
+     },
+     "properties": {
+      "airport": "Saharsa (UDAN, MoU 30.06.2025)",
+      "status": "proposed-by-govt (AAI-Bihar MoU)",
+      "icao_ref_code": "2B",
+      "runway_m_design": 1400,
+      "phase1_mppa": 0.1,
+      "phase2_mppa": 0.2,
+      "catchment_radius_km": 60,
+      "catchment_population": 11735770,
+      "approximate_site": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       86.47,
+       25.37
+      ]
+     },
+     "properties": {
+      "airport": "Munger (UDAN, MoU 30.06.2025)",
+      "status": "proposed-by-govt (AAI-Bihar MoU)",
+      "icao_ref_code": "2B",
+      "runway_m_design": 1400,
+      "phase1_mppa": 0.1,
+      "phase2_mppa": 0.2,
+      "catchment_radius_km": 60,
+      "catchment_population": 8906765,
+      "approximate_site": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       86.07,
+       26.35
+      ]
+     },
+     "properties": {
+      "airport": "Madhubani (UDAN, MoU 30.06.2025)",
+      "status": "proposed-by-govt (AAI-Bihar MoU)",
+      "icao_ref_code": "2B",
+      "runway_m_design": 1400,
+      "phase1_mppa": 0.2,
+      "phase2_mppa": 0.4,
+      "catchment_radius_km": 60,
+      "catchment_population": 11848338,
+      "approximate_site": true
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       85.39,
+       26.12
+      ]
+     },
+     "properties": {
+      "airport": "Muzaffarpur (UDAN, MoU 30.06.2025)",
+      "status": "proposed-by-govt (AAI-Bihar MoU)",
+      "icao_ref_code": "2B",
+      "runway_m_design": 1400,
+      "phase1_mppa": 0.2,
+      "phase2_mppa": 0.4,
+      "catchment_radius_km": 60,
+      "catchment_population": 12375903,
+      "approximate_site": true
+     }
+    }
+   ]
+  }
+ },
+ "gaps": [
+  {
+   "metric": "Existing runway length, ICAO aerodrome reference code and terminal MPPA for Patna/Gaya/Darbhanga/Purnea",
+   "status": "GAP",
+   "why_missing": "not printed in the AAI traffic annexures, MoCA AR 2025 or PIB docs obtained; only Bihta designed 5 M / 3,000 PHP / 66,000 sq m obtained",
+   "recommended_official_source": "AAI airport pages / AIP India (AAI AIS) / Bihar Dept of Planning airports master plan"
+  },
+  {
+   "metric": "Bihta opening date and ground-link plan",
+   "status": "GAP",
+   "why_missing": "not stated in obtained sources",
+   "recommended_official_source": "AAI/MoCA project status, Bihar Airports Development Authority"
+  },
+  {
+   "metric": "Air-cargo perishable (cold-chain) share by airport",
+   "status": "GAP",
+   "why_missing": "AAI gives total freight only",
+   "recommended_official_source": "AAI Annexure IV-C by commodity / APEDA Bihar horticulture export data"
+  },
+  {
+   "metric": "Existing rail line status (double/electrified/gauge) per section on RE-1..RE-10 alignments",
+   "status": "GAP",
+   "why_missing": "master has state route length only",
+   "recommended_official_source": "ECR/ECoR/NFR zonal timetables and Indian Railways Year Book"
+  },
+  {
+   "metric": "Bihar-only NW-1 cargo, terminal throughput and surveyed LAD availability",
+   "status": "GAP",
+   "why_missing": "only whole-NW-1 16.38 Mt and target depths obtained",
+   "recommended_official_source": "IWAI Patna regional office / MoPSW IWT Statistics"
+  },
+  {
+   "metric": "Tier-2 city O-D matrices and corridor PHPDT",
+   "status": "GAP",
+   "why_missing": "no city travel survey obtained",
+   "recommended_official_source": "Bihar UDHD comprehensive mobility plans / CMP studies; MoHUA"
+  },
+  {
+   "metric": "MoHUA PHPDT thresholds (15,000 / 5,000) verified against PDF text",
+   "status": "GAP",
+   "why_missing": "web-search summary only; PDF not downloaded under the no-download rule",
+   "recommended_official_source": "MoHUA Metro Rail Policy 2017 / Metro Neo document"
+  },
+  {
+   "metric": "District-HQ and airport-site coordinates (surveyed)",
+   "status": "GAP",
+   "why_missing": "approximate coordinates used; no official gazetteer coordinates obtained",
+   "recommended_official_source": "Survey of India / AAI AIP / Bihar district portals"
+  }
+ ]
+}
