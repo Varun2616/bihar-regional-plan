@@ -1,0 +1,90 @@
+{
+ "des_state_income": [
+  "https://statedata.bihar.gov.in/dataLab/assets/pdf/latestRelease/stateIncome/stateIncome.pdf",
+  "pdf"
+ ],
+ "des_sdp_bihar": [
+  "https://statedata.bihar.gov.in/dataLab/assets/pdf/latestRelease/stateIncome/StateDomesticProductOfBihar.pdf",
+  "pdf"
+ ],
+ "des_crvs_aar": [
+  "https://statedata.bihar.gov.in/dataLab/assets/pdf/latestRelease/stateVital/Bihar_CRVS_AAR_Report090726.pdf",
+  "pdf"
+ ],
+ "des_hces_2022_23": [
+  "https://statedata.bihar.gov.in/dataLab/assets/pdf/latestRelease/priceAndWages/Bihar%20Specific%20Household%20Consumption%20Expenditure%20Survey%20(HCES%202022-23).pdf",
+  "pdf"
+ ],
+ "des_agri_final_2024_25": [
+  "https://statedata.bihar.gov.in/dataLab/assets/pdf/latestRelease/agriculture/Agriculture%20Final%20Estimate%202024-25_A5_1.2.pdf",
+  "pdf"
+ ],
+ "rbi_hsis_2023_24_des_mirror": [
+  "https://statedata.bihar.gov.in/dataLab/assets/pdf/download/HSIStates_2023-24.pdf",
+  "pdf"
+ ],
+ "rbi_hsis_2025_26": [
+  "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/0HSIS30112026_FL51CD1464EA2843638B1C96BC30BE2889.PDF",
+  "pdf"
+ ],
+ "moca_annual_report_2025": [
+  "https://www.civilaviation.gov.in/sites/default/files/2026-04/annual-report-english-2025-moca.pdf",
+  "pdf"
+ ],
+ "ls_au906_airport_capacity": [
+  "https://eparlib.sansad.in/bitstream/123456789/3016492/1/AU906_NB56mn.pdf",
+  "pdf"
+ ],
+ "pib_doc2025915637501": [
+  "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/sep/doc2025915637501.pdf",
+  "pdf"
+ ],
+ "shipmin_iwt_statistics_2024_25": [
+  "https://shipmin.gov.in/sites/default/files/Statistics%20of%20Inland%20Water%20Transport%202024-25.pdf",
+  "pdf"
+ ],
+ "pib_doc2026729936101_waterways": [
+  "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026729936101.pdf",
+  "pdf"
+ ],
+ "rs_as170_waterways": [
+  "https://eparlib.nic.in/bitstream/123456789/2978531/1/AS170_KTRLOG.pdf",
+  "pdf"
+ ],
+ "iwai_waterways_page": [
+  "https://iwai.nic.in/waterways",
+  "html"
+ ],
+ "census2011_pca_district": [
+  "https://censusindia.gov.in/nada/index.php/catalog/42557/download/46183/2011-IndiaStateDist-0000.xlsx",
+  "xlsx"
+ ],
+ "ncrb_adsi_2024": [
+  "https://www.ncrb.gov.in/uploads/files/1ADSIPublication-2024.pdf",
+  "pdf"
+ ],
+ "ncrb_adsi_2024_ch1": [
+  "https://www.ncrb.gov.in/uploads/files/6ADSI-2024Chapter-1AccidentalDeaths.pdf",
+  "pdf"
+ ],
+ "pib_heatwave_2158403": [
+  "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2158403&reg=3&lang=2",
+  "html"
+ ],
+ "udise_2024_25_booklet": [
+  "https://dashboard.udiseplus.gov.in/report2026/static/media/UDISE+2024_25_Booklet_existing.118ba29d4773e6372f72.pdf",
+  "pdf"
+ ],
+ "aai_traffic_mar2026_annex3_pax": [
+  "https://aaimgmt.aai.aero.in/files/traffic-news/en_69ea040b5e6bc.pdf",
+  "pdf"
+ ],
+ "aai_traffic_mar2026_annex4_freight": [
+  "https://aaimgmt.aai.aero.in/files/traffic-news/en_69ea04a0392f3.pdf",
+  "pdf"
+ ],
+ "aai_traffic_mar2026_annex6_state": [
+  "https://aaimgmt.aai.aero.in/files/traffic-news/en_69ea05323a65a.pdf",
+  "pdf"
+ ]
+}
