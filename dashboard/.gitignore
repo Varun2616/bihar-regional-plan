@@ -1,0 +1,6 @@
+node_modules/
+dist/
+qa/screenshots/
+qa/qa_result.json
+*.log
+.DS_Store
