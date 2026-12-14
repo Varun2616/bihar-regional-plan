@@ -1,0 +1,347 @@
+<<PAGE 1>>
+Ministry of Health and Family Welfare
+National Family Health Survey - 5
+2019-20
+State Fact Sheet
+Bihar
+International Institute for Population Sciences
+(Deemed University)
+1
+<<PAGE 2>>
+Introduction
+The National Family Health Survey 2019-20 (NFHS-5), the fifth in the NFHS series, provides information on
+population, health, and nutrition for India and each state/union territory (UT). Like NFHS-4, NFHS-5 also
+provides district-level estimates for many important indicators.
+The contents of NFHS-5 are similar to NFHS-4 to allow comparisons over time. However, NFHS-5 includes
+some new topics, such as preschool education, disability, access to a toilet facility, death registration, bathing
+practices during menstruation, and methods and reasons for abortion. The scope of clinical, anthropometric,
+and biochemical testing (CAB) has also been expanded to include measurement of waist and hip
+circumferences, and the age range for the measurement of blood pressure and blood glucose has been
+expanded. However, HIV testing has been dropped. The NFHS-5 sample has been designed to provide
+national, state/union territory (UT), and district level estimates of various indicators covered in the survey.
+However, estimates of indicators of sexual behaviour; husband’s background and woman’s work; HIV/AIDS
+knowledge, attitudes and behaviour; and domestic violence are available only at the state/union territory (UT)
+and national level.
+As in the earlier rounds, the Ministry of Health and Family Welfare, Government of India, designated the
+International Institute for Population Sciences, Mumbai, as the nodal agency to conduct NFHS-5. The main
+objective of each successive round of the NFHS has been to provide high-quality data on health and family
+welfare and emerging issues in this area. NFHS-5 data will be useful in setting benchmarks and examining
+the progress the health sector has made over time. Besides providing evidence for the effectiveness of
+ongoing programmes, the data from NFHS-5 help in identifying the need for new programmes with an area
+specific focus and identifying groups that are most in need of essential services.
+Four Survey Schedules - Household, Woman’s, Man’s, and Biomarker - were canvassed in local languages
+using Computer Assisted Personal Interviewing (CAPI). In the Household Schedule, information was
+collected on all usual members of the household and visitors who stayed in the household the previous night,
+as well as socio-economic characteristics of the household; water, sanitation, and hygiene; health insurance
+coverage; disabilities; land ownership; number of deaths in the household in the three years preceding the
+survey; and the ownership and use of mosquito nets. The Woman’s Schedule covered a wide variety of
+topics, including the woman’s characteristics, marriage, fertility, contraception, children’s immunizations and
+healthcare, nutrition, reproductive health, sexual behaviour, HIV/AIDS, women’s empowerment, and
+domestic violence. The Man’s Schedule covered the man’s characteristics, marriage, his number of children,
+contraception, fertility preferences, nutrition, sexual behaviour, health issues, attitudes towards gender roles,
+and HIV/AIDS. The Biomarker Schedule covered measurements of height, weight, and haemoglobin levels
+for children; measurements of height, weight, waist and hip circumference, and haemoglobin levels for
+women age 15-49 years and men age 15-54 years; and blood pressure and random blood glucose levels for
+women and men age 15 years and over. In addition, women and men were requested to provide a few
+additional drops of blood from a finger prick for laboratory testing for HbA1c, malaria parasites, and Vitamin
+D3.
+Readers should be cautious while interpreting and comparing the trends as some States/UTs may have
+smaller sample size. Moreover, at the time of survey, Ayushman Bharat AB-PMJAY and Pradhan Mantri
+Surakshit Matritva Abhiyan (PMSMA) were not fully rolled out and hence, their coverage may not have been
+factored in the results of indicator 12 (percentage of households with any usual member covered under a
+health insurance/financing scheme) and indicator 41 (percentage of mothers who received 4 or more
+antenatal care check-ups).
+This fact sheet provides information on key indicators and trends for Bihar. NFHS-5 fieldwork for Bihar was
+conducted from 9 July, 2019 to 2 February, 2020 by Development and Research Services Pvt. Ltd. (DRS).
+Information was gathered from 35,834 households, 42,483 women, and 4,897 men. Fact sheets for each
+district in Bihar are also available separately.
+<<PAGE 3>>
+Bihar - Key Indicators
+NFHS-5 NFHS-4
+Indicators (2019-20) (2015-16)
+Population and Household Profile Urban Rural Total Total
+1. Female population age 6 years and above who ever attended school (%) 74.2 58.7 61.1 56.9
+2. Population below age 15 years (%) 31.6 37.2 36.4 39.3
+3. Sex ratio of the total population (females per 1,000 males) 982 1,111 1,090 1,062
+4. Sex ratio at birth for children born in the last five years (females per 1,000 males) 940 903 908 934
+5. Children under age 5 years whose birth was registered with the civil authority (%) 75.4 75.7 75.6 60.7
+6. Deaths in the last 3 years registered with the civil authority (%) 47.7 35.5 37.1 na
+7. Population living in households with electricity (%) 96.2 96.3 96.3 60.0
+8. Population living in households with an improved drinking-water source1 (%) 99.5 99.2 99.2 98.4
+9. Population living in households that use an improved sanitation facility2 (%) 69.2 45.7 49.4 26.5
+10. Households using clean fuel for cooking3 (%) 78.6 30.3 37.8 17.8
+11. Households using iodized salt (%) 96.2 92.8 93.3 93.6
+12. Households with any usual member covered under a health insurance/financing scheme (%) 11.6 15.1 14.6 12.3
+13. Children age 5 years who attended pre-primary school during the school year 2019-20 (%) 18.5 10.5 11.5 na
+Characteristics of Adults (age 15-49 years)
+14. Women who are literate4 (%) 72.9 51.6 55.0 na
+15. Men who are literate4 (%) 81.8 74.9 76.4 na
+16. Women with 10 or more years of schooling (%) 48.0 25.2 28.8 22.8
+17. Men with 10 or more years of schooling (%) 57.1 38.9 42.8 42.5
+18. Women who have ever used the internet (%) 38.4 17.0 20.6 na
+19. Men who have ever used the internet (%) 58.4 39.4 43.6 na
+Marriage and Fertility
+20. Women age 20-24 years married before age 18 years (%) 27.9 43.4 40.8 42.5
+21. Men age 25-29 years married before age 21 years (%) 18.3 34.3 30.5 35.3
+22. Total fertility rate (children per woman) 2.4 3.1 3.0 3.4
+23. Women age 15-19 years who were already mothers or pregnant at the time of the survey (%) 7.4 11.6 11.0 12.2
+24. Adolescent fertility rate for women age 15-19 years5 60 80 77 77
+Infant and Child Mortality Rates (per 1,000 live births)
+25. Neonatal mortality rate (NNMR) 29.5 35.2 34.5 36.7
+26. Infant mortality rate (IMR) 43.1 47.3 46.8 48.1
+27. Under-five mortality rate (U5MR) 50.0 57.4 56.4 58.1
+Current Use of Family Planning Methods (currently married women age 15–49 years)
+28. Any method6 (%) 62.3 54.6 55.8 24.1
+29. Any modern method6 (%) 47.0 43.9 44.4 23.3
+30. Female sterilization (%) 31.8 35.3 34.8 20.7
+31. Male sterilization (%) 0.2 0.1 0.1 0.0
+32. IUD/PPIUD (%) 1.3 0.7 0.8 0.5
+33. Pill (%) 3.6 1.8 2.0 0.8
+34. Condom (%) 7.3 3.4 4.0 1.0
+35. Injectables (%) 1.1 1.1 1.1 0.3
+Unmet Need for Family Planning (currently married women age 15–49 years)
+36. Total unmet need7 (%) 11.5 13.9 13.6 21.2
+37. Unmet need for spacing7 (%) 5.0 6.3 6.1 9.4
+Quality of Family Planning Services
+38. Health worker ever talked to female non-users about family planning (%) 17.5 20.7 20.2 12.0
+39. Current users ever told about side effects of current method8 (%) 49.3 50.0 49.9 34.4
+Note: Major indicators are highlighted in grey.
+LHV = Lady health visitor; ANM = Auxiliary nurse midwife; na = Not available
+1Piped water into dwelling/yard/plot, piped to neighbour, public tap/standpipe, tube well or borehole, protected dug well, protected spring, rainwater, tanker truck, cart with
+small tank, bottled water, community RO plant.
+2Flush to piped sewer system, flush to septic tank, flush to pit latrine, flush to don't know where, ventilated improved pit (VIP)/biogas latrine, pit latrine with slab, twin
+pit/composting toilet, which is not shared with any other household. This indicator does not denote access to toilet facility.
+3Electricity, LPG/natural gas, biogas.
+4Refers to women/men who completed standard 9 or higher and women/men who can read a whole sentence or part of a sentence.
+5Equivalent to the age-specific fertility rate for the 3-year period preceding the survey, expressed in terms of births per 1,000 women age 15-19.
+6Any method includes other methods that are not shown separately; Any modern method includes other modern methods that are not shown separately.
+7Unmet need for family planning refers to fecund women who are not using contraception but who wish to postpone the next birth (spacing) or stop childbearing
+altogether (limiting). Specifically, women are considered to have unmet need for spacing if they are:
+· At risk of becoming pregnant, not using contraception, and either do not want to become pregnant within the next two years, or are unsure if or when they want to
+become pregnant.
+· Pregnant with a mistimed pregnancy.
+· Postpartum amenorrhoeic for up to two years following a mistimed birth and not using contraception.
+Women are considered to have unmet need for limiting if they are:
+· At risk of becoming pregnant, not using contraception, and want no (more) children.
+· Pregnant with an unwanted pregnancy.
+· Postpartum amenorrhoeic for up to two years following an unwanted birth and not using contraception.
+Women who are classified as infecund have no unmet need because they are not at risk of becoming pregnant. Unmet need for family planning is the sum of unmet
+need for spacing plus unmet need for limiting.
+8Based on current users of female sterilization, IUD/PPIUD, injectables, and pills who started using that method in the past 5 years.
+<<PAGE 4>>
+Bihar - Key Indicators
+NFHS-5 NFHS-4
+Indicators (2019-20) (2015-16)
+Maternal and Child Health Urban Rural Total Total
+Maternity Care (for last birth in the 5 years before the survey)
+40. Mothers who had an antenatal check-up in the first trimester (%) 59.8 51.9 52.9 34.6
+41. Mothers who had at least 4 antenatal care visits (%) 32.4 24.0 25.2 14.4
+42. Mothers whose last birth was protected against neonatal tetanus9 (%) 90.5 89.4 89.5 89.6
+43. Mothers who consumed iron folic acid for 100 days or more when they were pregnant (%) 26.0 16.7 18.0 9.7
+44. Mothers who consumed iron folic acid for 180 days or more when they were pregnant (%) 15.3 8.3 9.3 2.3
+45. Registered pregnancies for which the mother received a Mother and Child Protection (MCP)
+card (%) 85.0 90.2 89.5 79.9
+46. Mothers who received postnatal care from a doctor/nurse/LHV/ANM/midwife/other health
+personnel within 2 days of delivery (%) 62.6 56.5 57.3 42.3
+47. Average out-of-pocket expenditure per delivery in a public health facility (Rs.) 3,511 2,771 2,848 1,784
+48. Children born at home who were taken to a health facility for a check-up within 24 hours of
+birth (%) 3.1 2.9 2.9 1.8
+49. Children who received postnatal care from a doctor/nurse/LHV/ANM/midwife/other health
+personnel within 2 days of delivery (%) 66.1 58.2 59.3 na
+Delivery Care (for births in the 5 years before the survey)
+50. Institutional births (%) 84.1 75.0 76.2 63.8
+51. Institutional births in public facility (%) 47.4 58.3 56.9 47.6
+52. Home births that were conducted by skilled health personnel10 (%) 3.6 6.5 6.1 8.2
+53. Births attended by skilled health personnel10 (%) 83.1 78.3 79.0 70.0
+54. Births delivered by caesarean section (%) 15.7 8.8 9.7 6.2
+55. Births in a private health facility that were delivered by caesarean section (%) 36.7 40.6 39.6 31.0
+56. Births in a public health facility that were delivered by caesarean section (%) 4.7 3.5 3.6 2.6
+Child Vaccinations and Vitamin A Supplementation
+57. Children age 12-23 months fully vaccinated based on information from either vaccination card
+or mother's recall11 (%) 66.7 71.6 71.0 61.7
+58. Children age 12-23 months fully vaccinated based on information from vaccination card
+only12 (%) 77.4 83.4 82.7 77.1
+59. Children age 12-23 months who have received BCG (%) 95.3 95.6 95.5 91.6
+60. Children age 12-23 months who have received 3 doses of polio vaccine13 (%) 71.1 76.2 75.5 72.9
+61. Children age 12-23 months who have received 3 doses of penta or DPT vaccine (%) 83.0 85.3 85.0 80.1
+62. Children age 12-23 months who have received the first dose of measles-containing
+vaccine (MCV) (%) 84.2 86.0 85.7 79.4
+63. Children age 24-35 months who have received a second dose of measles-containing
+vaccine (MCV) (%) 35.1 29.1 29.9 na
+64. Children age 12-23 months who have received 3 doses of rotavirus vaccine14 (%) 4.9 3.1 3.4 na
+65. Children age 12-23 months who have received 3 doses of penta or hepatitis B vaccine (%) 80.2 82.6 82.3 65.5
+66. Children age 9-35 months who received a vitamin A dose in the last 6 months (%) 52.5 56.5 56.0 63.3
+67. Children age 12-23 months who received most of their vaccinations in a public health
+facility (%) 91.1 97.4 96.6 95.5
+68. Children age 12-23 months who received most of their vaccinations in a private health
+facility (%) 7.4 1.4 2.2 3.9
+Treatment of Childhood Diseases (children under age 5 years)
+69. Prevalence of diarrhoea in the 2 weeks preceding the survey (%) 12.6 13.9 13.7 10.4
+70. Children with diarrhoea in the 2 weeks preceding the survey who received oral rehydration
+salts (ORS) (%) 56.7 58.4 58.2 45.2
+71. Children with diarrhoea in the 2 weeks preceding the survey who received zinc (%) 25.3 25.6 25.6 20.1
+72. Children with diarrhoea in the 2 weeks preceding the survey taken to a health facility or health
+provider (%) 63.2 64.9 64.7 54.9
+73. Prevalence of symptoms of acute respiratory infection (ARI) in the 2 weeks preceding the
+survey (%) 3.0 3.6 3.5 2.5
+74. Children with fever or symptoms of ARI in the 2 weeks preceding the survey taken to a health
+facility or health provider (%) 67.8 69.6 69.4 59.8
+9Includes mothers with two injections during the pregnancy for their last birth, or two or more injections (the last within 3 years of the last live birth), or three or more
+injections (the last within 5 years of the last birth), or four or more injections (the last within 10 years of the last live birth), or five or more injections at any time prior to the
+last birth.
+10Doctor/nurse/LHV/ANM/midwife/other health personnel.
+11Vaccinated with BCG, measles-containing vaccine (MCV)/MR/MMR/Measles, and 3 doses each of polio (excluding polio vaccine given at birth) and DPT or penta
+vaccine.
+12Among children whose vaccination card was shown to the interviewer, percentage vaccinated with BCG, measles-containing vaccine (MCV)/MR/MMR/Measles, and 3
+doses each of polio (excluding polio vaccine given at birth) and DPT or penta vaccine.
+13Not including polio vaccination given at birth.
+14Since rotavirus is not being provided across all states and districts, the levels should not be compared.
+<<PAGE 5>>
+Bihar - Key Indicators
+NFHS-5 NFHS-4
+Indicators (2019-20) (2015-16)
+Child Feeding Practices and Nutritional Status of Children Urban Rural Total Total
+75. Children under age 3 years breastfed within one hour of birth15 (%) 35.1 30.5 31.1 34.9
+76. Children under age 6 months exclusively breastfed16 (%) 55.8 59.4 58.9 53.4
+77. Children age 6-8 months receiving solid or semi-solid food and breastmilk16 (%) 38.8 39.0 39.0 30.8
+78. Breastfeeding children age 6-23 months receiving an adequate diet16, 17 (%) 8.2 11.2 10.8 7.3
+79. Non-breastfeeding children age 6-23 months receiving an adequate diet16, 17 (%) 13.8 11.1 11.5 9.2
+80. Total children age 6-23 months receiving an adequate diet16, 17 (%) 9.2 11.2 10.9 7.5
+81. Children under 5 years who are stunted (height-for-age)18 (%) 36.8 43.9 42.9 48.3
+82. Children under 5 years who are wasted (weight-for-height)18 (%) 21.6 23.1 22.9 20.8
+83. Children under 5 years who are severely wasted (weight-for-height)19 (%) 7.7 9.0 8.8 7.0
+84. Children under 5 years who are underweight (weight-for-age)18 (%) 35.8 41.8 41.0 43.9
+85. Children under 5 years who are overweight (weight-for-height)20 (%) 2.2 2.4 2.4 1.2
+Nutritional Status of Adults (age 15-49 years)
+86. Women whose Body Mass Index (BMI) is below normal (BMI <18.5 kg/m2)21 (%) 18.7 26.9 25.6 30.4
+87. Men whose Body Mass Index (BMI) is below normal (BMI <18.5 kg/m2) (%) 12.9 23.8 21.5 25.4
+88. Women who are overweight or obese (BMI ≥25.0 kg/m2)21 (%) 25.2 14.2 15.9 11.7
+89. Men who are overweight or obese (BMI ≥25.0 kg/m2) (%) 18.7 13.6 14.7 12.6
+90. Women who have high risk waist-to-hip ratio (≥0.85) (%) 68.4 58.8 60.3 na
+91. Men who have high risk waist-to-hip ratio (≥0.90) (%) 54.8 45.9 47.7 na
+Anaemia among Children and Adults
+92. Children age 6-59 months who are anaemic (<11.0 g/dl)22 (%) 67.9 69.7 69.4 63.5
+93. Non-pregnant women age 15-49 years who are anaemic (<12.0 g/dl)22 (%) 66.0 63.1 63.6 60.4
+94. Pregnant women age 15-49 years who are anaemic (<11.0 g/dl)22 (%) 56.1 63.9 63.1 58.3
+95. All women age 15-49 years who are anaemic22 (%) 65.6 63.1 63.5 60.3
+96. All women age 15-19 years who are anaemic22 (%) 67.2 65.4 65.7 61.0
+97. Men age 15-49 years who are anaemic (<13.0 g/dl)22 (%) 27.1 30.1 29.5 32.3
+98. Men age 15-19 years who are anaemic (<13.0 g/dl)22 (%) 33.0 35.2 34.8 37.8
+Blood Sugar Level among Adults (age 15 years and above)
+Women
+99. Blood sugar level - high (141-160 mg/dl)23 (%) 7.2 6.3 6.4 na
+100. Blood sugar level - very high (>160 mg/dl)23 (%) 8.0 4.9 5.4 na
+101. Blood sugar level - high or very high (>140 mg/dl) or taking medicine to control blood
+sugar level23 (%) 16.3 12.0 12.7 na
+Men
+102. Blood sugar level - high (141-160 mg/dl)23 (%) 10.2 7.8 8.3 na
+103. Blood sugar level - very high (>160 mg/dl)23 (%) 9.2 6.5 7.0 na
+104. Blood sugar level - high or very high (>140 mg/dl) or taking medicine to control blood
+sugar level23 (%) 20.3 15.4 16.2 na
+Hypertension among Adults (age 15 years and above)
+Women
+105. Mildly elevated blood pressure (Systolic 140-159 mm of Hg and/or
+Diastolic 90-99 mm of Hg) (%) 9.0 8.6 8.7 na
+106. Moderately or severely elevated blood pressure (Systolic ≥160 mm of Hg and/or
+Diastolic ≥100 mm of Hg) (%) 3.2 3.7 3.6 na
+107. Elevated blood pressure (Systolic ≥140 mm of Hg and/or Diastolic ≥90 mm of Hg) or taking
+medicine to control blood pressure (%) 16.6 15.8 15.9 na
+Men
+108. Mildly elevated blood pressure (Systolic 140-159 mm of Hg and/or
+Diastolic 90-99 mm of Hg) (%) 11.7 11.0 11.2 na
+109. Moderately or severely elevated blood pressure (Systolic ≥160 mm of Hg and/or
+Diastolic ≥100 mm of Hg) (%) 4.2 4.3 4.3 na
+110. Elevated blood pressure (Systolic ≥140 mm of Hg and/or Diastolic ≥90 mm of Hg) or taking
+medicine to control blood pressure (%) 19.5 18.1 18.4 na
+15Based on the last child born in the 3 years before the survey.
+16Based on the youngest child living with the mother.
+17Breastfed children receiving 4 or more food groups and a minimum meal frequency, non-breastfed children fed with a minimum of 3 Infant and Young Child Feeding
+Practices (fed with other milk or milk products at least twice a day, a minimum meal frequency that is, receiving solid or semi-solid food at least twice a day for breastfed
+infants 6-8 months and at least three times a day for breastfed children 9-23 months, and solid or semi-solid foods from at least four food groups not including the milk or
+milk products food group).
+18Below -2 standard deviations, based on the WHO standard.
+19Below -3 standard deviations, based on the WHO standard.
+20Above +2 standard deviations, based on the WHO standard.
+21Excludes pregnant women and women with a birth in the preceding 2 months.
+22Haemoglobin in grams per decilitre (g/dl). Among children, prevalence is adjusted for altitude. Among adults, prevalence is adjusted for altitude and for smoking status, if
+known. As NFHS uses the capillary blood for estimation of anaemia, the results of NFHS-5 need not be compared with other surveys using venous blood.
+23Random blood sugar measurement.
+<<PAGE 6>>
+Bihar - Key Indicators
+NFHS-5 NFHS-4
+Indicators (2019-20) (2015-16)
+Screening for Cancer among Adults (age 30-49 years) Urban Rural Total Total
+Women
+111. Ever undergone a screening test for cervical cancer (%) 0.6 0.9 0.8 na
+112. Ever undergone a breast examination for breast cancer (%) 0.4 0.3 0.3 na
+113. Ever undergone an oral cavity examination for oral cancer (%) 0.4 0.3 0.3 na
+Men
+114. Ever undergone an oral cavity examination for oral cancer (%) 1.3 0.8 0.9 na
+Knowledge of HIV/AIDS among Adults (age 15-49 years)
+115. Women who have comprehensive knowledge24 of HIV/AIDS (%) 13.5 9.7 10.3 10.1
+116. Men who have comprehensive knowledge24 of HIV/AIDS (%) 33.1 23.0 25.2 26.3
+117. Women who know that consistent condom use can reduce the chance of getting
+HIV/AIDS (%) 66.6 55.6 57.4 33.5
+118. Men who know that consistent condom use can reduce the chance of getting HIV/AIDS (%) 82.7 79.8 80.4 67.1
+Women's Empowerment (women age 15-49 years)
+119. Currently married women who usually participate in three household decisions25 (%) 84.0 87.0 86.5 75.2
+120. Women who worked in the last 12 months and were paid in cash (%) 11.7 12.8 12.6 12.5
+121. Women owning a house and/or land (alone or jointly with others) (%) 53.4 55.7 55.3 58.8
+122. Women having a bank or savings account that they themselves use (%) 79.1 76.2 76.7 26.4
+123. Women having a mobile phone that they themselves use (%) 61.8 49.3 51.4 40.9
+124. Women age 15-24 years who use hygienic methods of protection during their
+menstrual period26 (%) 74.7 56.0 58.8 31.0
+Gender Based Violence (age 18-49 years)
+125. Ever-married women age 18-49 years who have ever experienced spousal violence27 (%) 40.6 39.9 40.0 43.7
+126. Ever-married women age 18-49 years who have experienced physical violence during any
+pregnancy (%) 1.9 3.0 2.8 4.8
+127. Young women age 18-29 years who experienced sexual violence by age 18 (%) 7.1 8.5 8.3 14.2
+Tobacco Use and Alcohol Consumption among Adults (age 15 years and above)
+128. Women age 15 years and above who use any kind of tobacco (%) 3.6 5.3 5.0 na
+129. Men age 15 years and above who use any kind of tobacco (%) 40.3 50.7 48.8 na
+130. Women age 15 years and above who consume alcohol (%) 0.5 0.4 0.4 na
+131. Men age 15 years and above who consume alcohol (%) 14.0 15.8 15.5 na
+24Comprehensive knowledge means knowing that consistent use of condoms every time they have sex and having just one uninfected faithful sex partner can reduce the
+chance of getting HIV/AIDS, knowing that a healthy-looking person can have HIV/AIDS, and rejecting two common misconceptions about transmission or prevention of
+HIV/AIDS.
+25Decisions about health care for herself, making major household purchases, and visits to her family or relatives.
+26Locally prepared napkins, sanitary napkins, tampons, and menstrual cups are considered to be hygienic methods of protection.
+27Spousal violence is defined as physical and/or sexual violence.
+<<PAGE 7>>
+INTERNATIONAL INSTITUTE FOR POPULATION SCIENCES
+Vision: “To position IIPS as a premier teaching and research institution in population sciences responsive to emerging
+national and global needs based on values of inclusion, sensitivity and rights protection.”
+Mission: “The Institute will strive to be a centre of excellence on population, health and development issues through high
+quality education, teaching and research. This will be achieved by (a) creating competent professionals, (b)
+generating and disseminating scientific knowledge and evidence, (c) collaboration and exchange of knowledge, and
+(d) advocacy and awareness.”
+For additional information, please contact:
+Director/Principal Investigator (NFHS-5)
+International Institute for Population Sciences
+Govandi Station Road, Deonar
+Mumbai - 400 088 (India)
+Telephone: 022 - 42372467
+Email: nfhs52017@gmail.com, director@iips.net
+Website: http://www.iipsindia.ac.in
+http://www.rchiips.org/nfhs/index.shtml
+Director General (Stat.)
+Ministry of Health and Family Welfare
+Government of India
+Indian Red Cross Society Building
+Statistics Division
+New Delhi 110 001 (India)
+Telephone: 011 - 23736979 or 23350003
+Email: rajena@nic.in
+Chief Director (Stat.)
+Ministry of Health and Family Welfare
+Government of India
+Indian Red Cross Society Building
+Statistics Division
+New Delhi 110 001 (India)
+Telephone: 011 - 23736983
+Email: nivedita.g@gov.in
+Website: http://www.mohfw.gov.in
+Technical assistance and additional funding for NFHS-5 was provided by the USAID-supported Demographic and Health Surveys (DHS) Program,
+ICF, USA. The contents of this publication do not necessarily reflect the views of USAID or the United States Government.
+The opinions in this publication do not necessarily reflect the views of the funding agencies.
+For additional information on NFHS-5, visit http://www.iipsindia.ac.in or http://www.mohfw.gov.in

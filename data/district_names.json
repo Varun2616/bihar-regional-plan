@@ -1,0 +1,129 @@
+{
+  "districts": [
+    "Araria",
+    "Arwal",
+    "Aurangabad",
+    "Banka",
+    "Begusarai",
+    "Bhagalpur",
+    "Bhojpur",
+    "Buxar",
+    "Darbhanga",
+    "East Champaran",
+    "Gaya",
+    "Gopalganj",
+    "Jamui",
+    "Jehanabad",
+    "Kaimur",
+    "Katihar",
+    "Khagaria",
+    "Kishanganj",
+    "Lakhisarai",
+    "Madhepura",
+    "Madhubani",
+    "Munger",
+    "Muzaffarpur",
+    "Nalanda",
+    "Nawada",
+    "Patna",
+    "Purnia",
+    "Rohtas",
+    "Saharsa",
+    "Samastipur",
+    "Saran",
+    "Sheikhpura",
+    "Sheohar",
+    "Sitamarhi",
+    "Siwan",
+    "Supaul",
+    "Vaishali",
+    "West Champaran"
+  ],
+  "divisions": {
+    "Patna": [
+      "Patna",
+      "Nalanda",
+      "Bhojpur",
+      "Buxar",
+      "Rohtas",
+      "Kaimur"
+    ],
+    "Tirhut": [
+      "Muzaffarpur",
+      "Vaishali",
+      "East Champaran",
+      "West Champaran",
+      "Sitamarhi",
+      "Sheohar"
+    ],
+    "Munger": [
+      "Munger",
+      "Begusarai",
+      "Khagaria",
+      "Lakhisarai",
+      "Sheikhpura",
+      "Jamui"
+    ],
+    "Magadh": [
+      "Gaya",
+      "Nawada",
+      "Aurangabad",
+      "Jehanabad",
+      "Arwal"
+    ],
+    "Purnia": [
+      "Purnia",
+      "Katihar",
+      "Araria",
+      "Kishanganj"
+    ],
+    "Darbhanga": [
+      "Darbhanga",
+      "Madhubani",
+      "Samastipur"
+    ],
+    "Saran": [
+      "Saran",
+      "Siwan",
+      "Gopalganj"
+    ],
+    "Kosi": [
+      "Saharsa",
+      "Madhepura",
+      "Supaul"
+    ],
+    "Bhagalpur": [
+      "Bhagalpur",
+      "Banka"
+    ]
+  },
+  "aliases": {
+    "Purba Champaran": "East Champaran",
+    "Purbi Champaran": "East Champaran",
+    "Pashchim Champaran": "West Champaran",
+    "Paschim Champaran": "West Champaran",
+    "Kaimur (Bhabua)": "Kaimur",
+    "Bhabua": "Kaimur",
+    "Purnea": "Purnia",
+    "Jahanabad": "Jehanabad",
+    "Monghyr": "Munger",
+    "Sheikpura": "Sheikhpura",
+    "Shiekhpura": "Sheikhpura",
+    "Saran (Chhapra)": "Saran",
+    "Chhapra": "Saran",
+    "Arrah": "Bhojpur",
+    "Muzzafarpur": "Muzaffarpur",
+    "Samstipur": "Samastipur",
+    "Madhepur": "Madhepura",
+    "Kishangunj": "Kishanganj",
+    "Aurangbad": "Aurangabad",
+    "Lakhisari": "Lakhisarai",
+    "Begusari": "Begusarai",
+    "Vaisali": "Vaishali",
+    "Sitamadhi": "Sitamarhi"
+  },
+  "police_district_hubs": {
+    "West Champaran": "Bagaha",
+    "Bhagalpur": "Naugachhia"
+  }
+}

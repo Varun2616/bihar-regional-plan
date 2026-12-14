@@ -1,0 +1,268 @@
+<<PAGE 21>>
+TABLE OF CONTENTS
+S. No. Content Page No.
+NATIONAL FACT SHEET
+1. INDIA 3
+ANNEXURES
+STATE FACT SHEETS
+2. Andhra Pradesh 9
+3. Arunachal Pradesh 13
+4. Assam 17
+5. Bihar 21
+6. Chhattisgarh 25
+7. Goa 29
+8. Gujarat 33
+9. Haryana 37
+10. Himachal Pradesh 41
+11. Jharkhand 45
+12. Karnataka 49
+13. Kerala 53
+14. Madhya Pradesh 57
+15. Maharashtra 61
+16. Meghalaya 65
+17. Mizoram 69
+18. Nagaland 73
+19. Odisha 77
+20. Punjab 81
+21. Rajasthan 85
+22. Sikkim 89
+23. Tamil Nadu 93
+24. Telangana 97
+25. Tripura 101
+26. Uttar Pradesh 105
+27. Uttarakhand 109
+28. West Bengal 113
+UNION TERRITORY FACT SHEETS
+29. Andaman & Nicobar Islands 119
+30. Chandigarh 123
+31. Dadra & Nagar Haveli and Daman & Diu 127
+32. Jammu & Kashmir 131
+33. Ladakh 135
+34. Lakshadweep 139
+35. NCT of Delhi 143
+36. Puducherry 147
+Appendix 1: India - Relative Standard Error (RSE) of Key Indicators 153
+Appendix 2: State/UT-wise Sample Size and Period of Survey 157
+<<PAGE 43>>
+Bihar - Key Indicators
+NFHS-6 NFHS-5
+Indicators (2023-24) (2019-21)
+Population and Household Profile Urban Rural Total Total
+1. Population below age 5 years (%) 9.0 11.8 11.5 11.7
+2. Population below age 15 years (%) 30.3 36.3 35.6 36.4
+3. Population age 60 years and above (%) 10.5 11.6 11.5 11.1
+4. Population living in households with electricity (%) 99.2 98.4 98.5 96.3
+5. Population living in households with an improved drinking-water source1 (%) 99.6 99.8 99.8 99.2
+6. Households using iodized salt (%) 95.1 92.7 93.0 93.3
+7. Households with any usual member covered under a health insurance/financing scheme (%) 21.5 21.1 21.1 17.4
+8. Households with any usual member having a bank account/post office account (%) 97.7 98.6 98.5 95.5
+9. Female population age 6 years and above who ever attended school (%) 75.1 62.7 64.1 61.1
+10. Households with any usual female members owning a house and/or land (alone or jointly with
+12.7 15.2 14.9 10.6
+others) (%)
+11. Children age 2-4 years who attended pre-school (%) 38.0 43.3 42.9 36.0
+Characteristics of Adults (age 15-49 years)
+12. Women with 10 or more years of schooling (%) 51.9 30.6 33.1 28.8
+13. Men with 10 or more years of schooling (%) 51.3 44.6 45.9 42.8
+14. Women who have ever used the internet (%) 70.3 56.8 58.4 20.6
+15. Men who have ever used the internet (%) 85.4 76.3 78.1 35.4
+Marriage and Fertility
+16. Women age 20-24 years married before age 18 years (%) 20.0 36.3 34.6 40.8
+17. Men age 25-29 years married before age 21 years (%) 25.8 30.8 29.6 30.5
+18. Total fertility rate (children per woman) 2.1 2.8 2.7 3.0
+19. Women age 15-19 years who were already mothers or pregnant at the time of the survey (%) 8.9 11.7 11.4 11.0
+Current Use of Family Planning Methods (currently married women age 15–49 years)
+20. Any method2 (%) 64.4 58.6 59.3 55.8
+21. Any modern method2 (%) 44.9 44.7 44.7 44.4
+22. Any traditional method (%) 19.5 13.9 14.6 11.4
+23. Female sterilization (%) 35.4 37.9 37.6 34.8
+24. Male sterilization (%) 0.2 0.2 0.2 0.1
+Unmet Need for Family Planning (currently married women age 15–49 years)
+25. Total unmet need3 (%) 11.4 14.8 14.4 13.6
+26. Unmet need for spacing3 (%) 5.5 7.6 7.3 6.1
+27. Unmet need for limiting3 (%) 5.9 7.2 7.1 7.5
+Maternal and Child Health
+Antenatal Care (for last birth in the 5 years before the survey)
+28. Mothers who had an antenatal check-up in the first trimester (%) 68.6 63.4 63.9 52.9
+29. Mothers who had any antenatal care visits (%) 96.5 93.8 94.0 81.6
+30. Mothers who had at least 4 antenatal care visits (%) 48.2 36.4 37.6 25.2
+31. Mothers whose last birth was protected against neonatal tetanus4 (%) 94.4 92.4 92.6 89.5
+32. Mothers who consumed iron folic acid for 100 days or more when they were pregnant (%) 29.3 21.1 21.9 18.0
+33. Mothers who consumed iron folic acid for 180 days or more when they were pregnant (%) 18.9 10.4 11.2 9.2
+34. Registered pregnancies for which the mother received a Mother and Child Protection (MCP)
+86.1 89.8 89.5 89.5
+card (%)
+Delivery Care (for births in the 5 years before the survey)
+35. Institutional births (%) 89.9 80.2 81.1 76.2
+36. Institutional births in public facility (%) 49.2 58.4 57.5 56.9
+37. Births attended by skilled health personnel5 (%) 91.9 83.2 84.0 78.9
+38. Births delivered by caesarean section (%) 23.2 12.2 13.2 9.7
+39. Births in a private health facility that were delivered by caesarean section (%) 50.6 49.1 49.3 39.6
+40. Births in a public health facility that were delivered by caesarean section (%) 5.2 2.5 2.7 3.6
+Note: Major indicators are highlighted in grey.
+1Piped water into dwelling/yard/plot, piped to neighbour, public tap/standpipe, tube well or borehole, protected dug well, protected spring, rain water, tanker truck, cart with
+small tank, bottled water, community RO plant. The main source used for drinking water at the time of interview is recorded.
+2Any method includes other methods that are not shown separately; Any modern method includes other modern methods that are not shown separately.
+3Unmet need for family planning refers to fecund women who are not using contraception but who wish to postpone the next birth (spacing) or stop childbearing
+altogether (limiting). Specifically, women are considered to have unmet need for spacing if they are:
+· At risk of becoming pregnant, not using contraception, and either do not want to become pregnant within the next two years, or are unsure if or when they want to
+become pregnant.
+· Pregnant with a mistimed pregnancy.
+· Postpartum amenorrhoeic for up to two years following a mistimed birth and not using contraception.
+Women are considered to have unmet need for limiting if they are:
+· At risk of becoming pregnant, not using contraception, and want no (more) children.
+· Pregnant with an unwanted pregnancy.
+· Postpartum amenorrhoeic for up to two years following an unwanted birth and not using contraception.
+4Includes mothers with two injections during the pregnancy for their last birth, or two or more injections (the last within 3 years of the last live birth), or three or more
+injections (the last within 5 years of the last birth), or four or more injections (the last within 10 years of the last live birth), or five or more injections at any time prior to the
+last birth.
+5Doctor/nurse/LHV/ANM/midwife/other health personnel.
+21
+<<PAGE 44>>
+Bihar - Key Indicators
+NFHS-6 NFHS-5
+Indicators (2023-24) (2019-21)
+Postnatal Care (for last birth in the 5 years before the survey) Urban Rural Total Total
+41. Mothers who received postnatal care from a doctor/nurse/LHV/ANM/midwife/other health
+78.5 69.0 69.9 57.3
+personnel within 2 days of delivery+ (%)
+42. Children born at home who were taken to a health facility for a check-up within 24 hours of
+3.4 3.4 3.4 2.9
+birth (%)
+43. Children who received postnatal care from a doctor/nurse/LHV/ANM/midwife/ other health
+84.1 75.4 76.2 59.3
+personnel within 2 days of delivery+ (%)
+Child Vaccinations and Vitamin A Supplementation
+44. Children age 12-23 months fully vaccinated based on information from either vaccination
+77.7 77.2 77.3 71.0
+card or mother's recall6 (%)
+45. Children age 12-23 months fully vaccinated based on information from vaccination card
+82.7
+only7 (%) 89.0 85.6 86.0
+46. Children age 12-23 months who have received any vaccine (%) 97.1 97.1 97.1 96.8
+47. Children age 12-23 months who have received BCG (%) 95.9 95.2 95.3 95.5
+48. Children age 12-23 months who have received 3 doses of polio vaccine8 (%) 79.3 79.3 79.3 75.5
+49. Children age 12-23 months who have received 3 doses of pentavalent vaccine (%) 84.7 88.0 87.6 85.2
+50. Children age 12-23 months who have received the first dose of measles-containing
+86.7 90.3 89.9 85.7
+vaccine (MCV) (%)
+51. Children age 24-35 months who have received a second dose of measles-containing
+61.4 66.6 66.2 55.7
+vaccine (MCV) (%)
+52. Children age 12-23 months who have received birth dose of hepatitis B vaccine (%) 81.1 74.1 74.9 68.2
+53. Children age 12-23 months who have received 3 doses of rotavirus vaccine (%) 79.5 84.9 84.3 3.4
+54. Children age 9-35 months who received a vitamin A dose in the last 6 months (%) 61.7 61.5 61.5 56.0
+55. Children age 12-23 months who received most of their vaccinations in a public health
+90.0 97.7 96.8 96.6
+facility (%)
+56. Children age 12-23 months who received most of their vaccinations in a private health
+10.0 1.1 2.1 2.2
+facility (%)
+Treatment of Childhood Diseases (children under age 5 years)
+57. Prevalence of diarrhoea in the 2 weeks preceding the survey (%) 4.6 8.0 7.7 13.7
+58. Prevalence of severe diarrhoea in the 2 weeks preceding the survey (%) 0.0 0.5 0.4 1.1
+59. Prevalence of symptoms of acute respiratory infection (ARI) in the 2 weeks preceding the
+2.4 3.3 3.2 3.5
+survey (%)
+60. Children with fever or symptoms of ARI in the 2 weeks preceding the survey taken to a health
+61.9 66.0 65.7 69.4
+facility or health provider (%)
+Child Feeding Practices and Nutritional Status of Children
+61. Children under age 3 years breastfed within one hour of birth9 (%) 56.8 51.4 51.9 31.1
+62. Children under age 6 months exclusively breastfed10 (%) 62.9 62.4 62.5 58.9
+63. Children under age 6 months currently breastfeeding10 (%) 93.2 97.3 96.9 94.9
+64. Children under age 6 months exclusively breastfed or breastfeeding and consuming plain
+90.4 93.7 93.4 84.3
+water only/other milk10 (%)
+65. Children age 6-8 months receiving solid or semi-solid food and breastmilk10 (%) 64.6 51.9 53.0 39.0
+66. Breastfeeding children age 6-23 months receiving an adequate diet10, 11 (%) 17.3 11.4 12.0 10.7
+67. Non-breastfeeding children age 6-23 months receiving an adequate diet10, 11 (%) 9.9 11.4 11.2 11.5
+68. Total children age 6-23 months receiving an adequate diet10, 11 (%) 16.5 11.4 11.9 10.8
+69. Children under 5 years who are stunted (height-for-age)12 (%) 32.7 35.8 35.6 42.9
+70. Children under 5 years who are wasted (weight-for-height)12 (%) 16.2 19.3 19.0 22.9
+71. Children under 5 years who are severely wasted (weight-for-height)13 (%) 2.7 5.0 4.7 8.8
+72. Children under 5 years who are underweight (weight-for-age)12 (%) 27.3 36.5 35.7 41.0
+73. Children under 5 years who are overweight (weight-for-height)14 (%) 2.4 0.7 0.8 2.4
++LHV = Lady Health Visitor; ANM = Auxiliary Nurse Midwife
+6Vaccinated with BCG, measles-containing vaccine (MCV)/MR/MMR/Measles, and 3 doses each of polio (excluding polio vaccine given at birth) and DPT or penta vaccine.
+7Among children whose vaccination card was shown to the interviewer, percentage vaccinated with BCG, measles-containing vaccine (MCV)/MR/MMR/Measles, and 3 doses
+each of polio (excluding polio vaccine given at birth) and DPT or penta vaccine.
+8Not including polio vaccination given at birth.
+9Based on the last child born in the 3 years before the survey.
+10Based on the youngest child living with the mother.
+11Breastfed children receiving 4 or more food groups and a minimum meal frequency, non-breastfed children fed with a minimum of 3 Infant and Young Child Feeding
+Practices (fed with other milk or milk products at least twice a day, a minimum meal frequency that is, receiving solid or semi-solid food at least twice a day for breastfed
+infants 6-8 months and at least three times a day for breastfed children 9-23 months, and solid or semi-solid foods from at least four food groups not including the milk or
+milk products food group).
+12Below -2 standard deviations, based on the WHO standard.
+13Below -3 standard deviations, based on the WHO standard.
+14Above +2 standard deviations, based on the WHO standard.
+22
+<<PAGE 45>>
+Bihar - Key Indicators
+NFHS-6 NFHS-5
+Indicators (2023-24) (2019-21)
+Nutritional Status of Adults (age 15-49 years) Urban Rural Total Total
+74. Women whose Body Mass Index (BMI) is below normal (BMI <18.5 kg/m2)15 (%) 20.1 27.2 26.3 25.6
+75. Men whose Body Mass Index (BMI) is below normal (BMI <18.5 kg/m2) (%) 21.3 25.3 24.5 21.6
+76. Women who are overweight or obese (BMI ≥25.0 kg/m2)15 (%) 30.1 18.5 19.8 16.0
+77. Men who are overweight or obese (BMI ≥25.0 kg/m2) (%) 29.9 16.8 19.4 14.7
+Blood Sugar Level among Adults (age 15 years and above)
+Women
+78. Blood sugar level - high (141-160 mg/dl)16 (%) 7.3 6.2 6.3 6.4
+79. Blood sugar level - very high (>160 mg/dl)16 (%) 8.7 6.0 6.3 5.4
+80. Blood sugar level - high or very high (>140 mg/dl) or taking medicine to control blood
+17.0 12.6 13.1 12.7
+sugar level16 (%)
+Men
+81. Blood sugar level - high (141-160 mg/dl)16 (%) 7.3 8.0 7.9 8.3
+82. Blood sugar level - very high (>160 mg/dl)16 (%) 9.9 8.5 8.7 7.0
+83. Blood sugar level - high or very high (>140 mg/dl) or taking medicine to control blood
+18.5 17.1 17.3 16.2
+sugar level16 (%)
+Hypertension among Adults (age 15 years and above)
+Women
+84. Mildly elevated blood pressure (Systolic 140-159 mm of Hg and/or
+7.0 7.3 7.3 8.7
+Diastolic 90-99 mm of Hg) (%)
+85. Moderately or severely elevated blood pressure (Systolic ≥160 mm of Hg and/or
+4.1 3.9 3.9 3.6
+Diastolic ≥100 mm of Hg) (%)
+86. Elevated blood pressure (Systolic ≥140 mm of Hg and/or Diastolic ≥90 mm of Hg) or taking
+16.2 13.8 14.1 15.9
+medicine to control blood pressure (%)
+Men
+87. Mildly elevated blood pressure (Systolic 140-159 mm of Hg and/or
+9.9 10.4 10.3 11.1
+Diastolic 90-99 mm of Hg) (%)
+88. Moderately or severely elevated blood pressure (Systolic ≥160 mm of Hg and/or
+3.7 3.3 3.3 4.3
+Diastolic ≥100 mm of Hg) (%)
+89. Elevated blood pressure (Systolic ≥140 mm of Hg and/or Diastolic ≥90 mm of Hg) or taking
+19.0 17.6 17.8 18.4
+medicine to control blood pressure (%)
+Women's Empowerment (women age 15-49 years)
+90. Currently married women who usually participate in three household decisions17 (%) 89.0 84.5 85.1 86.5
+91. Women who worked in the last 12 months and were paid in cash (%) 11.6 17.5 16.5 12.6
+92. Women having a bank or savings account that they themselves use (%) 89.1 91.1 90.9 76.7
+93. Women having a mobile phone that they themselves use (%) 70.9 61.7 62.8 51.4
+94. Women age 15-24 years who use hygienic methods of protection during their menstrual
+75.7 61.5 63.0 59.2
+period18 (%)
+Gender Based Violence (age 18-49 years)
+95. Ever-married women age 18-49 years who have ever experienced spousal violence19 (%) 31.2 37.0 36.1 40.1
+96. Ever-married women age 18-49 years who have experienced physical violence during any
+2.1 6.0 5.4 2.8
+pregnancy (%)
+97. Young women age 18-29 years who experienced sexual violence by age 18 (%) 1.5 2.1 2.1 1.8
+Tobacco Use and Alcohol Consumption among Adults (age 15 years and above)
+98. Women age 15 years and above who use any kind of tobacco (%) 2.1 4.3 4.0 5.0
+99. Men age 15 years and above who use any kind of tobacco (%) 36.6 47.4 45.8 48.9
+100. Women age 15 years and above who consume alcohol (%) 0.2 0.4 0.4 0.4
+101. Men age 15 years and above who consume alcohol (%) 12.8 17.1 16.5 15.4
+15Excludes pregnant women and women with a birth in the preceding 2 months.
+16Random blood sugar measurement.
+17Decisions about health care for herself, making major household purchases, and visits to her family or relatives.
+18Reusable sanitary pads, disposable sanitary pads, tampons, and menstrual cups are considered to be hygienic methods of protection.
+19Spousal violence is defined as physical and/or sexual violence.
+23

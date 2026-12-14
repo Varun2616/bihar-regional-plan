@@ -1,0 +1,744 @@
+                                             CHAPTER – 1
+                                          ACCIDENTS IN INDIA
+Introduction
+     This is the eleventh edition of the report           ‘Accidental Deaths due to Forces of Nature’ or
+after the comprehensive revision of the                   could be due to deliberate or negligent
+proformae for data collection of ‘Accidental              conduct of human beings, which is termed as
+Deaths & Suicides in India’ was done in 2014 in           ‘Other causes of Accidental Deaths’.
+consultation with States/UTs Police and others
+stakeholders.                                                 The rate of accidental deaths (per lakh of
+                                                          population) has increased in 2024 as compared
+    An accident is an unplanned event that                to 2023. The total number of accidental deaths
+results in injury, deaths, damage to property or          in 2024 is 4,67,857. [LIST–1.1]. The incidence
+some other losses. For statistical purpose,               and rate of accidental deaths during 2014 –
+Accidental Deaths have been classified as                 2024 is presented in Table–1.1.
+deaths that could be due to forces/factors of
+the nature which have been termed as
+                                            LIST–1.1
+                 Percentage Change in Population, Number and Rate of Accidental
+                 Deaths over the Corresponding Previous Year during 2020 to 2024
+
+                                                                                              Percentage
+                                Percentage                      Percentage
+                                                                                               Change in
+                 Mid–Year        Change in        Total          Change in
+                                                                                 Rate of        Rate of
+                 Projected      Population      Number of       Accidental
+    Year                                                                        Accidental    Accidental
+                Population*       over the      Accidental     Deaths over
+                                                                                 Deaths      Deaths over
+                 (In Lakh⁺)      Previous        Deaths        the Previous
+                                                                                             the Previous
+                                    Year                           Year
+                                                                                                 Year
+
+     (1)            (2)             (3)             (4)             (5)              (6)         (7)
+                           $
+    2020         13533.9            1.2           374397           -11.1             27.7       -12.1
+    2021         13671.8$           1.0           397530            6.2              29.1        5.1
+    2022         13797.5$           0.9           430504            8.3              31.2        7.2
+    2023         13923.3$           0.9           444104            3.2              31.9        2.2
+    2024         14049.1$           0.9           467857            5.3              33.3        4.4
+
+
+* Source: The Registrar General of India.
+$ Source: Report of the Technical Group on Population Projections (July, 2020),
+           National Commission on Population, Ministry of Health & Family Welfare.
++       One Lakh = 0.1 Million = 100,000.
+As per data provided by States/UTs.
+
+
+
+
+Accidental Deaths & Suicides in India 2024                                                             [1]
+                                            FIGURE–1.1
+               Percentage Change in Population, Number and Rate of Accidental Deaths
+                       during 2020 – 2024 (Over Corresponding Previous Year)
+
+             10.0                                                8.3
+                                                                       7.2
+                                             6.2
+                                                   5.1                                                   5.3
+                                                                                                               4.4
+               5.0                                                                   3.2
+                                                                                           2.2
+                        1.2            1.0                 0.9                 0.9                 0.9
+               0.0
+                          2020           2021                2022                2023                2024
+
+              -5.0
+
+
+             -10.0
+                          -11.1
+                             -12.1
+             -15.0
+
+                                         Population          Number           Rate
+
+
+            • As per data provided by States/UTs.
+
+      Out of 4,67,857 accidental deaths, 7,903                    There was an increase of 22.6% (from 6,444
+(1.7%) deaths were due to forces of nature and                    deaths to 7,903 deaths) in deaths due to forces
+4,59,954 (98.3%) deaths were due to other                         of nature and an increase of 5.1% (from
+causes.                                                           4,37,660 deaths to 4,59,954 deaths) in deaths
+                                                                  due to other causes during 2024 as compared
+                                                                  to 2023 LIST–1.2 and Table 1.3.
+                                           LIST–1.2
+       Number of Accidental Deaths due to Forces of Nature & Other Causes (2020 to 2024)
+
+                        Forces of Nature                      Other Causes                       Total Accidental Deaths
+                                     % change                                % change                                % change
+    Year             Number of         over              Number of             over              Number of             over
+                      Deaths         previous             Deaths             previous             Deaths             previous
+                                       year                                    year                                    year
+    (1)                 (2)            (3)                  (4)                 (5)                 (6)                (7)
+    2020               7,405           -9.1              3,66,992             -11.1              3,74,397             -11.1
+    2021               7,126           -3.8              3,90,404              6.4               3,97,530              6.2
+    2022               8,060           13.1              4,22,444              8.2               4,30,504              8.3
+    2023               6,444          -20.0              4,37,660              3.6               4,44,104              3.2
+    2024               7,903           22.6              4,59,954              5.1               4,67,857              5.3
+
+
+•         As per data provided by States/UTs.
+
+
+
+
+Accidental Deaths & Suicides in India 2024                                                                                   [2]
+                                              FIGURE–1.2
+                            STATE/UT – WISE ACCIDENTAL DEATHS DURING 2024
+
+
+
+                                   Ladakh
+                                     193
+                    Jammu & Kashmir
+                        1,211
+
+                              Himachal Pradesh
+                                    3,204
+                       Punjab Chandigarh
+                       12,113           Uttarakhand
+                                   834
+                                           2,664
+                            Haryana                                                                      Arunachal Pradesh
+                             18,308 Delhi                                                                      371
+                                       3,722                                       Sikkim
+                                                                                     327            Assam Nagaland
+                Rajasthan                         Uttar Pradesh
+                                                     42,987                                          5,698     44
+                 30,794                                                    Bihar            Meghalaya
+                                                                          19,648              614          Manipur
+                                                                                                            216
+                                                                     Jharkhand
+                                     Madhya Pradesh                                                        Mizoram
+          Gujarat                                                      8,767 West Bengal       Tripura
+          23,934                        45,695                                 14,586                        307
+                                                                                                 673
+                                                      Chhattisgarh
+                                                        17,251
+                                                                     Odisha
+D & N Haveli And Daman & Diu                                         23,437
+             334         Maharashtra
+                            75,807
+                                          Telangana
+                                           13,458
+
+
+              Goa        Karnataka Andhra Pradesh
+              640         31,034      17,028
+
+
+
+
+                                                    Puducherry
+Lakshadweep                                           1,209
+                                     Tamil Nadu
+     2                                                                                                    Andaman and Nicobar Islands
+                            Kerala     33,747
+                                                                                                                    206
+                            16,794
+
+
+
+
+                                                                                             Accidental Deaths
+
+
+                                                                                                 upto 200
+                                                                                                 201 to 1000
+                                                                                                 1001 to 5000
+ •    As per data provided by States/UTs.                                                        5001 to 15000
+                                                                                                 Above 15000
+
+Accidental Deaths & Suicides in India 2024                                                                                   [3]
+                                          FIGURE–1.3
+  Total Number of Accidental Deaths due to Forces of Nature and Other Causes during 2020-2024
+
+            500000                                                                                                        459954
+                                                                              422444                437660
+            450000
+                                                        390404
+            400000                366992
+            350000
+            300000
+            250000
+            200000
+            150000
+            100000
+             50000            7405                  7126                  8060                  6444                  7903
+                 0
+                                 2020                  2021                  2022                  2023                  2024
+
+                                                FORCES OF NATURE                   OTHER CAUSES
+
+
+          • As per data provided by States/UTs.
+
+Number & Rate of Accidental Deaths in                                          17.0% has accounted for (42,987) 9.2% of the
+States/UTs                                                                     total accidental deaths in the country. The
+                                                                               other States having higher percentage share in
+    Maharashtra with a population share of 9.1                                 total accidental deaths were Madhya Pradesh
+% has reported highest number of accidental                                    (9.8%), Tamil Nadu (7.2%), Karnataka (6.6%),
+deaths (75,807), contributing nearly one-sixth                                 Rajasthan (6.6%), Gujarat (5.1%), Odisha
+(16.2%) of total accidental deaths reported in                                 (5.0%), Bihar (4.2%) and Haryana (3.9%) [Table-
+the country. Uttar Pradesh, the most populous                                  1.2].
+State in the country with population share of
+
+
+                                                   FIGURE–1.4
+                         Percentage Share of States/UTs in Accidental Deaths during 2024
+
+                                                                              MAHARASHTRA
+                                                                                 16.2%
+
+
+
+                                                                Other
+                                                             States/UTs                              MADHYA
+                                                               26.2%                               PRADESH 9.8%
+
+
+                                  HARYANA 3.9%
+
+                                        BIHAR 4.2%                                                 UTTAR PRADESH
+                                                                                                       9.2%
+                                          ODISHA 5.0%
+                                                                                             TAMIL NADU 7.2%
+                                            GUJARAT 5.1%
+                                                                                       KARNATAKA 6.6%
+                                                 RAJASTHAN 6.6%
+
+
+            • As per data provided by States/UTs.
+
+Other States/UTs include, Andhra Pradesh, Arunachal Pradesh, Assam, Chhattisgarh, Goa, Himachal Pradesh, Jharkhand, Kerala, Manipur, Meghalaya,
+Mizoram, Nagaland, Punjab, Sikkim, Telangana, Tripura, Uttarakhand, West Bengal, A & N Islands, Chandigarh, D&N Haveli and Daman & Diu, Delhi, Jammu &
+Kashmir, Ladakh, Lakshadweep and Puducherry
+
+
+
+
+Accidental Deaths & Suicides in India 2024                                                                                                     [4]
+The highest rate of accidental deaths was                                                               national average of 33.3. Eighteen (18) out of
+reported from Puducherry (71.3) followed by                                                             36 States/UTs have reported higher rates of
+Chandigarh (66.9), Ladakh (63.9), Haryana                                                               ‘Accidental Deaths’ as compared to All India
+(59.6), Maharashtra (59.4), Chhattisgarh (56.3)                                                         Average of 33.3 deaths per one lakh of
+and Madhya Pradesh (52.0) against the                                                                   population [FIGURE–1.5].
+                                                               FIGURE–1.5
+                                       Rate of Accidental Deaths in Various States/UTs during 2024
+
+
+                                Puducherry                                                              71.3
+                                Chandigarh                                                           66.9
+                                    Ladakh                                                         63.9
+                                   Haryana                                                      59.6
+                              Maharashtra                                                       59.4
+                              Chhattisgarh                                                   56.3
+                          Madhya Pradesh                                                   52.0
+                              A & N Islands                                               51.0
+                                     Odisha                                              50.2
+                                     Sikkim                                            46.9
+                                     Kerala                                            46.7
+                                 Karnataka                                            45.5
+                                Tamil Nadu                                           43.7
+                         Himachal Pradesh                                           42.6
+                                        Goa                                        40.4
+                                     Punjab                                       39.1
+
+
+
+   States/UTs
+                                  Rajasthan                                      37.5
+                                 Telangana                                     35.1
+                                    Gujarat                                   32.9
+                           Andhra Pradesh                                    31.9
+                                   Mizoram                            24.5
+                D&N Haveli and Daman&Diu                              24.1
+                        Arunachal Pradesh                            23.5
+                              Uttarakhand                            22.6
+                                 Jharkhand                          21.8
+                                Meghalaya                         18.1
+                             Uttar Pradesh                        18.0
+                                   Delhi UT                      17.0
+                                    Tripura                     16.0
+                                     Assam                      15.8
+                                      Bihar                    15.2
+                               West Bengal                     14.6
+                        Jammu & Kashmir                  8.8
+                                   Manipur             6.6
+                             Lakshadweep             2.9
+                                  Nagaland          1.9
+                                              0.0          20.0           40.0         60.0             80.0   100.0   120.0   140.0   160.0   180.0         200.0
+                                                                     National Average 33.3
+                                                                                                               Rate
+
+
+   • As per data provided by States/UTs.
+
+     Among the States/UTs with significant                                                              Gender-wise analysis reveals that male and
+number of accidental deaths; Chandigarh has                                                             female constitute 82.4% and 17.6% of total
+reported the highest percentage increase                                                                victims respectively. Age group of majority of
+(167.3%) in total accidental deaths in the year                                                         the victims was between 30 to 45 years. This
+2024 as compared to 2023 (from 312 in 2023                                                              group of people has accounted for 31.3% of all
+to 834 in 2024), followed by D&N Haveli and                                                             persons killed in accidents in the country
+Daman&Diu (36.3%), Meghalaya (21.6%), Bihar                                                             during the year 2024. A total of 60,532 senior
+(19.2%) and Haryana (12.4%).                                                                            citizens (60 years & above of age) have died in
+                                                                                                        various accidents during 2024 comprising
+Nagaland has reported a decline of 38.9% in                                                             12.9%. [Table-1.4].
+total accidental deaths in the year 2024 as
+compared to 2023 followed by Lakshadweep
+(33.3%) and Jammu & Kashmir (17.2%) [Table-
+1.3].
+
+Accidental Deaths & Suicides in India 2024                                                                                                             [5]
+                                            FIGURE–1.6
+                      STATE/UT – WISE RATE OF ACCIDENTAL DEATHS DURING 2024
+
+
+
+                                   Ladakh
+                                    63.9
+                    Jammu & Kashmir
+                          8.8
+
+                              Himachal Pradesh
+                                     42.6
+                       Punjab Chandigarh
+                        39.1             Uttarakhand
+                                   66.9
+                                             22.6
+                             Haryana                                                                    Arunachal Pradesh
+                              59.6 Delhi                                                                      23.5
+                                       17.0                                       Sikkim
+                                                                                   46.9            Assam Nagaland
+                Rajasthan                         Uttar Pradesh
+                                                      18.0                                           15.8     1.9
+                  37.5                                                    Bihar            Meghalaya
+                                                                          15.2               18.1         Manipur
+                                                                                                            6.6
+                                                                     Jharkhand
+                                     Madhya Pradesh                                                       Mizoram
+          Gujarat                                                       21.8 West Bengal      Tripura
+           32.9                          52.0                                   14.6                       24.5
+                                                                                               16.0
+                                                      Chhattisgarh
+                                                         56.3
+                                                                     Odisha
+D & N Haveli And Daman & Diu                                          50.2
+             24.1        Maharashtra
+                             59.4
+                                          Telangana
+                                             35.1
+
+
+              Goa        Karnataka Andhra Pradesh
+              40.4          45.5        31.9
+
+
+
+
+                                                    Puducherry
+Lakshadweep                                            71.3
+                                     Tamil Nadu
+     2.9                                                                                                 Andaman and Nicobar Islands
+                            Kerala      43.7
+                                                                                                                   51.0
+                             46.7
+
+
+
+
+                                                                                           Accidental Death Rate
+                                                                                           All India Average 33.3
+      Note:
+      Rate of Accidental Deaths means Number of                                                 upto 10
+      Accidental Deaths per 1,00,000 population.                                                10.1 to 20
+                                                                                                20.1 to 30
+ •    As per data provided by States/UTs.                                                       30.1 to 50
+                                                                                                Above 50
+
+
+Accidental Deaths & Suicides in India 2024                                                                                  [6]
+Causes of Accidental Deaths                                                        ‘Falls’,  ‘Drug    Overdose’,     ‘Suffocation’,
+                                                                                   ‘Stampede’, ‘Mines or Quarry disaster’ and
+   Accidental deaths have been grouped into                                        ‘Ship Accidents’ have increased whereas the
+two broad categories i.e. ‘Deaths due to Forces                                    deaths due to Other Causes such as,
+of Nature’ and ‘Deaths due to Other Causes’.                                       ‘Accidental Fire’, ‘Accidental Explosion’,
+Classification of types and causes of accidental                                   ‘Collapse of Structure’, ‘Killed by animals’,
+deaths has been done for statistical purpose                                       ‘Deaths Due to consumption of Illicit/Spurious
+only.                                                                              Liquor’,     ‘Poisoning’,    ‘Factory/Machine
+                                                                                   accidents’, ‘Air Crash’, ‘Deaths of Women
+    Under causes attributable to ‘Forces of
+                                                                                   during Pregnancy’ and ‘Firearm’ have
+Nature’, the deaths due to ‘Heat/Sun Stroke’,
+                                                                                   decreased in 2024 as compared to the previous
+‘Lightning’, ‘Landslide’, ‘Exposure to cold’,
+                                                                                   year 2023.
+‘Flood’, ‘Cyclone’ and ‘Forest Fire’ have
+increased during the year 2024 over the                                                There has been an increase in number of
+previous year 2023 whereas the deaths due to                                       traffic accidents deaths during 2024 (1,99,443
+inter-alia ‘Torrential Rain’ and ‘Avalanche’ have                                  deaths) over during 2023 (1,97,871 deaths).
+decreased in 2024 over 2023.
+                                                                                      Cause-wise details of accidental deaths, its
+                                                                                   share and percentage variation during 2024
+                                                                                   over 2023 are presented in Table–1.0.
+   The deaths due to ‘Sudden Deaths’,
+‘Drowning’, ‘Electrocution’, ‘Traffic Accidents’,
+
+
+                                                 FIGURE–1.7
+                  Percentage Share of Various Major Causes of Accidental Deaths during 2024
+                                     (Forces of Nature and Other Causes)
+
+
+
+
+                    Forces of Nature 1.7%
+                                                            Misc. Causes
+                        Accidental Fire 1.3%                   15.9%
+                         Electrocution 3.4%
+
+                                                                                       Traffic Accidents
+                            Poisoning 4.6%                                                   42.6%
+
+
+                                    Falls 5.7%
+
+
+
+                                    Drowning 8.6%
+                                                                      Sudden Deaths
+                                                                          16.2%
+
+
+
+
+        • As per data provided by States/UTs.
+
+Misc. Causes include Suffocation, Killed by animals, Collapse of Structure, Deaths of Women during Pregnancy, Drug Overdose, Factory/Machine accidents,
+Deaths Due to consumption of Illicit/Spurious Liquor, Accidental Explosion, Firearm, Stampede, Mines or Quarry disaster, Ship Accidents, Air Crash, Other than
+above & Unknown Causes.
+
+
+
+
+Accidental Deaths & Suicides in India 2024                                                                                                            [7]
+                                        FIGURE–1.8
+                STATE/UT – WISE DEATHS DUE TO FORCES OF NATURE DURING 2024
+
+
+
+                                   Ladakh
+                                     19
+                    Jammu & Kashmir
+                          39
+
+                             Himachal Pradesh
+                                    115
+                       Punjab Chandigarh
+                        371             Uttarakhand
+                                   0
+                                             69
+                            Haryana                                                                       Arunachal Pradesh
+                              238 Delhi                                                                          14
+                                        1                                           Sikkim
+                                                                                      12             Assam Nagaland
+                Rajasthan                         Uttar Pradesh
+                                                       801                                             49      1
+                   212                                                      Bihar            Meghalaya
+                                                                            1,028               29        Manipur
+                                                                                                            1
+                                                                       Jharkhand
+                                     Madhya Pradesh                                                         Mizoram
+          Gujarat                                                         521 West Bengal       Tripura
+           144                           1,085                                   185                           3
+                                                                                                   37
+                                                        Chhattisgarh
+                                                            315
+                                                                       Odisha
+D & N Haveli And Daman & Diu                                           1,494
+              4         Maharashtra
+                             357
+                                            Telangana
+                                               222
+
+
+              Goa        Karnataka Andhra Pradesh
+               1            103         187
+
+
+
+
+                                                    Puducherry
+Lakshadweep                                             0
+                                     Tamil Nadu
+     0                                                                                                     Andaman and Nicobar Islands
+                            Kerala      74
+                                                                                                                       0
+                             172
+
+
+
+
+                                                                                              Accidental Deaths
+
+
+                                                                                                  upto 10
+                                                                                                  11 to 200
+                                                                                                  201 to 500
+ •   As per data provided by States/UTs.                                                          501 to 1000
+                                                                                                  Above 1000
+
+
+Accidental Deaths & Suicides in India 2024                                                                                    [8]
+Accidental Deaths due to Forces of Nature           out of 3 deaths), and Tripura (22 out of 37
+                                                    deaths) respectively during 2024.
+    Cause - wise accidental deaths due to forces
+of nature are presented in Table-1.0. Out of            Majority of deaths due to ‘Torrential Rain’
+7,903 accidental deaths due to forces of            were reported in Himachal Pradesh which
+nature, 35.7% deaths due to ‘Lightning’ (2,825      accounted for 9.6% (11 out of total 115 deaths)
+deaths), 23.2% deaths due to ‘Heat/Sun Stroke’      of total such deaths in the country during 2024.
+(1,832 deaths), 10.5% deaths due to ‘Exposure
+to cold’ (833 deaths) and 4.6% deaths due to        Accidental Deaths due to Other Causes
+‘Flood’ (361 deaths) during the year 2024.
+                                                       It is generally accepted that accidents due
+‘Landslide’ and ‘Torrential Rain’ caused 4.4%
+                                                    to ‘Other Causes’ are preventive and can be
+(351 deaths) and 0.5% (39 deaths) of total
+                                                    reduced by effective safety measures and
+deaths due to forces of nature respectively.
+                                                    safety consciousness.
+    The age group-wise distribution of
+                                                        A total of 7,54,441 cases of Accidents due
+accidental deaths due to forces of nature is
+                                                    to ‘Other Causes’ were reported in the country
+given in Table-1.5. As per age-wise
+                                                    which resulted in 4,59,954 deaths and 4,53,331
+classification of deaths due to forces of nature,
+                                                    persons injured during 2024 [Table-1.7].
+4.0% of such victims were below 14 years of
+age (318 out of 7,903 deaths), 4.3% in the age-         The cause-wise analysis of deaths revealed
+group of 14 years to below 18 years (341            that majority of deaths were due to ‘Traffic
+deaths), 15.7% in the age-group of 18 years to      Accidents’ which accounted for 43.4%
+below 30 years (1,243 deaths), 28.1% in the         (1,99,443 out of 4,59,954 total deaths) of total
+age-group of 30 years to below 45 years (2,222      deaths due to ‘Other Causes’ during the year
+deaths) and 29.1% victims were in age group         2024. Besides, ‘Sudden Deaths’ , ‘Drowning’ ,
+45 years to below 60 years (2,298 deaths)           ‘Falls’ and ‘Poisoning’ caused 16.5% (76,024
+during 2024. Senior citizens (60 yrs. and above)    deaths), 8.7% (40,044 deaths), 5.7% (26,437
+constituted 18.7% (1,481 deaths) of the total       deaths) and 4.7% (21,747 deaths) of total
+such victims.                                       deaths due to other causes respectively.
+                                                    [Table-1.0].
+    State/UT - wise and gender - wise
+distribution of accidental deaths in the country        The   age-group-wise     distribution   of
+by forces of nature along with their share in       accidental deaths in the country by various
+total deaths is presented in Table-1.9.             ‘Other Causes’ along with their share in total
+‘Lightning’ was the dominant factor and caused      deaths is presented in Table-1.8. Majority of
+100.0%, 100.0%, 89.2% and 85.9%, of total           victims were in age groups 30-45 years and 45-
+such deaths in Goa (1 out of 1 deaths),             60 years which accounted for 31.3% (1,44,148
+Manipur (1 out of 1), Tamil Nadu (66 out of 74      deaths) and 23.6% (1,08,765 deaths) of total
+deaths) and West Bengal (159 out of 185             such deaths respectively.
+deaths) respectively. 100.0% (1 out of 1
+deaths) of death in Delhi were due to                  State/UT-wise and gender-wise distribution
+‘Heat/Sun Stroke’. ‘Exposure to cold’ was the       of accidental deaths in the country by various
+dominant factor and caused 45.3% (168 out of        other causes is presented in Table-1.10.
+371 deaths) of total accidental deaths due to       Maharashtra with 9.1% of country’s population
+forces of nature in Punjab. 39.1% (45 out of        has reported 16.4% (75,450 out of 4,59,954
+115 deaths) of deaths in Himachal Pradesh was       deaths) of accidental deaths due to other
+due to ‘Flood’. ‘Landslide’ was the dominant        causes. Madhya Pradesh, Uttar Pradesh, Tamil
+factor and caused 100.0%, 90.1%, 83.3%,             Nadu, Karnataka, Rajasthan and Gujarat
+79.3%, 66.7% and 59.5% of total deaths in           accounted for 9.7%, 9.2%, 7.3%, 6.7%, 6.6%
+Nagaland (1 out of 1 deaths), Kerala (155 out of    and 5.2% of total such deaths respectively
+172 deaths) ,Sikkim (10 out of 12 deaths),          during the year 2024.
+Meghalaya (23 out of 29 deaths), Mizoram (2
+
+
+Accidental Deaths & Suicides in India 2024                                                     [9]
+                                          FIGURE–1.9
+              STATE/UT – WISE ACCIDENTAL DEATHS DUE TO OTHER CAUSES DURING 2024
+
+
+
+                                    Ladakh
+                                      174
+                     Jammu & Kashmir
+                         1,172
+
+                               Himachal Pradesh
+                                     3,089
+                        Punjab Chandigarh
+                        11,742           Uttarakhand
+                                    834
+                                            2,595
+                             Haryana                                                                      Arunachal Pradesh
+                              18,070 Delhi                                                                      357
+                                        3,721                                       Sikkim
+                                                                                      315            Assam Nagaland
+                 Rajasthan                         Uttar Pradesh
+                                                      42,186                                          5,649     43
+                  30,582                                                    Bihar            Meghalaya
+                                                                           18,620              585          Manipur
+                                                                                                             215
+                                                                      Jharkhand
+                                      Madhya Pradesh                                                        Mizoram
+          Gujarat                                                       8,246 West Bengal       Tripura
+          23,790                         44,610                                 14,401                        304
+                                                                                                  636
+                                                       Chhattisgarh
+                                                         16,936
+                                                                      Odisha
+D & N Haveli And Daman & Diu                                          21,943
+             330         Maharashtra
+                            75,450
+                                           Telangana
+                                            13,236
+
+
+               Goa        Karnataka Andhra Pradesh
+               639         30,931      16,841
+
+
+
+
+                                                     Puducherry
+Lakshadweep                                            1,209
+                                      Tamil Nadu
+     2                                                                                                     Andaman and Nicobar Islands
+                             Kerala     33,673
+                                                                                                                     206
+                             16,622
+
+
+
+
+                                                                                              Accidental Deaths
+
+
+                                                                                                  upto 200
+                                                                                                  201 to 1000
+                                                                                                  1001 to 5000
+ •    As per data provided by States/UTs.                                                         5001 to 15000
+                                                                                                  Above 15000
+
+
+Accidental Deaths & Suicides in India 2024                                                                                    [10]
+    State/UT-wise and Cause-wise details on        Buildings’, ‘Fire in Residential / Dwelling
+‘Accidents due to Other Cause’ is presented in     Buildings’, ‘Fire in Government Buildings’, ‘Fire
+Table-1.10. State/UT-wise analysis reveals that    in Mines’, ‘Fire in Factories’, ‘Accidental Fire in
+Uttar Pradesh accounted for maximum deaths         Trains’ and ‘Accidental Fire in Vehicles’ [Table-
+(27,071 out of 1,99,443) under ‘Traffic            1.11].
+Accidents’. Maharashtra accounted for
+maximum deaths (25,421 out of 76,024) under            A total of 5,971 cases of fire accidents were
+‘Sudden Deaths’. Maharashtra accounted for         reported in the country during 2024, showing a
+maximum deaths (5,151 out of 40,044) under         decrease of 15.4 % as compared to 2023 (7,054
+‘Drowning’. Maharashtra accounted for              cases). 5,971 incidents of fire accidents caused
+maximum deaths (5,092 out of 26,437) under         injuries to 330 persons and 5,888 deaths
+‘Falls’.                                           during 2024. The place of Occurrence-wise
+                                                   analysis of fire accidents revealed that 60.4% of
+     A total of 385 incidents of consumption of    total deaths (3,555 out of 5,888) were reported
+illicit/spurious liquor caused 421 deaths in the   in residential/dwelling buildings during 2024.
+country during 2024. States where various such     [Table-1.12].
+deaths were reported include Jharkhand (84
+deaths) followed by Uttar Pradesh (58 deaths),        Large number of cases of fire accidents
+Himachal Pradesh (42 deaths), Tamil Nadu (40       were reported in Maharashtra (625 out of
+deaths), Bihar (39 deaths) and Punjab (33          5,971), accounting for 10.5% of total such
+deaths).                                           cases during 2024. [Table-1.12].
+
+Fire Accidents                                         The State/UT-wise analysis of place of fire
+                                                   accidents revealed that 24 States & UTs have
+   Considering the number of fire accidents in     reported 50.0% or more deaths due to ‘Fire in
+the country and potential of the damage that       residential or dwelling building’ during 2024.
+can be caused by such accidents, the Bureau        These States/UTs were A & N Islands (100.0%),
+has also collected data on fire accidents          Meghalaya (100.0%), Ladakh (100.0%),
+according to places of occurrence for              Nagaland (100.0%), Jammu & Kashmir (88.9%),
+appropriate preventive strategies viz. ‘Fire in    Karnataka (83.0%), Tamil Nadu (81.9%) and
+School Buildings’, ‘Fire in Commercial             Gujarat (78.4%). [Table-1.12].
+
+
+
+
+Accidental Deaths & Suicides in India 2024                                                      [11]
+Accidents in Cities                                    Accidental Deaths due to Forces of Nature in
+                                                       Cities
+   The term ‘Mega City’ refers to a city which
+has a population of 10 lakhs or more. As per               A total of 917 deaths due to forces of
+the Population Census 2011, the status of              nature were reported in these 53 mega cities
+mega city has been accorded to 53 cities.              during 2024. Among specified causes of
+                                                       accidents due to forces of nature, maximum
+    A total of 69,378 accidental deaths were           deaths were reported due to ‘Heat/Sun Stroke’
+reported in 53 mega cities during 2024.                followed by ‘Exposure to cold’, accounting for
+Maximum numbers of accidental deaths (8,655            27.6% and 16.7% of total such accidental
+deaths) were reported in Mumbai accounting             deaths. Due to ‘Heat/Sun Stroke’ maximum
+for 12.5% of total deaths, followed by Pune            deaths were reported in Amritsar (78 deaths),
+(5,412), Bengaluru (4,597), Delhi City (3,722),        Patna (40 deaths) and Faridabad (34 deaths).
+Jaipur (2,959) and Surat (2,491).                      Due to ‘Exposure to cold’ deaths were reported
+                                                       in Amritsar (48 deaths), Ludhiana (34 deaths)
+    Rate of accidental deaths in these 53 mega
+                                                       and Patna (19 deaths).
+cities was higher (43.2) than all India rate of
+accidental deaths (33.3). The rate of accidental       Accidental Deaths due to Other Causes in
+deaths was highest in Raipur (148.0), followed         Cities
+by Faridabad (141.0), Pune (107.2), Vasai Virar
+(100.0), Nasik (99.4) and Nagpur (97.0) as                A total of 1,24,463 cases of ‘Other
+compared to average rate for the cities (43.2)         accidents’ were reported in 53 mega cities
+[Table-1.2].                                           which caused injuries to 64,052 persons and
+                                                       68,461 deaths during 2024. The cause-wise
+    Out of 69,378 accidental deaths in 53 mega         analysis of deaths due to other causes revealed
+cities; 917 and 68,461 deaths were due to              that 29.6%, 26.0%, and 6.7% deaths in 53 cities
+‘Forces of Nature’ and ‘Other Causes’                  were due to ‘Sudden Deaths’ (20,253), ‘Traffic
+respectively during 2024. An increase of 52.3%         Accidents’ (17,797), and ‘Falls’ (4,604)
+was observed in deaths due to ‘Forces of               respectively.
+nature’ and an increase of 4.8% was witnessed
+in deaths due to ‘Other Causes’ during 2024               Among 53 cities, Mumbai (8,638) accounted
+over 2023 respectively. [Table-1.3].                   for 12.6% of total deaths reported under
+                                                       ‘Other accidents’ followed by Pune (5,412) and
+   Kolkata, the third largest city in terms of         Bengaluru (4,597) which accounted for 7.9%
+population (8.8% of the total population of all        and 6.7% respectively during 2024.
+mega cities) among 53 cities, reported the low
+share of deaths in cities accounting for 0.2% of       “Data on City-wise information is available on
+total accidental deaths in 53 mega cities during       our website under ‘Additional Tables for ADSI”
+2024. The comparative reporting of ‘Accidental
+Deaths’ during 2024 in the top four-
+metropolitan cities is presented in LIST–1.3.
+                                                LIST–1.3
+                      Rate of Accidental Deaths in Metropolitan Cities during 2024
+
+                                                           Share of                               Rate (No. of
+                                      Population (In                       Share of Deaths
+     Sl. No.             City                           Population In                            Deaths Per One
+                                         Lakhs)                           In Cities (Percent)
+                                                       Cities (Percent)                         Lakh Population)
+       (1)               (2)               (3)                (4)                 (5)                  (6)
+        1.             Mumbai             184.1              11.5                12.5                  47
+        2.              Delhi             163.1              10.2                5.4                  22.8
+        3.             Kolkata            141.1               8.8                0.2                    1
+        4.             Chennai            87.0                5.4                1.6                  13.1
+•   As per data provided by States/UTs.
+
+                                              ************
+
+
+Accidental Deaths & Suicides in India 2024                                                                 [12]
+

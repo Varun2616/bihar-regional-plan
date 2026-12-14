@@ -1,0 +1,69 @@
+{
+ "_note": "Sources attempted in Phase 1 that could not be obtained or used. Feed into /reports/data_gaps_audit.md (Wave 2).",
+ "gaps": [
+  {
+   "item": "Bihar Economic Survey 2025-26 (Finance Dept)",
+   "reason": "No official PDF link found on state.bihar.gov.in/finance; only unofficial Scribd/coaching copies exist (rejected). budget.bihar.gov.in serves an EXPIRED TLS certificate (not bypassed).",
+   "mitigation": "District GDDP 2023-24 obtained from DES DataLab instead."
+  },
+  {
+   "item": "DES 'State Domestic Product of Bihar 2011-12 to 2024-25 (Quick)' tables",
+   "reason": "115 MB PDF with no text layer (CorelDRAW curves); state-level only; no OCR engine installed.",
+   "mitigation": "State GSDP/GSVA series taken from RBI Handbook 2025-26 instead."
+  },
+  {
+   "item": "DES Bihar CRVS Annual Report",
+   "reason": "File exceeds 60 MB download cap (disk 97% full).",
+   "mitigation": "State IMR/MMR/birth/death rates from RBI Handbook (SRS)."
+  },
+  {
+   "item": "DES DataLab Census-2011 fields for East & West Champaran",
+   "reason": "Population/area/literacy fields swapped between the two districts (verified via implied population GDDP/PCI). GDDP & per-capita retained; Census fields nulled.",
+   "mitigation": "Needs Census 2011 PCA (censusindia.gov.in) for the two districts.",
+   "status": "CLOSED 2026-12-14: Census 2011 PCA (ORGI xlsx) parsed -> census2011_pca_bihar.json; DES Champaran fields patched."
+  },
+  {
+   "item": "NCRB ADSI 2024 / 2023 state tables (lightning, heat, cold, flood deaths)",
+   "reason": "ncrb.gov.in report pages are JS-rendered with no PDF link exposed; Lok Sabha/MoES answer links 404 or eparlib timed out.",
+   "mitigation": "State-level disaster mortality = GAP; only DMD flood-season district reports (2025) obtained.",
+   "status": "CLOSED 2026-12-14: NCRB ADSI 2024 Table 1.9 (state-level cause-wise) parsed -> gapfill_2026.json. District split still unavailable."
+  },
+  {
+   "item": "District-wise lightning / heatwave / cold-wave deaths",
+   "reason": "Not published in any document obtained; DMD daily flood reports cover flood deaths only.",
+   "mitigation": "GAP"
+  },
+  {
+   "item": "Bihar Caste-Based Survey 2023 education report (18-25 cohort attainment)",
+   "reason": "Not attempted yet: GAD portal; survey publishes state/caste tables, not district by age cohort.",
+   "mitigation": "Wave 1 human-capital auditor to attempt; else GAP. PLFS gives 15+ attainment (state)."
+  },
+  {
+   "item": "UDISE+ dropout rates, AISHE GER (district)",
+   "reason": "Not fetched yet.",
+   "mitigation": "DES DataLab gives district schools/teachers/PTR; RBI gives state GER. Wave 1 to attempt UDISE+ state report.",
+   "status": "CLOSED 2026-12-14: UDISE+ 2024-25 booklet (state GER/dropout/transition/retention/PTR) -> gapfill_2026.json."
+  },
+  {
+   "item": "AAI airport-wise annual traffic (Annexure III)",
+   "reason": "Not found as PDF; aai.aero traffic news not retrieved.",
+   "mitigation": "MoCA Annual Report 2025 + PIB Sept-2025 Bihar aviation note obtained.",
+   "status": "CLOSED 2026-12-14: AAI Traffic News Mar-2026 Annex III-C/IV-C/VI-B -> gapfill_2026.json."
+  },
+  {
+   "item": "iwai.nic.in waterways/LAD pages",
+   "reason": "Connection timeouts from this network.",
+   "mitigation": "MoPSW 'Statistics of IWT 2024-25' + PIB Jul-2026 waterways document obtained (LAD by stretch, terminals, NW-1 cargo)."
+  },
+  {
+   "item": "sansad.in / eparlib Parliament answers",
+   "reason": "Connection timeouts.",
+   "mitigation": "Retry in Wave 1."
+  },
+  {
+   "item": "PIB heat-death series 2018-2022",
+   "reason": "added source",
+   "status": "CLOSED 2026-12-14: PIB PRID 2158403 Annexure-1 parsed."
+  }
+ ]
+}

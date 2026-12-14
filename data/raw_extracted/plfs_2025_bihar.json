@@ -1,0 +1,372 @@
+{
+ "_meta": {
+  "survey": "PLFS Annual Report 2025 (Jan-Dec 2025)",
+  "source_org": "MoSPI / NSO",
+  "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1780040415321_0624fb13-fb47-40bc-b470-7c7e9635c3ef_PLFS_2025_F_REV_29052026.pdf",
+  "granularity": "state",
+  "note": "PLFS is designed for State/UT and all-India estimates; no district estimates exist."
+ },
+ "dependency_ratio_per100_15_64": {
+  "page": 84,
+  "title": "Table (6): Dependency ratio of persons for each State/ UT dependency ratio (persons of age 0 to 14 years OR 65 years and above estimated persons (00) sample persons",
+  "bihar": {
+   "rural": 65.1,
+   "urban": 49.5,
+   "total": 63.3
+  }
+ },
+ "literacy_rate_total": {
+  "page": 87,
+  "title": "Table (7): Literacy rate (in per cent) of persons of different age groups for each State/UT rural+urban male female persons",
+  "bihar": {
+   "male_7plus": 81.0,
+   "male_5plus": 79.6,
+   "female_7plus": 65.5,
+   "female_5plus": 64.7,
+   "person_7plus": 73.1,
+   "person_5plus": 72.0
+  }
+ },
+ "education_attainment_15plus_persons": {
+  "page": 96,
+  "title": "Table (8): Percentage distribution of persons of age 15 years and above by highest level of education successfully completed for each State/UT rural+urban persons highest level of education successfully completed persons of age",
+  "bihar": {
+   "not_literate": 33.3,
+   "literate_upto_primary": 13.8,
+   "middle": 17.5,
+   "secondary": 13.6,
+   "higher_secondary": 12.1,
+   "diploma_certificate": 0.1,
+   "graduate": 8.6,
+   "postgraduate_above": 1.0,
+   "secondary_and_above": 35.4,
+   "all": 100.0,
+   "sample_persons": 59955.0
+  }
+ },
+ "education_attainment_15plus_male": {
+  "page": 94,
+  "title": "Table (8): Percentage distribution of persons of age 15 years and above by highest level of education successfully completed for each State/UT rural+urban male highest level of education successfully completed persons of age",
+  "bihar": {
+   "not_literate": 23.5,
+   "literate_upto_primary": 14.2,
+   "middle": 20.0,
+   "secondary": 15.2,
+   "higher_secondary": 14.0,
+   "diploma_certificate": 0.1,
+   "graduate": 11.4,
+   "postgraduate_above": 1.5,
+   "secondary_and_above": 42.3,
+   "all": 100.0,
+   "sample_persons": 29702.0
+  }
+ },
+ "education_attainment_15plus_female": {
+  "page": 95,
+  "title": "Table (8): Percentage distribution of persons of age 15 years and above by highest level of education successfully completed for each State/UT rural+urban female highest level of education successfully completed persons of age",
+  "bihar": {
+   "not_literate": 42.5,
+   "literate_upto_primary": 13.4,
+   "middle": 15.1,
+   "secondary": 12.2,
+   "higher_secondary": 10.3,
+   "diploma_certificate": 0.1,
+   "graduate": 6.0,
+   "postgraduate_above": 0.5,
+   "secondary_and_above": 29.0,
+   "all": 100.0,
+   "sample_persons": 30251.0
+  }
+ },
+ "avg_years_formal_education_15plus": {
+  "page": 116,
+  "title": "Table (11.1): Average number of years in formal education for persons with formal education for each State/UT age group:15 years and above rural urban rural + urban",
+  "bihar": {
+   "rural_male": 9.8,
+   "rural_female": 9.2,
+   "rural_person": 9.5,
+   "urban_male": 11.3,
+   "urban_female": 10.6,
+   "urban_person": 11.0,
+   "total_male": 10.0,
+   "total_female": 9.4,
+   "total_person": 9.8
+  }
+ },
+ "LFPR_ps_ss_15_29": {
+  "page": 142,
+  "title": "`Table (16.0): Labour Force Participation Rate (LFPR) (in per cent) according to usual status (ps+ss) for each State/UT age group:15-29 years rural urban rural + urban",
+  "bihar": {
+   "rural_male": 58.6,
+   "rural_female": 12.8,
+   "rural_person": 34.8,
+   "urban_male": 48.5,
+   "urban_female": 10.1,
+   "urban_person": 30.4,
+   "total_male": 57.2,
+   "total_female": 12.5,
+   "total_person": 34.3
+  }
+ },
+ "LFPR_ps_ss_15_59": {
+  "page": 143,
+  "title": "`Table (16.0): Labour Force Participation Rate (LFPR) (in per cent) according to usual status (ps+ss) for each State/UT age group:15-59 years rural urban rural + urban",
+  "bihar": {
+   "rural_male": 79.3,
+   "rural_female": 27.2,
+   "rural_person": 51.9,
+   "urban_male": 73.7,
+   "urban_female": 14.7,
+   "urban_person": 45.1,
+   "total_male": 78.6,
+   "total_female": 25.8,
+   "total_person": 51.1
+  }
+ },
+ "LFPR_ps_ss_15plus": {
+  "page": 144,
+  "title": "`Table (16.0): Labour Force Participation Rate (LFPR) (in per cent) according to usual status (ps+ss) for each State/UT age group:15 years and above rural urban rural + urban",
+  "bihar": {
+   "rural_male": 76.5,
+   "rural_female": 26.1,
+   "rural_person": 50.1,
+   "urban_male": 70.0,
+   "urban_female": 13.9,
+   "urban_person": 42.9,
+   "total_male": 75.7,
+   "total_female": 24.7,
+   "total_person": 49.3
+  }
+ },
+ "LFPR_ps_ss_all_ages": {
+  "page": 145,
+  "title": "`Table (16.0): Labour Force Participation Rate (LFPR) (in per cent) according to usual status (ps+ss) for each State/UT age group:all ages rural urban rural + urban",
+  "bihar": {
+   "rural_male": 49.0,
+   "rural_female": 17.7,
+   "rural_person": 33.1,
+   "urban_male": 50.0,
+   "urban_female": 10.2,
+   "urban_person": 31.1,
+   "total_male": 49.1,
+   "total_female": 17.0,
+   "total_person": 32.9
+  }
+ },
+ "WPR_ps_ss_15_29": {
+  "page": 147,
+  "title": "Table (17.0): Worker Population Ratio (WPR) (in per cent) according to usual status (ps+ss) for each State/UT age group:15-29 years rural urban rural + urban",
+  "bihar": {
+   "rural_male": 52.8,
+   "rural_female": 11.6,
+   "rural_person": 31.4,
+   "urban_male": 35.4,
+   "urban_female": 4.6,
+   "urban_person": 20.9,
+   "total_male": 50.5,
+   "total_female": 10.8,
+   "total_person": 30.1
+  }
+ },
+ "WPR_ps_ss_15_59": {
+  "page": 148,
+  "title": "Table (17.0): Worker Population Ratio (WPR) (in per cent) according to usual status (ps+ss) for each State/UT age group:15-59 years rural urban rural + urban",
+  "bihar": {
+   "rural_male": 76.3,
+   "rural_female": 26.6,
+   "rural_person": 50.2,
+   "urban_male": 66.4,
+   "urban_female": 12.0,
+   "urban_person": 40.0,
+   "total_male": 75.0,
+   "total_female": 25.0,
+   "total_person": 48.9
+  }
+ },
+ "WPR_ps_ss_15plus": {
+  "page": 149,
+  "title": "Table (17.0): Worker Population Ratio (WPR) (in per cent) according to usual status (ps+ss) for each State/UT age group:15 years and above rural urban rural + urban",
+  "bihar": {
+   "rural_male": 73.9,
+   "rural_female": 25.6,
+   "rural_person": 48.6,
+   "urban_male": 63.6,
+   "urban_female": 11.6,
+   "urban_person": 38.5,
+   "total_male": 72.6,
+   "total_female": 24.0,
+   "total_person": 47.4
+  }
+ },
+ "WPR_ps_ss_all_ages": {
+  "page": 150,
+  "title": "Table (17.0): Worker Population Ratio (WPR) (in per cent) according to usual status (ps+ss) for each State/UT age group:all ages rural urban rural + urban",
+  "bihar": {
+   "rural_male": 47.4,
+   "rural_female": 17.4,
+   "rural_person": 32.1,
+   "urban_male": 45.5,
+   "urban_female": 8.5,
+   "urban_person": 27.9,
+   "total_male": 47.2,
+   "total_female": 16.4,
+   "total_person": 31.6
+  }
+ },
+ "UR_ps_ss_15_29": {
+  "page": 152,
+  "title": "Table (18.0): Unemployment Rate (UR) (in per cent) according to usual status (ps+ss) for each State/UT age group: 15-29 years rural urban rural + urban",
+  "bihar": {
+   "rural_male": 9.9,
+   "rural_female": 9.5,
+   "rural_person": 9.8,
+   "urban_male": 27.1,
+   "urban_female": 54.2,
+   "urban_person": 31.3,
+   "total_male": 11.8,
+   "total_female": 13.6,
+   "total_person": 12.1
+  }
+ },
+ "UR_ps_ss_15_59": {
+  "page": 153,
+  "title": "Table (18.0): Unemployment Rate (UR) (in per cent) according to usual status (ps+ss) for each State/UT age group: 15-59 years rural urban rural + urban",
+  "bihar": {
+   "rural_male": 3.8,
+   "rural_female": 2.1,
+   "rural_person": 3.3,
+   "urban_male": 9.9,
+   "urban_female": 18.0,
+   "urban_person": 11.2,
+   "total_male": 4.5,
+   "total_female": 3.2,
+   "total_person": 4.2
+  }
+ },
+ "UR_ps_ss_15plus": {
+  "page": 154,
+  "title": "Table (18.0): Unemployment Rate (UR) (in per cent) according to usual status (ps+ss) for each State/UT age group: 15 years and above rural urban rural + urban",
+  "bihar": {
+   "rural_male": 3.4,
+   "rural_female": 2.1,
+   "rural_person": 3.0,
+   "urban_male": 9.1,
+   "urban_female": 16.8,
+   "urban_person": 10.4,
+   "total_male": 4.1,
+   "total_female": 3.0,
+   "total_person": 3.8
+  }
+ },
+ "UR_ps_ss_all_ages": {
+  "page": 155,
+  "title": "Table (18.0): Unemployment Rate (UR) (in per cent) according to usual status (ps+ss) for each State/UT age group: all ages rural urban rural + urban",
+  "bihar": {
+   "rural_male": 3.4,
+   "rural_female": 2.1,
+   "rural_person": 3.0,
+   "urban_male": 9.1,
+   "urban_female": 16.8,
+   "urban_person": 10.3,
+   "total_male": 4.1,
+   "total_female": 3.0,
+   "total_person": 3.8
+  }
+ },
+ "employment_status_rural_persons": {
+  "page": 159,
+  "title": "Table (19): Percentage distribution of workers in usual status (ps+ss) by broad status in employment for each State/UT rural persons",
+  "bihar": {
+   "own_account_employer": 49.0,
+   "helper_household_enterprise": 16.8,
+   "all_self_employed": 65.9,
+   "regular_wage_salaried": 9.7,
+   "casual_labour": 24.5,
+   "all": 100.0
+  }
+ },
+ "employment_status_urban_persons": {
+  "page": 162,
+  "title": "Table (19): Percentage distribution of workers in usual status (ps+ss) by broad status in employment for each State/UT urban persons",
+  "bihar": {
+   "own_account_employer": 46.0,
+   "helper_household_enterprise": 8.0,
+   "all_self_employed": 54.0,
+   "regular_wage_salaried": 33.0,
+   "casual_labour": 13.0,
+   "all": 100.0
+  }
+ },
+ "employment_status_total_persons": {
+  "page": 165,
+  "title": "Table (19): Percentage distribution of workers in usual status (ps+ss) by broad status in employment for each State/UT rural+urban persons",
+  "bihar": {
+   "own_account_employer": 48.7,
+   "helper_household_enterprise": 16.0,
+   "all_self_employed": 64.7,
+   "regular_wage_salaried": 12.0,
+   "casual_labour": 23.3,
+   "all": 100.0
+  }
+ },
+ "UR_cws_all_ages": {
+  "page": 280,
+  "title": "Table (32): Unemployment Rate (UR) (in per cent) according to current weekly status for each State/UT age group: all ages rural urban rural + urban",
+  "bihar": {
+   "rural_male": 4.9,
+   "rural_female": 2.4,
+   "rural_person": 4.2,
+   "urban_male": 9.3,
+   "urban_female": 17.5,
+   "urban_person": 10.5,
+   "total_male": 5.4,
+   "total_female": 3.4,
+   "total_person": 4.9
+  }
+ },
+ "avg_monthly_regular_wage_cws_INR": {
+  "page": 314,
+  "title": "Table (38): Average wage/salary earnings (Rs. 0.00) during the preceding calendar month from regular wage/salaried employment among the regular wage/salaried employees in CWS for each State/ UT rural urban rural+urban",
+  "bihar": {
+   "rural_male": 19156.0,
+   "rural_female": 14309.0,
+   "rural_person": 18359.0,
+   "urban_male": 25222.0,
+   "urban_female": 23744.0,
+   "urban_person": 24968.0,
+   "total_male": 20777.0,
+   "total_female": 16924.0,
+   "total_person": 20135.0
+  }
+ },
+ "avg_daily_casual_wage_cws_INR": {
+  "page": 315,
+  "title": "Table (39): Average wage earnings (Rs. 0.00) per day from casual labour work other than public works in CWS for each State/ UT rural urban rural+urban State \\ UT",
+  "bihar": {
+   "rural_male": 450.0,
+   "rural_female": 353.0,
+   "rural_person": 439.0,
+   "urban_male": 491.0,
+   "urban_female": 355.0,
+   "urban_person": 486.0,
+   "total_male": 452.0,
+   "total_female": 353.0,
+   "total_person": 442.0
+  }
+ },
+ "avg_30day_self_employed_earnings_cws_INR": {
+  "page": 316,
+  "title": "Table (40): Average gross earnings (Rs. 0.00) during last 30 days from self-employment among self-employed persons in CWS for each State/ UT rural urban rural+urban State \\ UT",
+  "bihar": {
+   "rural_male": 14802.0,
+   "rural_female": 5313.0,
+   "rural_person": 12658.0,
+   "urban_male": 19958.0,
+   "urban_female": 8561.0,
+   "urban_person": 18791.0,
+   "total_male": 15376.0,
+   "total_female": 5465.0,
+   "total_person": 13256.0
+  }
+ }
+}

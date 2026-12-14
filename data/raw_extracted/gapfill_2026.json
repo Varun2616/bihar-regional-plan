@@ -1,0 +1,326 @@
+{
+ "ncrb_adsi_2024": {
+  "source_org": "National Crime Records Bureau (MHA)",
+  "document": "Accidental Deaths & Suicides in India 2024",
+  "url": "https://www.ncrb.mha.gov.in/uploads/files/1ADSIPublication-2024.pdf",
+  "year": "2024",
+  "forces_of_nature_by_cause": {
+   "avalanche": {
+    "male": 0.0,
+    "female": 0.0,
+    "transgender": 0.0,
+    "total": 0.0
+   },
+   "exposure_to_cold": {
+    "male": 143.0,
+    "female": 26.0,
+    "transgender": 0.0,
+    "total": 169.0
+   },
+   "cyclone": {
+    "male": 0.0,
+    "female": 0.0,
+    "transgender": 0.0,
+    "total": 0.0
+   },
+   "tornado": {
+    "male": 0.0,
+    "female": 0.0,
+    "transgender": 0.0,
+    "total": 0.0
+   },
+   "tsunami": {
+    "male": 0.0,
+    "female": 0.0,
+    "transgender": 0.0,
+    "total": 0.0
+   },
+   "earthquake": {
+    "male": 0.0,
+    "female": 0.0,
+    "transgender": 0.0,
+    "total": 0.0
+   },
+   "epidemic": {
+    "male": 0.0,
+    "female": 0.0,
+    "transgender": 0.0,
+    "total": 0.0
+   },
+   "flood": {
+    "male": 53.0,
+    "female": 12.0,
+    "transgender": 0.0,
+    "total": 65.0
+   },
+   "heat_sun_stroke": {
+    "male": 382.0,
+    "female": 40.0,
+    "transgender": 0.0,
+    "total": 422.0
+   },
+   "landslide": {
+    "male": 0.0,
+    "female": 0.0,
+    "transgender": 0.0,
+    "total": 0.0
+   },
+   "lightning": {
+    "male": 256.0,
+    "female": 104.0,
+    "transgender": 0.0,
+    "total": 360.0
+   },
+   "torrential_rain": {
+    "male": 0.0,
+    "female": 0.0,
+    "transgender": 0.0,
+    "total": 0.0
+   },
+   "forest_fire": {
+    "male": 0.0,
+    "female": 0.0,
+    "transgender": 0.0,
+    "total": 0.0
+   },
+   "other_natural_causes": {
+    "male": 9.0,
+    "female": 3.0,
+    "transgender": 0.0,
+    "total": 12.0
+   }
+  },
+  "forces_of_nature_total": 1028.0,
+  "share_of_india_pct": 13.0,
+  "page_pdf": {
+   "table_1_9": "57-62",
+   "table_1_2": 35
+  },
+  "table_1_2": {
+   "forces_of_nature": 1028.0,
+   "other_causes": 18620.0,
+   "total_accidental": 19648.0,
+   "pct_share_india": 4.2,
+   "projected_pop_lakh": 1292.1,
+   "rate_per_lakh": 15.2
+  },
+  "india_forces_of_nature_total": 7903,
+  "denominator": "deaths reported by Bihar Police to NCRB (calendar year 2024); rate = per lakh projected population"
+ },
+ "pib_heat_deaths_2018_2022": {
+  "source_org": "Ministry of Earth Sciences (PIB, Rajya Sabha/Lok Sabha answer, data: NCRB)",
+  "document": "Parliament Question: Loss of lives and health crisis due to intense heat, 20 Aug 2025, Annexure-1",
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2158403&reg=3&lang=2",
+  "series": {
+   "2018": 64,
+   "2019": 215,
+   "2020": 53,
+   "2021": 57,
+   "2022": 78
+  },
+  "five_year_avg": 93.4,
+  "denominator": "deaths due to Heat/Sun Stroke reported to NCRB, by calendar year"
+ },
+ "udise_2024_25": {
+  "source_org": "Ministry of Education (UDISE+)",
+  "document": "UDISE+ 2024-25 Booklet (existing)",
+  "url": "https://dashboard.udiseplus.gov.in/report2026/static/media/UDISE+2024_25_Booklet_existing.118ba29d4773e6372f72.pdf",
+  "year": "2024-25",
+  "ger": {
+   "primary_1_5": {
+    "boys": 75.7,
+    "girls": 78.9,
+    "total": 77.2,
+    "india_total": 90.9
+   },
+   "upper_primary_6_8": {
+    "boys": 65.9,
+    "girls": 72.2,
+    "total": 68.9,
+    "india_total": 90.3
+   },
+   "elementary_1_8": {
+    "boys": 71.9,
+    "girls": 76.3,
+    "total": 74.0,
+    "india_total": 90.6
+   },
+   "secondary_9_10": {
+    "boys": 47.7,
+    "girls": 54.8,
+    "total": 51.1,
+    "india_total": 78.7
+   },
+   "higher_secondary_11_12": {
+    "boys": 35.9,
+    "girls": 40.4,
+    "total": 38.1,
+    "india_total": 58.4
+   }
+  },
+  "dropout": {
+   "primary_1_5": {
+    "boys": 4.5,
+    "girls": 1.2,
+    "total": 2.9,
+    "india_total": 0.3
+   },
+   "upper_primary_6_8": {
+    "boys": 11.9,
+    "girls": 6.6,
+    "total": 9.3,
+    "india_total": 3.5
+   },
+   "secondary_9_10": {
+    "boys": 7.0,
+    "girls": 6.8,
+    "total": 6.9,
+    "india_total": 11.5
+   }
+  },
+  "transition": {
+   "5_to_6": {
+    "boys": 69.7,
+    "girls": 74.0,
+    "total": 71.8,
+    "india_total": 92.2
+   },
+   "8_to_9": {
+    "boys": 64.4,
+    "girls": 68.9,
+    "total": 66.7,
+    "india_total": 86.6
+   },
+   "10_to_11": {
+    "boys": 65.6,
+    "girls": 66.0,
+    "total": 65.8,
+    "india_total": 75.1
+   }
+  },
+  "retention": {
+   "primary_1_5": {
+    "boys": 84.4,
+    "girls": 90.9,
+    "total": 87.5,
+    "india_total": 92.4
+   },
+   "elementary_1_8": {
+    "boys": 68.2,
+    "girls": 77.8,
+    "total": 72.8,
+    "india_total": 82.8
+   },
+   "secondary_1_10": {
+    "boys": 34.0,
+    "girls": 37.8,
+    "total": 35.9,
+    "india_total": 62.9
+   },
+   "higher_secondary_1_12": {
+    "boys": 23.8,
+    "girls": 26.9,
+    "total": 25.3,
+    "india_total": 47.2
+   }
+  },
+  "ptr": {
+   "primary": {
+    "bihar": 26.0,
+    "india": 20.0
+   },
+   "upper_primary": {
+    "bihar": 19.0,
+    "india": 17.0
+   },
+   "secondary": {
+    "bihar": 26.0,
+    "india": 15.0
+   },
+   "higher_secondary": {
+    "bihar": 27.0,
+    "india": 23.0
+   }
+  },
+  "page_pdf": {
+   "ger": 108,
+   "dropout": 120,
+   "transition": 121,
+   "retention": 122,
+   "ptr": 63
+  },
+  "denominator": "GER = enrolment at level / official-age population of level; dropout = cohort-flow method (UDISE+ 2024-25)"
+ },
+ "aai_traffic_fy2025_26": {
+  "source_org": "Airports Authority of India",
+  "document": "Traffic News March 2026 — Annexure III-C (total passengers), IV-C (total freight, MT), VI-B (state, Apr–Mar)",
+  "url_pax": "https://aaimgmt.aai.aero.in/files/traffic-news/en_69ea040b5e6bc.pdf",
+  "url_freight": "https://aaimgmt.aai.aero.in/files/traffic-news/en_69ea04a0392f3.pdf",
+  "url_state": "https://aaimgmt.aai.aero.in/files/traffic-news/en_69ea05323a65a.pdf",
+  "year": "FY 2025-26 (April 2025–March 2026)",
+  "passengers": {
+   "Patna": {
+    "mar_2026": 362962.0,
+    "mar_2025": 381528.0,
+    "fy_2025_26": 4386376.0,
+    "fy_2024_25": 3819477.0
+   },
+   "Gaya": {
+    "mar_2026": 44889.0,
+    "mar_2025": 37229.0,
+    "fy_2025_26": 357462.0,
+    "fy_2024_25": 329304.0
+   },
+   "Darbhanga": {
+    "mar_2026": 62955.0,
+    "mar_2025": 70342.0,
+    "fy_2025_26": 774524.0,
+    "fy_2024_25": 523173.0
+   },
+   "Purnea": {
+    "mar_2026": 30532.0,
+    "mar_2025": 0.0,
+    "fy_2025_26": 162316.0,
+    "fy_2024_25": 0.0
+   }
+  },
+  "freight_mt": {
+   "Patna": {
+    "mar_2026": 814.3,
+    "mar_2025": 781.1,
+    "fy_2025_26": 11298.3,
+    "fy_2024_25": 9135.5
+   },
+   "Gaya": {
+    "mar_2026": 0.0,
+    "mar_2025": 0.0,
+    "fy_2025_26": 0.0,
+    "fy_2024_25": 0.0
+   },
+   "Darbhanga": {
+    "mar_2026": 31.6,
+    "mar_2025": 28.3,
+    "fy_2025_26": 589.1,
+    "fy_2024_25": 415.8
+   },
+   "Purnea": {
+    "mar_2026": 0.0,
+    "mar_2025": 0.0,
+    "fy_2025_26": 0.0,
+    "fy_2024_25": 0.0
+   }
+  },
+  "bihar_state_fy2025_26": {
+   "mov_intl": 933.0,
+   "mov_dom": 39838.0,
+   "mov_total": 40771.0,
+   "pax_intl": 91104.0,
+   "pax_dom": 5589574.0,
+   "pax_total": 5680678.0,
+   "frt_intl": 0.0,
+   "frt_dom": 11887.4,
+   "frt_total": 11887.4
+  },
+  "denominator": "passengers (arr+dep, nos.) / freight (metric tonnes) handled at AAI airports"
+ }
+}
