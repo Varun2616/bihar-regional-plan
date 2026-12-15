@@ -21,6 +21,7 @@ export interface Loaded<T> { data?: T; error?: string; }
 export function useJson<T = any>(file: string): Loaded<T> {
   const [state, setState] = useState<Loaded<T>>({});
   useEffect(() => {
+    if (!file) return; // empty name = nothing requested (e.g. map overlays switched off)
     let live = true;
     loadJson<T>(file).then(
       (data) => live && setState({ data }),
